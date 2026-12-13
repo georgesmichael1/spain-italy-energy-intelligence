@@ -272,7 +272,12 @@ pages.italy=()=>{
       <tr><td>Sicily</td><td>+18.4</td></tr><tr><td>Calabria</td><td>+0.7</td></tr><tr><td>Centre-North</td><td>+0.2</td></tr>
       <tr><td>South</td><td>+0.1</td></tr><tr><td>Central-South</td><td>+0.1</td></tr><tr><td>Sardinia</td><td>-1.4</td></tr><tr><td>North</td><td>-2.9</td></tr>
     </tbody></table>
-    ${srcLine(['it-pun-2026-09','it-zonal-2026-09'])}</div>`;
+    ${srcLine(['it-pun-2026-09','it-zonal-2026-09'])}</div>
+  <div class="card" style="margin-top:12px"><h3>Italy: average purchase price by band</h3>
+    <div class="hint">EUR/MWh, 2026 to November, GME's monthly PDFs. Peak (F1), mid-level (F2) and off-peak (F3) as ARERA defines them.</div>
+    ${bars((state.series&&state.series[2]?state.series[2].points:[]).map(p=>({lab:p.period.slice(2),v:p.f1,c:'#2b6cb0',lab2:p.f1.toFixed(0)})),{w:860,h:210})}
+    <div class="hint">Peak band shown. Off-peak in the same months runs from 105.30 (February) to 225.05 (November).</div>
+    ${srcLine(['it-price-bands-2026-11'])}</div>`;
 };
 
 pages.borders=()=>`
