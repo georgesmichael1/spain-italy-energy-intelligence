@@ -30,6 +30,8 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 **So the money is in the domestic market, and the product is firmness.** Spain pays standalone solar EUR 30.93/MWh and hybrid solar-plus-storage EUR 48.00/MWh (LevelTen Q3 2026), and is standing up a capacity market that pays per MW-year. Italy pays batteries EUR 11,382/MWh-year for 15 years in MACSE, and pays solar EUR 56.825/MWh in FER-X.
 
+**What the market pays now.** Spain's day-ahead average went from 75.73 EUR/MWh in October 2025 to 166.59 EUR/MWh in October 2026, with a monthly maximum of 324.72 and a minimum of -1.46 in October 2026 (Red Eléctrica market table). Italy's PUN averaged about 207.5 EUR/MWh in September 2026, up about 15% on the year, and the only zone with a real premium was Sicily at +18.4 EUR/MWh above the PUN, with the North at -2.9 (Terna). Different months, so they are not compared here.
+
 ### 3. Where the highest gain sits for an IPP of our shape
 
 Working answer, to be tested as the store grows:
@@ -43,12 +45,13 @@ Working answer, to be tested as the store grows:
 - Italian border capacities are sourced but old: ARERA's table stops at 2023, so Italy's 11,235 MW of import capacity and 5,665 MW of export capacity are 2023 winter peaks, not today's. A current Terna figure is needed.
 - Italy-Malta capacity: not in ARERA's table.
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
-- Spanish and Italian day-ahead price levels and zonal spreads, beyond the Terna September 2026 spreads.
+- Italian day-ahead prices month by month, on the same footing as the Spanish series. Only the September 2026 PUN and zonal spreads are in the store.
 - The text of the ministerial order and the auction resolution for the Spanish capacity market.
 - Italian grid queue volumes and regional connection limits.
 
 ## Log
 
+- **Pass 4, 14 December 2026, 00:50 Cairo.** Prices added. Spain: thirteen months of day-ahead monthly averages from Red Eléctrica's own market workbook, charted on the Spain page and in the workbook, October 2026 at 166.59 EUR/MWh against 75.73 a year earlier. Italy: PUN at about 207.5 EUR/MWh in September 2026 and the full zonal spread table, where Sicily is the only large premium at +18.4. 47 facts, 12 news items.
 - **Pass 3, 14 December 2026, 00:20 Cairo.** Italian border capacities added from ARERA's table, with the year stated because it stops at 2023: 11,235 MW of import capacity against 5,665 MW of export, so Italy's import valve is twice its export valve. The thirteen-month Spanish series is now charted on the Spain page and in the workbook. 44 facts.
 - **Pass 2, 14 December 2026, 00:10 Cairo.** Red Eléctrica's own monthly exchange workbook opened: thirteen months of net balance by border, October 2025 to October 2026, now in facts.json as a series, plus October 2026 per-border rows. New: the Spain-Portugal link inaugurated 2 July 2026 takes that border to 4,200 MW out and 3,500 MW in, above the 2,800 MW with France. 36 facts, 10 news items.
 - **Pass 1b, 13 December 2026, 23:50 Cairo.** Excel workbook added for reading the store offline, built from the same three JSONs: Overview, Spain, Italy, Borders, News, Sources. Generator committed as tools/make_workbook.py.
