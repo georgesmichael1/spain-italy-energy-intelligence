@@ -233,6 +233,28 @@ c4.set_legend({"none": True}); c4.set_size({"width": 460, "height": 240})
 c4.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 it.insert_chart(base + 6, 0, c4)
 
+if len(ser) > 2:
+    q = ser[2]["points"]
+    q0 = base + 3
+    it.write(q0, 0, "Italy: average purchase price by band (EUR/MWh)", f_section)
+    for j, h in enumerate(["Month", "F1 peak", "F2 mid", "F3 off-peak"]):
+        it.write(q0 + 1, j, h, f_h)
+    for i, p in enumerate(q):
+        it.write(q0 + 2 + i, 0, p["period"], f_txt)
+        it.write_number(q0 + 2 + i, 1, p["f1"], f_dec)
+        it.write_number(q0 + 2 + i, 2, p["f2"], f_dec)
+        it.write_number(q0 + 2 + i, 3, p["f3"], f_dec)
+    c7 = wb.add_chart({"type": "column"})
+    for j, col in [(1, "#1D4E80"), (2, "#2B6CB0"), (3, "#63B3ED")]:
+        c7.add_series({"name": ["F1 peak", "F2 mid", "F3 off-peak"][j - 1],
+                       "categories": ["Italy", q0 + 2, 0, q0 + 1 + len(q), 0],
+                       "values": ["Italy", q0 + 2, j, q0 + 1 + len(q), j], "fill": {"color": col}})
+    c7.set_title({"name": "Italy: average purchase price by band, EUR/MWh", "name_font": {"size": 10}})
+    c7.set_size({"width": 820, "height": 300}); c7.set_legend({"position": "bottom"})
+    c7.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
+    c7.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    it.insert_chart(q0, 5, c7)
+
 # ---------------- Borders ----------------
 bd = wb.add_worksheet("Borders"); bd.hide_gridlines(2)
 bd.write("A1", "Borders", f_title)
@@ -241,6 +263,11 @@ head = ["Border", "Now (MW)", "Planned (MW)", "Status", "Online", "What is being
 wid = [26, 11, 12, 26, 20, 34, 52, 34, 11]
 for c, h in enumerate(head): bd.write(4, c, h, f_h)
 for i, w in enumerate(wid): bd.set_column(i, i, w)
+brows = []
+for l in L:
+    brows.append([l["route"], l.get("capacity_mw_now"), l.get("capacity_mw_planned"), l.get("status", ""),
+                  l.get("online", "") or "-", l.get("project", ""), l.get("note", ""), l.get("source_name", ""), l.get("checked", "")])
+autoheight(bd, 4, brows, wid, (0, 3, 4, 5, 6, 7), line_h=11.5)
 for i, l in enumerate(L, start=5):
     bd.write(i, 0, l["route"], f_txt)
     if l.get("capacity_mw_now") is not None: bd.write_number(i, 1, l["capacity_mw_now"], f_num)
