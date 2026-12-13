@@ -181,6 +181,22 @@ if ser:
     c5.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     es.insert_chart(s0, 3, c5)
 
+if len(ser) > 1:
+    pr = ser[1]["points"]
+    p0 = s0 + 3 + len(ser[0]["points"]) + 1
+    es.write(p0, 0, "Spain: day-ahead monthly average (EUR/MWh)", f_section)
+    es.write(p0 + 1, 0, "Month", f_h); es.write(p0 + 1, 1, "Average", f_h)
+    for i, p in enumerate(pr):
+        es.write(p0 + 2 + i, 0, p["period"], f_txt); es.write_number(p0 + 2 + i, 1, p["avg"], f_dec)
+    c6 = wb.add_chart({"type": "column"})
+    c6.add_series({"name": "Average", "categories": ["Spain", p0 + 2, 0, p0 + 1 + len(pr), 0],
+                   "values": ["Spain", p0 + 2, 1, p0 + 1 + len(pr), 1], "fill": {"color": "#8A5A44"}})
+    c6.set_title({"name": "Spain: day-ahead monthly average, EUR/MWh", "name_font": {"size": 10}})
+    c6.set_legend({"none": True}); c6.set_size({"width": 820, "height": 300})
+    c6.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
+    c6.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    es.insert_chart(p0, 3, c6)
+
 # ---------------- Italy ----------------
 it = wb.add_worksheet("Italy"); it.hide_gridlines(2)
 it.write("A1", "Italy", f_title)
