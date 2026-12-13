@@ -7,7 +7,8 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 - `facts.json`: one row per published figure. Metric, value, unit, period, the publisher, the URL, the date we checked it. No row is our own sum, estimate or projection. Where a number would need adding or dividing published figures, the inputs are kept and the number is not stated.
 - `news.json`: what happened, in our words, with publisher, URL and check date, and one line on why it matters.
 - `interconnectors.json`: each border, capacity in MW where a source publishes it, what is being built, and when it is due. A blank capacity means not yet sourced, not zero.
-- `index.html`: the dashboard. It reads the three files above, so it updates as the store grows.
+- `index.html`: the web dashboard. It reads the three files above, so it updates as the store grows.
+- `tools/make_workbook.py` and `spain-italy-energy.xlsx`: the same store as an Excel workbook, one sheet per country plus Borders, News and Sources, with charts that read the cells. Built by running the script; the workbook itself is sent as a file because GitHub's web upload refuses binary files from this session.
 
 ## The three questions
 
@@ -43,4 +44,5 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 1b, 13 December 2026, 23:50 Cairo.** Excel workbook added for reading the store offline, built from the same three JSONs: Overview, Spain, Italy, Borders, News, Sources. Generator committed as tools/make_workbook.py.
 - **Pass 1, 13 December 2026, 23:40 Cairo.** Store created: 31 facts, 8 news items, 8 borders. Sources opened this pass: Red Eléctrica cross-border page, Terna 2025 Annual Report, Terna monthly report September 2026, INELFE Bay of Biscay page, The North Africa Post, AIUS, Energía Estratégica, LevelTen, pv magazine, GSE, MITECO, BOE and the Commission's OJ guidance carried over from the 13 December brief.
