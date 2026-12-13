@@ -36,7 +36,7 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 Working answer, to be tested as the store grows:
 
-- **Spain, before the first capacity auction.** The European Commission approved the scheme at EUR 9,000m total; the first auction is expected in early 2027, January at the earliest and possibly end-March, sealed-bid pay-as-bid, with a ministerial order and a per-auction resolution still to come (Energía Estratégica, 4 June 2026). An installation without an operating authorisation at the auction date can win service periods of up to 15 years (Orden TED/966/2026). The product to buy is a grid-secured solar position that can carry a battery under article 33.12 of Law 24/2013.
+- **Spain, before the first capacity auction.** The Commission authorised the scheme on 29 May 2026 with a budget of up to EUR 9,000m for 2026 to 2036, and the framework order TED/966/2026 has been in force since 17 September 2026 (BOE). What remains is the convocatoria for each auction, which fixes the price cap, the firmness coefficients, the technology quotas and the service period. Service runs 12 months for existing plant and up to 15 years for new investment, with up to five years between award and the start of service, or nine under an exceptional quota (BOE). The product to buy is a grid-secured solar position that can carry a battery under article 33.12 of Law 24/2013.
 - **Italy, the permitted projects that won nothing.** MACSE's second auction on 24 November 2026 awarded 16 GWh at EUR 11,382/MWh-year against a EUR 27,000 reserve, with 67 GWh qualified and 43 GWh offered (Terna). Projects holding authorisations, a connection and no contract, facing a 2029 deadline, are the cheapest entry.
 - **The risk that decides Spain.** Two decrees against permit speculation are in preparation (El País, 16 September 2025). If they land, a bought queue position loses value.
 
@@ -46,11 +46,12 @@ Working answer, to be tested as the store grows:
 - Italy-Malta capacity: not in ARERA's table.
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
 - Italian prices are in the store month by month as GME band prices (F1, F2, F3), not as a single PUN average, so they are not yet on exactly the same footing as the Spanish series.
-- The text of the ministerial order and the auction resolution for the Spanish capacity market.
+- The convocatoria for the first Spanish capacity auction: price cap, firmness coefficients per technology, technology quotas, and the auction date.
 - Italian grid queue volumes and regional connection limits.
 
 ## Log
 
+- **Pass 6, 14 December 2026, 01:50 Cairo.** Read the capacity market order itself. Correction to what the store said: the framework order is published and in force since 17 September 2026; what is still missing is the convocatoria for each auction. Added from the order: service periods (12 months existing, up to 15 years new, 1 to 10 years demand), the lead time (5 years, or 9 under the exceptional quota), how firm power is counted, and the three auction models. 53 facts, 14 news items.
 - **Pass 5, 14 December 2026, 01:20 Cairo.** Italian prices month by month from GME's own monthly PDFs: eleven months of 2026 by band, peak from 107.17 in May to 274.27 in November, off-peak from 105.30 in February to 225.05 in November. Charted on the Italy page and the Italy sheet. Borders sheet row heights fixed so the notes read. 48 facts, 13 news items.
 - **Pass 4, 14 December 2026, 00:50 Cairo.** Prices added. Spain: thirteen months of day-ahead monthly averages from Red Eléctrica's own market workbook, charted on the Spain page and in the workbook, October 2026 at 166.59 EUR/MWh against 75.73 a year earlier. Italy: PUN at about 207.5 EUR/MWh in September 2026 and the full zonal spread table, where Sicily is the only large premium at +18.4. 47 facts, 12 news items.
 - **Pass 3, 14 December 2026, 00:20 Cairo.** Italian border capacities added from ARERA's table, with the year stated because it stops at 2023: 11,235 MW of import capacity against 5,665 MW of export, so Italy's import valve is twice its export valve. The thirteen-month Spanish series is now charted on the Spain page and in the workbook. 44 facts.
