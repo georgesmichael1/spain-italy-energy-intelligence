@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-14T00:10+02:00",
-  "pass_no": 2,
+  "updated": "2026-12-14T00:50+02:00",
+  "pass_no": 4,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
  },
  "news": [
@@ -114,6 +114,28 @@
    "source_name": "Red Eléctrica press release, 2 July 2026",
    "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
    "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-12-02-es-prices",
+   "date": "2026-12-02",
+   "country": "ES",
+   "theme": "market",
+   "what": "The Spanish day-ahead market averaged 166.59 EUR/MWh in October 2026, against 75.73 EUR/MWh in October 2025, on the same table. The monthly maximum was 324.72 EUR/MWh and the minimum -1.46 EUR/MWh.",
+   "why": "Spanish prices are no longer a floor story. The hourly shape still collapses at midday, which is what a battery sells into.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Mercados (XLSX), day-ahead monthly table",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/06-mercados-octubre-2026.xlsx",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-10-terna-pun",
+   "date": "2026-10-31",
+   "country": "IT",
+   "theme": "market",
+   "what": "The Italian PUN averaged about 207.5 EUR/MWh in September 2026, up about 15% on the year. Zonal prices were close to the PUN except Sicily, at +18.4 EUR/MWh, and the North at -2.9.",
+   "why": "Sicily carries the only real zonal premium, and it is where ELMED lands. A battery in Sicily is paid for a local problem, not a national one.",
+   "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-14"
   }
  ]
 }
