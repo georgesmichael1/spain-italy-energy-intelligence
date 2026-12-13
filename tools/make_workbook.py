@@ -161,6 +161,26 @@ c2.set_legend({"none": True}); c2.set_size({"width": 400, "height": 240})
 c2.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 es.insert_chart(base + 6, 0, c2)
 
+
+# series: Spain monthly net balance by border
+ser = facts.get("series", [])
+if ser:
+    pts = ser[0]["points"]
+    s0 = base + 24
+    es.write(s0, 0, "Spain: monthly net balance by border (GWh, negative is net export)", f_section)
+    es.write(s0 + 1, 0, "Month", f_h); es.write(s0 + 1, 1, "Net balance", f_h)
+    for i, p in enumerate(pts):
+        es.write(s0 + 2 + i, 0, p["period"], f_txt); es.write_number(s0 + 2 + i, 1, p["total"], f_num)
+    c5 = wb.add_chart({"type": "column"})
+    c5.add_series({"name": "Net balance", "categories": ["Spain", s0 + 2, 0, s0 + 1 + len(pts), 0],
+                   "values": ["Spain", s0 + 2, 1, s0 + 1 + len(pts), 1],
+                   "fill": {"color": ES}})
+    c5.set_title({"name": "Spain: monthly net balance, GWh (negative is export)", "name_font": {"size": 10}})
+    c5.set_legend({"none": True}); c5.set_size({"width": 820, "height": 300})
+    c5.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
+    c5.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    es.insert_chart(s0, 3, c5)
+
 # ---------------- Italy ----------------
 it = wb.add_worksheet("Italy"); it.hide_gridlines(2)
 it.write("A1", "Italy", f_title)
