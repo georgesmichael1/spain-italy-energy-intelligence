@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T00:50+02:00",
-  "pass_no": 4,
+  "updated": "2026-12-14T01:20+02:00",
+  "pass_no": 5,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 47
+  "count": 48
  },
  "facts": [
   {
@@ -664,6 +664,20 @@
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "published": "2026-10",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "it-price-bands-2026-11",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Average purchase price by band, November 2026",
+   "value": "F1 peak 274.27; F2 mid-level 259.16; F3 off-peak 225.05",
+   "unit": "EUR/MWh",
+   "period": "November 2026",
+   "note": "Bands as defined by ARERA resolution 181/2006. May 2026 was the low of the year in the same series: F1 107.17.",
+   "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
+   "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
+   "published": "2026-12-01",
+   "checked": "2026-12-14"
   }
  ],
  "series": [
@@ -868,6 +882,83 @@
      "avg": 166.59,
      "max": 324.72,
      "min": -1.46
+    }
+   ]
+  },
+  {
+   "id": "it-price-bands-monthly",
+   "title": "Italy: average purchase price by band (EUR/MWh)",
+   "unit": "EUR/MWh",
+   "note": "Eleven months of 2026, exactly as GME publishes them in each monthly PDF. No month is computed.",
+   "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
+   "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
+   "checked": "2026-12-14",
+   "points": [
+    {
+     "period": "2026-01",
+     "f1": 151.26,
+     "f2": 137.4,
+     "f3": 118.29
+    },
+    {
+     "period": "2026-02",
+     "f1": 122.28,
+     "f2": 119.84,
+     "f3": 105.3
+    },
+    {
+     "period": "2026-03",
+     "f1": 143.02,
+     "f2": 153.91,
+     "f3": 138.09
+    },
+    {
+     "period": "2026-04",
+     "f1": 111.14,
+     "f2": 138.26,
+     "f3": 116.63
+    },
+    {
+     "period": "2026-05",
+     "f1": 107.17,
+     "f2": 131.44,
+     "f3": 120.81
+    },
+    {
+     "period": "2026-06",
+     "f1": 125.76,
+     "f2": 151.7,
+     "f3": 127.24
+    },
+    {
+     "period": "2026-07",
+     "f1": 154.2,
+     "f2": 169.38,
+     "f3": 152.26
+    },
+    {
+     "period": "2026-08",
+     "f1": 174.52,
+     "f2": 204.35,
+     "f3": 171.72
+    },
+    {
+     "period": "2026-09",
+     "f1": 206.35,
+     "f2": 227.58,
+     "f3": 197.02
+    },
+    {
+     "period": "2026-10",
+     "f1": 233.39,
+     "f2": 252.14,
+     "f3": 215.88
+    },
+    {
+     "period": "2026-11",
+     "f1": 274.27,
+     "f2": 259.16,
+     "f3": 225.05
     }
    ]
   }
