@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "updated": "2026-12-13T23:40+02:00",
+  "pass_no": 1,
+  "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
+ },
+ "news": [
+  {
+   "id": "n-2026-12-02-ma-third-link-study",
+   "date": "2026-12-02",
+   "country": "ES",
+   "theme": "grid",
+   "what": "The third Spain-Morocco link is still at study stage with no date to start works; entry into service has slipped from before 2026 to around 2030.",
+   "why": "Spain's second export valve stays shut for the rest of this decade. The 2,800 MW French link is the only large one.",
+   "source_name": "El Confidencial Digital, reported 2 December 2026",
+   "source_url": "https://www.beloud.com/news/150314868",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-11-19-ma-cost",
+   "date": "2026-11-19",
+   "country": "ES",
+   "theme": "policy",
+   "what": "The third Morocco link's cost estimate rose to EUR 434.6m, about 85% above the EUR 234.7m in the 2021-2026 plan, for a 700 MW cable that takes total capacity from 1,400 to 2,100 MW. CNMC asked for justification and for the cost-sharing with Morocco.",
+   "why": "A 700 MW valve priced at EUR 434.6m is the regulator's own read on what extra export capacity costs.",
+   "source_name": "The North Africa Post, 19 November 2026",
+   "source_url": "https://northafricapost.com/101712-third-morocco-spain-power-link-cost-revised-to-e434-6-mln.html",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-11-24-macse-2",
+   "date": "2026-11-24",
+   "country": "IT",
+   "theme": "market",
+   "what": "Second MACSE auction awarded 16 GWh at a weighted average EUR 11,382/MWh-year against a EUR 27,000 reserve, 15-year contracts, operation in 2029. 67 GWh qualified, 43 GWh offered.",
+   "why": "The award price landed well under the reserve, and more capacity qualified than was offered or bought. The unsold permitted projects are the acquisition supply.",
+   "source_name": "Terna, 24 November 2026",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/completed-second-macse-auction",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-11-04-elmed",
+   "date": "2026-11-04",
+   "country": "IT",
+   "theme": "grid",
+   "what": "ELMED's converter stations and submarine cable contracts were awarded in June 2026 (Hitachi about EUR 770m, Prysmian about EUR 460m); total about EUR 1.42bn; commissioning announced for 2028-2030.",
+   "why": "Sicily becomes a bridge to North Africa. A 600 MW link is a market for Sicilian generation, and a competitor to it.",
+   "source_name": "AIUS, 4 November 2026",
+   "source_url": "https://aius.tn/elmed-gathers-pace-tunisia-italy-interconnector/",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-10-terna-sep",
+   "date": "2026-10-31",
+   "country": "IT",
+   "theme": "grid",
+   "what": "January-September 2026: imports 41,582 GWh (+6.9%), exports 2,935 GWh (-19.3%), demand 245,775 GWh (+5.2%), photovoltaic 44,472 GWh (+20.5%), hydro 27,113 GWh (-20.2%).",
+   "why": "Italy is importing more and exporting less while solar grows. The country is short of firm energy, not of electrons at midday.",
+   "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-06-04-es-capmarket",
+   "date": "2026-06-04",
+   "country": "ES",
+   "theme": "market",
+   "what": "The European Commission approved Spain's capacity market with a total scheme value of EUR 9,000m. The first auction is expected early 2027, January at the earliest and possibly end-March; a ministerial order and a per-auction resolution are still needed. Design is sealed-bid pay-as-bid.",
+   "why": "This is the timing that decides whether a 2026 purchase of Spanish positions can bid as new investment.",
+   "source_name": "Energía Estratégica, 4 June 2026",
+   "source_url": "https://www.energiaestrategica.com/es/notes/subasta",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-01-ree-2025",
+   "date": "2026-01-15",
+   "country": "ES",
+   "theme": "grid",
+   "what": "2025 closed with 26,206 GWh scheduled for export and 13,202 GWh for import, a net export balance of 13,004 GWh, the fourth consecutive net-export year and 50 straight months since November 2021.",
+   "why": "Spain is a structural exporter into a 2,800 MW French valve and a 1,400 MW Moroccan one. That is the ceiling on any export-led thesis.",
+   "source_name": "Red Eléctrica, provisional data as of January 2026",
+   "source_url": "https://www.sistemaelectrico-ree.es/en/spanish-electricity-system/exchanges/scheduled-cross-border-electricity-exchanges",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-10-29-curtailment",
+   "date": "2026-10-29",
+   "country": "ES",
+   "theme": "grid",
+   "what": "Spanish curtailment reached 2.5 TWh in H1 2026, three times H1 2025 and 50% above all of 2024; standalone solar P25 PPA fell to EUR 30.93/MWh while hybrid solar-plus-storage is quoted at EUR 48.00/MWh.",
+   "why": "Curtailment and the hybrid premium are the same fact seen twice: the system pays for firmness, not for midday electrons.",
+   "source_name": "pv magazine, 29 October 2026",
+   "source_url": "https://www.pv-magazine.com/2026/10/29/spain-solar-ppa-prices-fall-to-e30-93-mwh-as-bess-gains-ground/",
+   "checked": "2026-12-13"
+  }
+ ]
+}
