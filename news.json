@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-14T00:50+02:00",
-  "pass_no": 4,
+  "updated": "2026-12-14T01:20+02:00",
+  "pass_no": 5,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
  },
  "news": [
@@ -135,6 +135,17 @@
    "why": "Sicily carries the only real zonal premium, and it is where ELMED lands. A battery in Sicily is paid for a local problem, not a national one.",
    "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-12-01-gme-bands",
+   "date": "2026-12-01",
+   "country": "IT",
+   "theme": "market",
+   "what": "Italy's average purchase price in November 2026 was 274.27 EUR/MWh in peak hours, 259.16 mid-level and 225.05 off-peak. The same series shows 107.17 EUR/MWh peak in May 2026.",
+   "why": "The Italian curve moved the same way as the Spanish one, from a cheap spring to an expensive autumn. Off-peak at 225 EUR/MWh is still a price a battery can work with.",
+   "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
+   "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
    "checked": "2026-12-14"
   }
  ]
