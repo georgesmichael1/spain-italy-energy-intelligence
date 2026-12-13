@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T00:10+02:00",
-  "pass_no": 2,
+  "updated": "2026-12-14T00:20+02:00",
+  "pass_no": 3,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 36
+  "count": 44
  },
  "facts": [
   {
@@ -510,6 +510,118 @@
    "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
    "published": "2026-07-02",
    "checked": "2026-12-13"
+  },
+  {
+   "id": "it-import-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Total import capacity from abroad",
+   "value": 11235,
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.. Summer total 9,705 MW.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-export-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Total export capacity abroad",
+   "value": 5665,
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.. Summer total 5,560 MW. Import capacity is twice export capacity on the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-fr-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-France capacity",
+   "value": "4,485 MW import; 1,995 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-ch-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-Switzerland capacity",
+   "value": "4,572 MW import; 1,810 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-si-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-Slovenia capacity",
+   "value": "753 MW import; 660 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-at-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-Austria capacity",
+   "value": "325 MW import; 100 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-gr-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-Greece capacity",
+   "value": "500 MW import; 500 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-me-capacity-2023",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italy-Montenegro capacity",
+   "value": "600 MW import; 600 MW export",
+   "unit": "MW",
+   "period": "2023, winter peak",
+   "note": "Winter peak values in MW, as ARERA publishes them. 2023 is the latest year in ARERA's table; summer values are lower and are in the same table.. The link entered service in 2019.",
+   "source_name": "ARERA, Capacità di interconnessione con l'estero (table from the 2023 annual report)",
+   "source_url": "https://www.arera.it/dati-e-statistiche/dettaglio/capacita-di-interconnessione-con-lestero",
+   "published": "2024",
+   "checked": "2026-12-14"
   }
  ],
  "series": [
