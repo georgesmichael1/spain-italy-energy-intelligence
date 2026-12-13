@@ -16,6 +16,8 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 **Spain exports, and has done for four years.** In 2025, 26,206 GWh was scheduled for export and 13,202 GWh for import, a net export balance of 13,004 GWh, 27.8% above 2024 and the 50th consecutive month of net exports since November 2021. The balance with Portugal, Morocco and Andorra was export-oriented every month of 2025; with France it was export-oriented in January to May and in November (Red Eléctrica, provisional data as of January 2026).
 
+**The Portuguese border is now Spain's biggest valve.** After the 400 kV Pontevedra-Viana do Castelo link was inaugurated on 2 July 2026, capacity with Portugal is 4,200 MW out and 3,500 MW in, larger than the 2,800 MW with France (Red Eléctrica). October 2026 shows what that means: 911.09 GWh imported and 2,752.18 GWh exported, a net export of 1,841.09 GWh, with a net import from France (+504.32) and net exports to Portugal (-1,777.78) and Morocco (-545.46) (Red Eléctrica, Boletín mensual octubre 2026).
+
 **Italy imports, heavily.** In 2025 it took 51,798 GWh from abroad and sold 4,909 GWh, against demand of 311,324 GWh (Terna 2025 Annual Report). In January to September 2026 imports rose 6.9% to 41,582 GWh while exports fell 19.3% to 2,935 GWh (Terna monthly report, September 2026). In September 2026, 44% of imports came from France and 36% from Switzerland; 35% of exports went to Switzerland and 24% to Greece.
 
 ### 2. Is building there and exporting elsewhere a real option
@@ -36,7 +38,7 @@ Working answer, to be tested as the store grows:
 
 ## What is not verified yet
 
-- MW capacity of the Italy-France, Italy-Switzerland, Italy-Slovenia, Italy-Austria, Italy-Greece, Italy-Montenegro, Italy-Malta and Spain-Portugal links.
+- MW capacity of the Italy-France, Italy-Switzerland, Italy-Slovenia, Italy-Austria, Italy-Greece, Italy-Montenegro and Italy-Malta links. Spain-Portugal is now sourced at 4,200 MW out and 3,500 MW in.
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
 - Spanish and Italian day-ahead price levels and zonal spreads, beyond the Terna September 2026 spreads.
 - The text of the ministerial order and the auction resolution for the Spanish capacity market.
@@ -44,5 +46,6 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 2, 14 December 2026, 00:10 Cairo.** Red Eléctrica's own monthly exchange workbook opened: thirteen months of net balance by border, October 2025 to October 2026, now in facts.json as a series, plus October 2026 per-border rows. New: the Spain-Portugal link inaugurated 2 July 2026 takes that border to 4,200 MW out and 3,500 MW in, above the 2,800 MW with France. 36 facts, 10 news items.
 - **Pass 1b, 13 December 2026, 23:50 Cairo.** Excel workbook added for reading the store offline, built from the same three JSONs: Overview, Spain, Italy, Borders, News, Sources. Generator committed as tools/make_workbook.py.
 - **Pass 1, 13 December 2026, 23:40 Cairo.** Store created: 31 facts, 8 news items, 8 borders. Sources opened this pass: Red Eléctrica cross-border page, Terna 2025 Annual Report, Terna monthly report September 2026, INELFE Bay of Biscay page, The North Africa Post, AIUS, Energía Estratégica, LevelTen, pv magazine, GSE, MITECO, BOE and the Commission's OJ guidance carried over from the 13 December brief.
