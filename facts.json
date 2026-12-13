@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T01:20+02:00",
-  "pass_no": 5,
+  "updated": "2026-12-14T01:50+02:00",
+  "pass_no": 6,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 48
+  "count": 53
  },
  "facts": [
   {
@@ -137,14 +137,14 @@
    "id": "es-capmarket-first-auction",
    "country": "ES",
    "theme": "market",
-   "metric": "First capacity auction timing",
-   "value": "early 2027; January at the earliest, could slip to end-March",
+   "metric": "First capacity auction: what is still missing",
+   "value": "the framework order is published (17 September 2026); each auction still needs its convocatoria resolution, which sets price caps, firmness coefficients, technology quotas and the service period",
    "unit": "",
    "period": "2027",
-   "note": "Two regulatory steps still pending: the ministerial order setting the framework, and a resolution per auction setting price caps, firmness coefficients and technology quotas. SSE's regulation head said the resolution has to be drafted almost from scratch.",
+   "note": "Corrected 14 December 2026: the order itself is in force. Energía Estratégica in June 2026 described two pending steps; only the convocatoria remains. The order does not set an auction date.",
    "source_name": "Energía Estratégica, 4 June 2026 (interview with Roger Pasola Dolader, SSE Spain)",
    "source_url": "https://www.energiaestrategica.com/es/notes/subasta",
-   "published": "2026-06-04",
+   "published": "2026-12-14",
    "checked": "2026-12-13"
   },
   {
@@ -677,6 +677,76 @@
    "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
    "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
    "published": "2026-12-01",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-service-periods",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Service periods in the capacity market",
+   "value": "existing generation and storage 12 months; new generation and storage set by technology, half of useful life, never more than 15 years; demand 1 to 10 years",
+   "unit": "",
+   "period": "from the order",
+   "note": "Article on the main auction's service period.",
+   "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+   "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-lead-time",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Time allowed between award and the start of service",
+   "value": "up to 5 years for the main auction; an exceptional quota may allow up to 9 years for new investment, which the promoter can shorten",
+   "unit": "",
+   "period": "from the order",
+   "note": "The main auction's service period starts within a maximum of five years from the award.",
+   "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+   "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-firm-power",
+   "country": "ES",
+   "theme": "market",
+   "metric": "How firm power is counted",
+   "value": "installed power x firmness coefficient; for hybrid installations the firm power of each module is added",
+   "unit": "",
+   "period": "from the order",
+   "note": "Firmness coefficients are set per reference technology and per auction.",
+   "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+   "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-auction-types",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Auction models in the capacity market",
+   "value": "transitional, main, and adjustment auctions",
+   "unit": "",
+   "period": "from the order",
+   "note": "The main auction covers the firmness need for a time horizon and includes a lead time before service starts.",
+   "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+   "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-eu-authorisation",
+   "country": "ES",
+   "theme": "market",
+   "metric": "European Commission authorisation of the scheme",
+   "value": "29 May 2026, with a budget of up to EUR 9,000m between 2026 and 2036",
+   "unit": "",
+   "period": "2026-2036",
+   "note": "Reported by Flexibilidad Eléctrica when the order was published; the order itself does not restate the budget.",
+   "source_name": "Flexibilidad Eléctrica, El BOE publica la orden del mercado de capacidad",
+   "source_url": "https://flexibilidadelectrica.es/novedades/orden-mercado-de-capacidad-publicada",
+   "published": "2026-09-17",
    "checked": "2026-12-14"
   }
  ],
