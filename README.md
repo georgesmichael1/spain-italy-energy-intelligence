@@ -1,2 +1,46 @@
-# spain-italy-energy-intelligence
-Spain and Italy: grid, interconnectors, power market and renewables news, with a source on every figure. Built for an early-to-mid development solar and BESS IPP.
+# Spain and Italy: grid, market and news, with a source on every figure
+
+Built for an IPP that works early to mid development in solar, batteries, or both. The store grows every half hour through the night of 13 December 2026. Each pass adds only what it verified against a source it opened, and leaves the rest as an open question.
+
+## How it is organised
+
+- `facts.json`: one row per published figure. Metric, value, unit, period, the publisher, the URL, the date we checked it. No row is our own sum, estimate or projection. Where a number would need adding or dividing published figures, the inputs are kept and the number is not stated.
+- `news.json`: what happened, in our words, with publisher, URL and check date, and one line on why it matters.
+- `interconnectors.json`: each border, capacity in MW where a source publishes it, what is being built, and when it is due. A blank capacity means not yet sourced, not zero.
+- `index.html`: the dashboard. It reads the three files above, so it updates as the store grows.
+
+## The three questions
+
+### 1. Do they export electricity, and to whom
+
+**Spain exports, and has done for four years.** In 2025, 26,206 GWh was scheduled for export and 13,202 GWh for import, a net export balance of 13,004 GWh, 27.8% above 2024 and the 50th consecutive month of net exports since November 2021. The balance with Portugal, Morocco and Andorra was export-oriented every month of 2025; with France it was export-oriented in January to May and in November (Red Eléctrica, provisional data as of January 2026).
+
+**Italy imports, heavily.** In 2025 it took 51,798 GWh from abroad and sold 4,909 GWh, against demand of 311,324 GWh (Terna 2025 Annual Report). In January to September 2026 imports rose 6.9% to 41,582 GWh while exports fell 19.3% to 2,935 GWh (Terna monthly report, September 2026). In September 2026, 44% of imports came from France and 36% from Switzerland; 35% of exports went to Switzerland and 24% to Greece.
+
+### 2. Is building there and exporting elsewhere a real option
+
+**The export valve is the interconnector, and it is narrow.** Spain's export capacity to France is 2,800 MW today, rising to 5,000 MW when the Bay of Biscay link (2 x 1,000 MW) is commissioned in 2028 (INELFE). Its second valve, Morocco, is 1,400 MW, and the third link that would take it to 2,100 MW is still at study stage with a 2030 horizon and no start date (The North Africa Post, 19 November 2026; El Confidencial Digital, 2 December 2026). Meanwhile 2.5 TWh was curtailed in Spain in the first half of 2026 alone (pv magazine, 29 October 2026). A megawatt built to export is a megawatt waiting for someone else's cable.
+
+**Italy's new valve points the other way.** ELMED, 600 MW both ways to Tunisia, is under construction for 2028-2030 (AIUS, 4 November 2026). It gives Sicilian generation a buyer and gives Tunisian generation a route into Italy. It does not create an export market for an Italian developer.
+
+**So the money is in the domestic market, and the product is firmness.** Spain pays standalone solar EUR 30.93/MWh and hybrid solar-plus-storage EUR 48.00/MWh (LevelTen Q3 2026), and is standing up a capacity market that pays per MW-year. Italy pays batteries EUR 11,382/MWh-year for 15 years in MACSE, and pays solar EUR 56.825/MWh in FER-X.
+
+### 3. Where the highest gain sits for an IPP of our shape
+
+Working answer, to be tested as the store grows:
+
+- **Spain, before the first capacity auction.** The European Commission approved the scheme at EUR 9,000m total; the first auction is expected in early 2027, January at the earliest and possibly end-March, sealed-bid pay-as-bid, with a ministerial order and a per-auction resolution still to come (Energía Estratégica, 4 June 2026). An installation without an operating authorisation at the auction date can win service periods of up to 15 years (Orden TED/966/2026). The product to buy is a grid-secured solar position that can carry a battery under article 33.12 of Law 24/2013.
+- **Italy, the permitted projects that won nothing.** MACSE's second auction on 24 November 2026 awarded 16 GWh at EUR 11,382/MWh-year against a EUR 27,000 reserve, with 67 GWh qualified and 43 GWh offered (Terna). Projects holding authorisations, a connection and no contract, facing a 2029 deadline, are the cheapest entry.
+- **The risk that decides Spain.** Two decrees against permit speculation are in preparation (El País, 16 September 2025). If they land, a bought queue position loses value.
+
+## What is not verified yet
+
+- MW capacity of the Italy-France, Italy-Switzerland, Italy-Slovenia, Italy-Austria, Italy-Greece, Italy-Montenegro, Italy-Malta and Spain-Portugal links.
+- Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
+- Spanish and Italian day-ahead price levels and zonal spreads, beyond the Terna September 2026 spreads.
+- The text of the ministerial order and the auction resolution for the Spanish capacity market.
+- Italian grid queue volumes and regional connection limits.
+
+## Log
+
+- **Pass 1, 13 December 2026, 23:40 Cairo.** Store created: 31 facts, 8 news items, 8 borders. Sources opened this pass: Red Eléctrica cross-border page, Terna 2025 Annual Report, Terna monthly report September 2026, INELFE Bay of Biscay page, The North Africa Post, AIUS, Energía Estratégica, LevelTen, pv magazine, GSE, MITECO, BOE and the Commission's OJ guidance carried over from the 13 December brief.
