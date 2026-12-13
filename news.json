@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-13T23:40+02:00",
-  "pass_no": 1,
+  "updated": "2026-12-14T00:10+02:00",
+  "pass_no": 2,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
  },
  "news": [
@@ -91,6 +91,28 @@
    "why": "Curtailment and the hybrid premium are the same fact seen twice: the system pays for firmness, not for midday electrons.",
    "source_name": "pv magazine, 29 October 2026",
    "source_url": "https://www.pv-magazine.com/2026/10/29/spain-solar-ppa-prices-fall-to-e30-93-mwh-as-bess-gains-ground/",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-12-02-ree-october",
+   "date": "2026-12-02",
+   "country": "ES",
+   "theme": "grid",
+   "what": "October 2026 closed with 911.09 GWh imported and 2,752.18 GWh exported, a net export balance of 1,841.09 GWh. Spain was a net importer from France that month (+504.32) and a heavy net exporter to Portugal (-1,777.78) and Morocco (-545.46).",
+   "why": "The Portuguese border is now the biggest export valve, bigger than France, and it is the one that just got bigger.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "n-2026-07-02-es-pt-link",
+   "date": "2026-07-02",
+   "country": "ES",
+   "theme": "grid",
+   "what": "Spain and Portugal inaugurated the 400 kV Pontevedra-Viana do Castelo link, adding about 1,000 MW: capacity is now 4,200 MW Spain to Portugal and 3,500 MW Portugal to Spain.",
+   "why": "Iberia's internal border is now larger than Spain's border with France. For a Spanish generator, Portugal is the nearest liquid export.",
+   "source_name": "Red Eléctrica press release, 2 July 2026",
+   "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
    "checked": "2026-12-13"
   }
  ]
