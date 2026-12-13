@@ -24,6 +24,8 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 **The export valve is the interconnector, and it is narrow.** Spain's export capacity to France is 2,800 MW today, rising to 5,000 MW when the Bay of Biscay link (2 x 1,000 MW) is commissioned in 2028 (INELFE). Its second valve, Morocco, is 1,400 MW, and the third link that would take it to 2,100 MW is still at study stage with a 2030 horizon and no start date (The North Africa Post, 19 November 2026; El Confidencial Digital, 2 December 2026). Meanwhile 2.5 TWh was curtailed in Spain in the first half of 2026 alone (pv magazine, 29 October 2026). A megawatt built to export is a megawatt waiting for someone else's cable.
 
+**Italy's valve is built to import.** On ARERA's table (2023, the latest year it publishes), Italy's import capacity is 11,235 MW against 5,665 MW of export capacity at winter peak, and the asymmetry runs through every border: France 4,485 MW in against 1,995 MW out, Switzerland 4,572 against 1,810.
+
 **Italy's new valve points the other way.** ELMED, 600 MW both ways to Tunisia, is under construction for 2028-2030 (AIUS, 4 November 2026). It gives Sicilian generation a buyer and gives Tunisian generation a route into Italy. It does not create an export market for an Italian developer.
 
 **So the money is in the domestic market, and the product is firmness.** Spain pays standalone solar EUR 30.93/MWh and hybrid solar-plus-storage EUR 48.00/MWh (LevelTen Q3 2026), and is standing up a capacity market that pays per MW-year. Italy pays batteries EUR 11,382/MWh-year for 15 years in MACSE, and pays solar EUR 56.825/MWh in FER-X.
@@ -38,7 +40,8 @@ Working answer, to be tested as the store grows:
 
 ## What is not verified yet
 
-- MW capacity of the Italy-France, Italy-Switzerland, Italy-Slovenia, Italy-Austria, Italy-Greece, Italy-Montenegro and Italy-Malta links. Spain-Portugal is now sourced at 4,200 MW out and 3,500 MW in.
+- Italian border capacities are sourced but old: ARERA's table stops at 2023, so Italy's 11,235 MW of import capacity and 5,665 MW of export capacity are 2023 winter peaks, not today's. A current Terna figure is needed.
+- Italy-Malta capacity: not in ARERA's table.
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
 - Spanish and Italian day-ahead price levels and zonal spreads, beyond the Terna September 2026 spreads.
 - The text of the ministerial order and the auction resolution for the Spanish capacity market.
@@ -46,6 +49,7 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 3, 14 December 2026, 00:20 Cairo.** Italian border capacities added from ARERA's table, with the year stated because it stops at 2023: 11,235 MW of import capacity against 5,665 MW of export, so Italy's import valve is twice its export valve. The thirteen-month Spanish series is now charted on the Spain page and in the workbook. 44 facts.
 - **Pass 2, 14 December 2026, 00:10 Cairo.** Red Eléctrica's own monthly exchange workbook opened: thirteen months of net balance by border, October 2025 to October 2026, now in facts.json as a series, plus October 2026 per-border rows. New: the Spain-Portugal link inaugurated 2 July 2026 takes that border to 4,200 MW out and 3,500 MW in, above the 2,800 MW with France. 36 facts, 10 news items.
 - **Pass 1b, 13 December 2026, 23:50 Cairo.** Excel workbook added for reading the store offline, built from the same three JSONs: Overview, Spain, Italy, Borders, News, Sources. Generator committed as tools/make_workbook.py.
 - **Pass 1, 13 December 2026, 23:40 Cairo.** Store created: 31 facts, 8 news items, 8 borders. Sources opened this pass: Red Eléctrica cross-border page, Terna 2025 Annual Report, Terna monthly report September 2026, INELFE Bay of Biscay page, The North Africa Post, AIUS, Energía Estratégica, LevelTen, pv magazine, GSE, MITECO, BOE and the Commission's OJ guidance carried over from the 13 December brief.
