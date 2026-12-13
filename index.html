@@ -85,7 +85,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','
 
 async function load(){
   const [f,n,l]=await Promise.all(['facts.json','news.json','interconnectors.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
-  state.facts=f.facts; state.news=n.news; state.links=l.interconnectors; state.meta=f.meta;
+  state.facts=f.facts; state.series=f.series||[]; state.news=n.news; state.links=l.interconnectors; state.meta=f.meta;
   $('#updated').textContent='updated '+new Date(f.meta.updated).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
 }
 
@@ -112,6 +112,29 @@ function bars(rows,opts={}){
     s+=`<text x="${x+bwidth/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(r.lab)}</text>`;
     if(r.lab3)s+=`<text x="${x+bwidth/2}" y="${h-pad.b+26}" text-anchor="middle" fill="#6b7785">${esc(r.lab3)}</text>`;
   });
+  return s+`</svg>`;
+}
+
+
+function diverge(pts,opts={}){
+  const w=opts.w||860,h=opts.h||220,pad={t:16,r:14,b:44,l:70};
+  const vals=pts.map(p=>p.v);
+  const max=Math.max(...vals.map(Math.abs),1);
+  const zero=pad.t+(h-pad.t-pad.b)/2;
+  const scale=(h-pad.t-pad.b)/2/max;
+  const bw=(w-pad.l-pad.r)/pts.length;
+  let s=`<svg class="chart" viewBox="0 0 ${w} ${h}" width="100%" height="${h}">`;
+  s+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${zero}" y2="${zero}" stroke="#c9d2db"/>`;
+  pts.forEach((p,i)=>{
+    const x=pad.l+i*bw+bw*0.16, bwid=bw*0.68;
+    const hgt=Math.abs(p.v)*scale;
+    const y=p.v<0?zero:zero-hgt;
+    s+=`<rect x="${x}" y="${y}" width="${bwid}" height="${Math.max(hgt,1)}" rx="2" fill="${p.v<0?'#c8443c':'#2b6cb0'}"/>`;
+    s+=`<text x="${x+bwid/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(p.period.slice(2))}</text>`;
+    s+=`<text x="${x+bwid/2}" y="${p.v<0?y+hgt+12:y-4}" text-anchor="middle" font-size="9">${fmt(Math.round(Math.abs(p.v)))}</text>`;
+  });
+  s+=`<text x="${pad.l-8}" y="${zero-h*0.28}" text-anchor="end" fill="#6b7785">export</text>`;
+  s+=`<text x="${pad.l-8}" y="${zero+h*0.32}" text-anchor="end" fill="#6b7785">import</text>`;
   return s+`</svg>`;
 }
 
@@ -209,6 +232,11 @@ pages.spain=()=>{
       <p style="font-size:22px;margin:6px 0 2px;font-weight:600">2.5 <span style="font-size:13px;color:#6b7785">TWh curtailed, H1 2026</span></p>
       <p style="font-size:22px;margin:0;font-weight:600">83.4% <span style="font-size:13px;color:#6b7785">of distribution networks saturated, Sept 2025</span></p>
       ${srcLine(['es-curtailment-h1-2026','es-grid-saturation'])}</div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Spain: monthly net balance by border</h3>
+    <div class="hint">GWh, October 2025 to October 2026, Red Eléctrica's own monthly table. Bars below the line are net exports; the number is the size of the balance.</div>
+    ${diverge((state.series&&state.series[0]?state.series[0].points:[]).map(p=>({period:p.period,v:p.total})))}
+    ${srcLine(['es-balance-oct-2026'])}
   </div>`;
 };
 
