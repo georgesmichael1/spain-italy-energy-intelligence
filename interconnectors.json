@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-13T23:40+02:00",
-  "pass_no": 1,
+  "pass_no": 2,
   "note": "MW figures only where a source publishes them. A blank capacity means we have not sourced it yet, not that it is zero."
  },
  "interconnectors": [
@@ -51,14 +51,14 @@
    "id": "es-pt",
    "route": "Spain - Portugal",
    "country": "ES",
-   "capacity_mw_now": null,
-   "capacity_mw_planned": null,
-   "status": "operating",
-   "project": "",
-   "online": "",
-   "note": "Balance was export-oriented every month of 2025 (REE). Capacity in MW not yet sourced.",
-   "source_name": "Red Eléctrica, scheduled cross-border exchanges",
-   "source_url": "https://www.sistemaelectrico-ree.es/en/spanish-electricity-system/exchanges/scheduled-cross-border-electricity-exchanges",
+   "capacity_mw_now": 4200,
+   "capacity_mw_planned": 4200,
+   "status": "operating; northern link inaugurated 2 July 2026",
+   "project": "400 kV Pontevedra-Viana do Castelo, about +1,000 MW",
+   "online": "in service",
+   "note": "4,200 MW Spain to Portugal and 3,500 MW Portugal to Spain after the July 2026 link. October 2026 was the largest export month to Portugal in the thirteen months on file (-1,777.78 GWh net).",
+   "source_name": "Red Eléctrica press release, 2 July 2026",
+   "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
    "checked": "2026-12-13"
   },
   {
