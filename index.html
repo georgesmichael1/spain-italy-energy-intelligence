@@ -112,7 +112,7 @@ function bars(rows,opts={}){
     s+=`<text x="${x+bwidth/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(r.lab)}</text>`;
     if(r.lab3)s+=`<text x="${x+bwidth/2}" y="${h-pad.b+26}" text-anchor="middle" fill="#6b7785">${esc(r.lab3)}</text>`;
   });
-  return s+`<text x="${pad.l-8}" y="${pad.t-2}" text-anchor="end" fill="#6b7785">${esc(opts.unit||'')}</text></svg>`;
+  return s+`</svg>`;
 }
 
 /* ---------- pages ---------- */
@@ -120,7 +120,7 @@ const pages={};
 
 pages.overview=()=>{
   const k=[
-    ['Spain 2025 net export',fmt(26206)+' GWh out', '26,206 out, 13,202 in','es'],
+    ['Spain 2025 net export',fmt(13004)+' GWh', '26,206 GWh out, 13,202 GWh in','es'],
     ['Italy 2025 imports',fmt(51798)+' GWh','exports 4,909 GWh','it'],
     ['Spain curtailment H1 2026','2.5 TWh','3x H1 2025','es'],
     ['MACSE 2nd auction','11,382 EUR/MWh-yr','16 GWh awarded, reserve 27,000','it']
@@ -152,7 +152,7 @@ pages.overview=()=>{
     <div class="card"><h3>What decides the answer</h3>
       <ul class="list">
         <li>Spain exports every month and curtails 2.5 TWh in half a year: the valve, not the resource, is the limit.</li>
-        <li>Italy imports 16% more than it exports by a wide margin and its new link points to Tunisia, not to a buyer for Italian power.</li>
+        <li>Italy imported 51,798 GWh in 2025 and sold 4,909 GWh, and its new link points to Tunisia, not to a buyer for Italian power.</li>
         <li>Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy.</li>
       </ul>
       ${srcLine(['es-curtailment-h1-2026','it-net-exchange-9m2026','es-capmarket-first-auction'])}</div>
