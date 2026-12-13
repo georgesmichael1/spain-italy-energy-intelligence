@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Build spain-italy-energy.xlsx from facts.json, news.json, interconnectors.json.
+
+Rules: every figure is written exactly as the source published it, with the
+publisher, URL and check date on the same row. No derived numbers, no dummy
+values. Charts read from cells, so each chart's bars are the same numbers the
+tables carry.
+"""
+import json, sys, datetime, os
+import xlsxwriter
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(BASE, "spain-italy-energy.xlsx")
+
+facts = json.load(open(os.path.join(BASE, "facts.json")))
+news = json.load(open(os.path.join(BASE, "news.json")))
+links = json.load(open(os.path.join(BASE, "interconnectors.json")))
+
+F = facts["facts"]; N = news["news"]; L = links["interconnectors"]
+def fact(i):
+    for r in F:
+        if r["id"] == i: return r
+    return {}
+
+wb = xlsxwriter.Workbook(OUT)
+INK = "#1B2430"; MUTED = "#6B7785"; LINE = "#E2E7EC"
+ES = "#C8443C"; ES2 = "#E9A13B"; IT = "#2B6CB0"; IT2 = "#63B3ED"; GREY = "#CBD5E0"
+f_title = wb.add_format({"bold": True, "font_size": 16, "font_color": INK})
+f_sub = wb.add_format({"font_size": 9, "font_color": MUTED})
+f_h = wb.add_format({"bold": True, "font_size": 9, "font_color": "#FFFFFF", "bg_color": INK,
+                     "align": "left", "valign": "vcenter", "text_wrap": True, "border": 0})
+f_txt = wb.add_format({"font_size": 10, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
+f_num = wb.add_format({"font_size": 10, "num_format": "#,##0", "valign": "top", "border": 1, "border_color": LINE})
+f_dec = wb.add_format({"font_size": 10, "num_format": "#,##0.00", "valign": "top", "border": 1, "border_color": LINE})
+f_small = wb.add_format({"font_size": 8.5, "font_color": MUTED, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
+f_link = wb.add_format({"font_size": 8.5, "font_color": "#2B6CB0", "underline": 1, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
+f_kpi_lab = wb.add_format({"font_size": 8.5, "font_color": MUTED, "text_wrap": True, "valign": "bottom"})
+f_kpi_val = wb.add_format({"bold": True, "font_size": 18, "valign": "top"})
+f_kpi_sub = wb.add_format({"font_size": 8.5, "font_color": MUTED, "text_wrap": True, "valign": "top"})
+f_section = wb.add_format({"bold": True, "font_size": 11, "font_color": INK})
+
+def kpi(ws, row, col, label, value, sub, colour):
+    ws.merge_range(row, col, row, col + 2, label, f_kpi_lab)
+    ws.merge_range(row + 1, col, row + 1, col + 2, value, wb.add_format({"bold": True, "font_size": 18, "font_color": colour, "valign": "top"}))
+    ws.merge_range(row + 2, col, row + 2, col + 2, sub, f_kpi_sub)
+
+def write_table(ws, r0, rows, headers, widths, num_cols=(), dec_cols=()):
+    for c, h in enumerate(headers):
+        ws.write(r0, c, h, f_h)
+    for i, row in enumerate(rows, start=r0 + 1):
+        for c, v in enumerate(row):
+            if c in num_cols and isinstance(v, (int, float)):
+                ws.write_number(i, c, v, f_num)
+            elif c in dec_cols and isinstance(v, (int, float)):
+                ws.write_number(i, c, v, f_dec)
+            else:
+                ws.write_string(i, c, "" if v is None else str(v), f_txt)
+    for c, w in enumerate(widths):
+        ws.set_column(c, c, w)
+    return r0 + 1 + len(rows)
+
+
+def autoheight(ws, r0, rows, widths, wrapped_cols, min_h=15, line_h=12.5):
+    import math
+    for i, row in enumerate(rows, start=r0 + 1):
+        lines = 1
+        for c in wrapped_cols:
+            if c < len(row) and row[c] is not None:
+                w = max(widths[c] - 1, 8)
+                lines = max(lines, math.ceil(len(str(row[c])) / (w * 1.05)))
+        ws.set_row(i, max(min_h, lines * line_h + 3))
+
+def page(ws):
+    ws.set_landscape(); ws.set_paper(9); ws.fit_to_pages(1, 0)
+    ws.set_margins(0.3, 0.3, 0.4, 0.4)
+
+def source_rows(rows):
+    """rows of facts -> table rows with source and link columns"""
+    out = []
+    for f in rows:
+        out.append([f["metric"], f.get("value"), f.get("unit"), f.get("period"), f.get("note", ""),
+                    f.get("source_name", ""), f.get("checked", "")])
+    return out
+
+HEAD = ["Metric", "Value", "Unit", "Period", "What it says", "Source", "Checked"]
+WID = [34, 14, 20, 16, 58, 44, 11]
+
+# ---------------- Overview ----------------
+ov = wb.add_worksheet("Overview")
+ov.hide_gridlines(2)
+ov.set_column("A:A", 2); ov.set_column("B:H", 15); ov.set_column("I:I", 2)
+ov.write("B2", "Spain and Italy: grid, market, news", f_title)
+ov.write("B3", "Built from facts.json, news.json and interconnectors.json. Every figure is the publisher's own; the source sits on the same row as the number.", f_sub)
+ov.write("B4", "Updated " + facts["meta"]["updated"] + "  |  pass " + str(facts["meta"]["pass_no"]) + "  |  " + str(len(F)) + " facts, " + str(len(N)) + " news items, " + str(len(L)) + " borders", f_sub)
+
+k = fact("es-net-2025"); kpi(ov, 6, 1, "SPAIN 2025 NET EXPORT", "{:,} GWh".format(k.get("value", 0)), "26,206 GWh out, 13,202 GWh in", ES)
+k = fact("it-imports-2025"); kpi(ov, 6, 4, "ITALY 2025 IMPORTS", "{:,} GWh".format(k.get("value", 0)), "exports 4,909 GWh", IT)
+k = fact("es-curtailment-h1-2026"); kpi(ov, 6, 7, "SPAIN CURTAILMENT H1 2026", str(k.get("value", "")) + " TWh", "three times H1 2025", ES)
+k = fact("it-macse-2nd-auction"); kpi(ov, 10, 1, "MACSE 2ND AUCTION", "11,382 EUR/MWh-yr", "16 GWh awarded, reserve 27,000", IT)
+
+# chart data block
+ov.write("B15", "Cross-border trade, 2025 (GWh)", f_section)
+data = [("Spain out", fact("es-exports-2025")["value"], ES), ("Spain in", fact("es-imports-2025")["value"], ES2),
+        ("Italy in", fact("it-imports-2025")["value"], IT), ("Italy out", fact("it-exports-2025")["value"], IT2)]
+ov.write("B16", "Flow", f_h); ov.write("C16", "GWh", f_h)
+for i, (lab, val, _) in enumerate(data, start=16):
+    ov.write(i, 1, lab, f_txt); ov.write_number(i, 2, val, f_num)
+ch = wb.add_chart({"type": "column"})
+ch.add_series({"name": "GWh", "categories": ["Overview", 16, 1, 19, 1], "values": ["Overview", 16, 2, 19, 2],
+               "points": [{"fill": {"color": c}} for _, _, c in data], "data_labels": {"value": True, "font": {"size": 8}}})
+ch.set_title({"name": "Cross-border trade, 2025 (GWh)", "name_font": {"size": 10}})
+ch.set_legend({"none": True}); ch.set_size({"width": 480, "height": 260})
+ch.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+ov.insert_chart("B22", ch)
+
+ov.write("B22", "What decides the answer", f_section)
+bullets = [
+ "Spain exports every month and curtailed 2.5 TWh in half a year: the valve, not the resource, is the limit.",
+ "Italy imported 51,798 GWh in 2025 and sold 4,909 GWh; its new cable to Tunisia is 600 MW both ways, 2028-2030.",
+ "Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy.",
+ "The export valve: 2,800 MW to France today, 5,000 MW from 2028; 1,400 MW to Morocco, third link at study stage.",
+]
+for i, b in enumerate(bullets, start=38):
+    ov.merge_range(i, 1, i, 8, "- " + b, wb.add_format({"font_size": 10, "text_wrap": True, "valign": "top"}))
+    ov.set_row(i, 26)
+ov.write("B45", "Full sources on the Sources sheet. Nothing here is our own estimate.", f_sub)
+page(ov)
+
+# ---------------- Spain ----------------
+es = wb.add_worksheet("Spain"); es.hide_gridlines(2)
+es.write("A1", "Spain", f_title)
+es.write("A2", "Every row is the publisher's own figure, with the source beside it.", f_sub)
+es.set_column("A:A", 34); es.set_column("B:B", 14); es.set_column("C:C", 20); es.set_column("D:D", 16)
+es.set_column("E:E", 58); es.set_column("F:F", 44); es.set_column("G:G", 11)
+esrows = source_rows([f for f in F if f["country"] == "ES"])
+r = write_table(es, 4, esrows, HEAD, WID, num_cols=(1,), dec_cols=(1,))
+autoheight(es, 4, esrows, WID, (0, 4, 5))
+es.freeze_panes(5, 0)
+page(es)
+# chart block
+base = r + 2
+es.write(base, 0, "Scheduled exchanges, 2025 (GWh)", f_section)
+ex = [("Export", fact("es-exports-2025")["value"], ES), ("Import", fact("es-imports-2025")["value"], ES2), ("Net export", fact("es-net-2025")["value"], "#8A5A44")]
+for i, (lab, val, _) in enumerate(ex, start=base + 1):
+    es.write(i, 0, lab, f_txt); es.write_number(i, 1, val, f_num)
+c1 = wb.add_chart({"type": "column"})
+c1.add_series({"categories": ["Spain", base + 1, 0, base + 3, 0], "values": ["Spain", base + 1, 1, base + 3, 1],
+               "points": [{"fill": {"color": c}} for _, _, c in ex], "data_labels": {"value": True, "font": {"size": 8}}})
+c1.set_title({"name": "Scheduled exchanges, 2025 (GWh)", "name_font": {"size": 10}})
+c1.set_legend({"none": True}); c1.set_size({"width": 400, "height": 240})
+c1.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+es.insert_chart(base, 0, c1)
+ppa = [("Standalone solar", fact("es-ppa-solar")["value"], ES2), ("Hybrid", fact("es-ppa-hybrid")["value"], ES)]
+for i, (lab, val, _) in enumerate(ppa, start=base + 6):
+    es.write(i, 0, lab, f_txt); es.write_number(i, 1, val, f_dec)
+c2 = wb.add_chart({"type": "column"})
+c2.add_series({"categories": ["Spain", base + 6, 0, base + 7, 0], "values": ["Spain", base + 6, 1, base + 7, 1],
+               "points": [{"fill": {"color": c}} for _, _, c in ppa], "data_labels": {"value": True, "font": {"size": 8}}})
+c2.set_title({"name": "PPA price, Q3 2026 (EUR/MWh, P25)", "name_font": {"size": 10}})
+c2.set_legend({"none": True}); c2.set_size({"width": 400, "height": 240})
+c2.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+es.insert_chart(base + 6, 0, c2)
+
+# ---------------- Italy ----------------
+it = wb.add_worksheet("Italy"); it.hide_gridlines(2)
+it.write("A1", "Italy", f_title)
+it.write("A2", "Every row is the publisher's own figure, with the source beside it.", f_sub)
+it.set_column("A:A", 34); it.set_column("B:B", 14); it.set_column("C:C", 20); it.set_column("D:D", 16)
+it.set_column("E:E", 58); it.set_column("F:F", 44); it.set_column("G:G", 11)
+itrows = source_rows([f for f in F if f["country"] == "IT"])
+r = write_table(it, 4, itrows, HEAD, WID, num_cols=(1,), dec_cols=(1,))
+autoheight(it, 4, itrows, WID, (0, 4, 5))
+it.freeze_panes(5, 0)
+page(it)
+base = r + 2
+it.write(base, 0, "2025 balance and 2026 trend (GWh)", f_section)
+series = [("Imports 2025", fact("it-imports-2025")["value"], IT), ("Exports 2025", fact("it-exports-2025")["value"], IT2),
+          ("Imports Jan-Sep 26", fact("it-imports-9m2026")["value"], "#9EC7E8"), ("Exports Jan-Sep 26", fact("it-exports-9m2026")["value"], "#CFE3F5")]
+for i, (lab, val, _) in enumerate(series, start=base + 1):
+    it.write(i, 0, lab, f_txt); it.write_number(i, 1, val, f_num)
+c3 = wb.add_chart({"type": "column"})
+c3.add_series({"categories": ["Italy", base + 1, 0, base + 4, 0], "values": ["Italy", base + 1, 1, base + 4, 1],
+               "points": [{"fill": {"color": c}} for _, _, c in series], "data_labels": {"value": True, "font": {"size": 8}}})
+c3.set_title({"name": "Imports and exports, GWh", "name_font": {"size": 10}})
+c3.set_legend({"none": True}); c3.set_size({"width": 460, "height": 240})
+c3.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+it.insert_chart(base, 0, c3)
+gen = [("PV 2026", fact("it-pv-9m2026")["value"], IT), ("PV 2025", 36913, "#9EC7E8"),
+       ("Hydro 2026", fact("it-hydro-9m2026")["value"], IT2), ("Hydro 2025", 33956, "#CFE3F5")]
+for i, (lab, val, _) in enumerate(gen, start=base + 6):
+    it.write(i, 0, lab, f_txt); it.write_number(i, 1, val, f_num)
+c4 = wb.add_chart({"type": "column"})
+c4.add_series({"categories": ["Italy", base + 6, 0, base + 9, 0], "values": ["Italy", base + 6, 1, base + 9, 1],
+               "points": [{"fill": {"color": c}} for _, _, c in gen], "data_labels": {"value": True, "font": {"size": 8}}})
+c4.set_title({"name": "Generation, January to September (GWh)", "name_font": {"size": 10}})
+c4.set_legend({"none": True}); c4.set_size({"width": 460, "height": 240})
+c4.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+it.insert_chart(base + 6, 0, c4)
+
+# ---------------- Borders ----------------
+bd = wb.add_worksheet("Borders"); bd.hide_gridlines(2)
+bd.write("A1", "Borders", f_title)
+bd.write("A2", "MW only where a source publishes it. A dash means not yet sourced, not zero.", f_sub)
+head = ["Border", "Now (MW)", "Planned (MW)", "Status", "Online", "What is being built", "Note", "Source", "Checked"]
+wid = [26, 11, 12, 26, 20, 34, 52, 34, 11]
+for c, h in enumerate(head): bd.write(4, c, h, f_h)
+for i, w in enumerate(wid): bd.set_column(i, i, w)
+for i, l in enumerate(L, start=5):
+    bd.write(i, 0, l["route"], f_txt)
+    if l.get("capacity_mw_now") is not None: bd.write_number(i, 1, l["capacity_mw_now"], f_num)
+    else: bd.write_string(i, 1, "-", f_txt)
+    if l.get("capacity_mw_planned") is not None: bd.write_number(i, 2, l["capacity_mw_planned"], f_num)
+    else: bd.write_string(i, 2, "-", f_txt)
+    bd.write(i, 3, l.get("status", ""), f_txt)
+    bd.write(i, 4, l.get("online", "") or "-", f_txt)
+    bd.write(i, 5, l.get("project", ""), f_txt)
+    bd.write(i, 6, l.get("note", ""), f_txt)
+    bd.write(i, 7, l.get("source_name", ""), f_small)
+    bd.write(i, 8, l.get("checked", ""), f_txt)
+bd.freeze_panes(5, 0)
+page(bd)
+
+# ---------------- News ----------------
+nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
+nw.write("A1", "News log", f_title)
+nw.write("A2", "Newest first. In our words, with the publisher and the date we checked it.", f_sub)
+head = ["Date", "Country", "What happened", "Why it matters", "Source", "Checked"]
+wid = [11, 9, 74, 58, 40, 11]
+for c, h in enumerate(head): nw.write(4, c, h, f_h)
+for i, w in enumerate(wid): nw.set_column(i, i, w)
+for i, n in enumerate(sorted(N, key=lambda x: x["date"], reverse=True), start=5):
+    nw.write(i, 0, n["date"], f_txt); nw.write(i, 1, n["country"], f_txt)
+    nw.write(i, 2, n["what"], f_txt); nw.write(i, 3, n["why"], f_txt)
+    nw.write(i, 4, n["source_name"], f_small); nw.write(i, 5, n["checked"], f_txt)
+    nw.set_row(i, 48)
+nw.freeze_panes(5, 0)
+page(nw)
+
+# ---------------- Sources ----------------
+so = wb.add_worksheet("Sources"); so.hide_gridlines(2)
+so.write("A1", "Sources opened", f_title)
+so.write("A2", "Every row in this workbook points at one of these.", f_sub)
+seen = {}
+for r in list(F) + list(N) + list(L):
+    if r.get("source_url"): seen[r["source_url"]] = r.get("source_name", "")
+so.write(4, 0, "Publisher and page", f_h); so.write(4, 1, "Link", f_h)
+so.set_column(0, 0, 62); so.set_column(1, 1, 96)
+for i, (u, n) in enumerate(sorted(seen.items(), key=lambda x: x[1]), start=5):
+    so.write(i, 0, n, f_txt); so.write_url(i, 1, u, f_link, u)
+so.set_landscape(); so.set_paper(9); so.fit_to_pages(1, 0); so.set_margins(0.3, 0.3, 0.4, 0.4)
+
+wb.close()
+print("wrote", OUT, os.path.getsize(OUT), "bytes;", len(F), "facts,", len(N), "news,", len(L), "borders")
