@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-13T23:40+02:00",
-  "pass_no": 2,
+  "pass_no": 3,
   "note": "MW figures only where a source publishes them. A blank capacity means we have not sourced it yet, not that it is zero."
  },
  "interconnectors": [
@@ -65,12 +65,12 @@
    "id": "it-fr",
    "route": "Italy - France",
    "country": "IT",
-   "capacity_mw_now": null,
+   "capacity_mw_now": 4485,
    "capacity_mw_planned": null,
    "status": "operating",
    "project": "",
    "online": "",
-   "note": "44% of Italy's September 2026 imports (Terna). Capacity in MW not yet sourced.",
+   "note": "44% of Italy's September 2026 imports (Terna).  Capacity 2023, winter peak: 4,485 MW import, 1,995 MW export (ARERA).",
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "checked": "2026-12-13"
@@ -79,12 +79,12 @@
    "id": "it-ch",
    "route": "Italy - Switzerland",
    "country": "IT",
-   "capacity_mw_now": null,
+   "capacity_mw_now": 4572,
    "capacity_mw_planned": null,
    "status": "operating",
    "project": "",
    "online": "",
-   "note": "36% of Italy's September 2026 imports (Terna). Capacity in MW not yet sourced.",
+   "note": "36% of Italy's September 2026 imports (Terna).  Capacity 2023, winter peak: 4,572 MW import, 1,810 MW export (ARERA).",
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "checked": "2026-12-13"
@@ -93,12 +93,12 @@
    "id": "it-gr",
    "route": "Italy - Greece",
    "country": "IT",
-   "capacity_mw_now": null,
+   "capacity_mw_now": 500,
    "capacity_mw_planned": null,
    "status": "operating",
    "project": "",
    "online": "",
-   "note": "24% of Italy's September 2026 exports (Terna). Capacity in MW not yet sourced.",
+   "note": "24% of Italy's September 2026 exports (Terna).  Capacity 2023, winter peak: 500 MW import, 500 MW export (ARERA).",
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "checked": "2026-12-13"
@@ -112,7 +112,7 @@
    "status": "operating",
    "project": "",
    "online": "",
-   "note": "All present in Terna's foreign exchange tables; shares and capacities not yet sourced.",
+   "note": "Slovenia 753 MW import and 660 MW export, Austria 325 and 100, Montenegro 600 and 600, winter peak 2023 (ARERA). Malta is not in ARERA's table. Shares of Italian trade not yet sourced by border.",
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "checked": "2026-12-13"
