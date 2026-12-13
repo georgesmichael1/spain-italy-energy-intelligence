@@ -131,10 +131,8 @@ function diverge(pts,opts={}){
     const y=p.v<0?zero:zero-hgt;
     s+=`<rect x="${x}" y="${y}" width="${bwid}" height="${Math.max(hgt,1)}" rx="2" fill="${p.v<0?'#c8443c':'#2b6cb0'}"/>`;
     s+=`<text x="${x+bwid/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(p.period.slice(2))}</text>`;
-    s+=`<text x="${x+bwid/2}" y="${p.v<0?y+hgt+12:y-4}" text-anchor="middle" font-size="9">${fmt(Math.round(Math.abs(p.v)))}</text>`;
+    s+=`<text x="${x+bwid/2}" y="${y+13}" text-anchor="middle" font-size="9" fill="#fff">${fmt(Math.round(Math.abs(p.v)))}</text>`;
   });
-  s+=`<text x="${pad.l-8}" y="${zero-h*0.28}" text-anchor="end" fill="#6b7785">export</text>`;
-  s+=`<text x="${pad.l-8}" y="${zero+h*0.32}" text-anchor="end" fill="#6b7785">import</text>`;
   return s+`</svg>`;
 }
 
@@ -234,7 +232,7 @@ pages.spain=()=>{
       ${srcLine(['es-curtailment-h1-2026','es-grid-saturation'])}</div>
   </div>
   <div class="card" style="margin-top:12px"><h3>Spain: monthly net balance by border</h3>
-    <div class="hint">GWh, October 2025 to October 2026, Red Eléctrica's own monthly table. Bars below the line are net exports; the number is the size of the balance.</div>
+    <div class="hint">GWh, October 2025 to October 2026, Red Eléctrica's own monthly table. Bars below the line are net exports; the number inside each bar is the size of the balance.</div>
     ${diverge((state.series&&state.series[0]?state.series[0].points:[]).map(p=>({period:p.period,v:p.total})))}
     ${srcLine(['es-balance-oct-2026'])}
   </div>`;
