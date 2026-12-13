@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "updated": "2026-12-13T23:40+02:00",
+  "pass_no": 1,
+  "note": "MW figures only where a source publishes them. A blank capacity means we have not sourced it yet, not that it is zero."
+ },
+ "interconnectors": [
+  {
+   "id": "es-fr",
+   "route": "Spain - France",
+   "country": "ES",
+   "capacity_mw_now": 2800,
+   "capacity_mw_planned": 5000,
+   "status": "operating; upgrade under construction",
+   "project": "Bay of Biscay (Gatika - Cubnezais), 2 x 1,000 MW",
+   "online": "2028 (testing from mid-2027)",
+   "note": "All authorisations obtained; works under way on both sides.",
+   "source_name": "INELFE project page",
+   "source_url": "https://www.inelfe.eu/en/projects/bay-biscay",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-ma",
+   "route": "Spain - Morocco",
+   "country": "ES",
+   "capacity_mw_now": 1400,
+   "capacity_mw_planned": 2100,
+   "status": "operating; third link at study stage",
+   "project": "Third Strait of Gibraltar link, 700 MW, EUR 434.6m",
+   "online": "around 2030",
+   "note": "In the 2025-2030 network plan. Strategic environmental declaration 3 Nov 2026 is not a construction approval; CNMC questioned the cost; no start date.",
+   "source_name": "The North Africa Post, 19 November 2026",
+   "source_url": "https://northafricapost.com/101712-third-morocco-spain-power-link-cost-revised-to-e434-6-mln.html",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "it-tn",
+   "route": "Italy - Tunisia",
+   "country": "IT",
+   "capacity_mw_now": 0,
+   "capacity_mw_planned": 600,
+   "status": "under construction",
+   "project": "ELMED, 600 MW both ways, about 220 km",
+   "online": "announced 2028-2030",
+   "note": "Converter stations Partanna (Sicily) and Mlaabi (Cap Bon) to Hitachi Energy, about EUR 770m; cable to Prysmian, about EUR 460m; total about EUR 1.42bn.",
+   "source_name": "AIUS, 4 November 2026",
+   "source_url": "https://aius.tn/elmed-gathers-pace-tunisia-italy-interconnector/",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-pt",
+   "route": "Spain - Portugal",
+   "country": "ES",
+   "capacity_mw_now": null,
+   "capacity_mw_planned": null,
+   "status": "operating",
+   "project": "",
+   "online": "",
+   "note": "Balance was export-oriented every month of 2025 (REE). Capacity in MW not yet sourced.",
+   "source_name": "Red Eléctrica, scheduled cross-border exchanges",
+   "source_url": "https://www.sistemaelectrico-ree.es/en/spanish-electricity-system/exchanges/scheduled-cross-border-electricity-exchanges",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "it-fr",
+   "route": "Italy - France",
+   "country": "IT",
+   "capacity_mw_now": null,
+   "capacity_mw_planned": null,
+   "status": "operating",
+   "project": "",
+   "online": "",
+   "note": "44% of Italy's September 2026 imports (Terna). Capacity in MW not yet sourced.",
+   "source_name": "Terna monthly report, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "it-ch",
+   "route": "Italy - Switzerland",
+   "country": "IT",
+   "capacity_mw_now": null,
+   "capacity_mw_planned": null,
+   "status": "operating",
+   "project": "",
+   "online": "",
+   "note": "36% of Italy's September 2026 imports (Terna). Capacity in MW not yet sourced.",
+   "source_name": "Terna monthly report, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "it-gr",
+   "route": "Italy - Greece",
+   "country": "IT",
+   "capacity_mw_now": null,
+   "capacity_mw_planned": null,
+   "status": "operating",
+   "project": "",
+   "online": "",
+   "note": "24% of Italy's September 2026 exports (Terna). Capacity in MW not yet sourced.",
+   "source_name": "Terna monthly report, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "it-si-at-me-mt",
+   "route": "Italy - Slovenia, Austria, Montenegro, Malta",
+   "country": "IT",
+   "capacity_mw_now": null,
+   "capacity_mw_planned": null,
+   "status": "operating",
+   "project": "",
+   "online": "",
+   "note": "All present in Terna's foreign exchange tables; shares and capacities not yet sourced.",
+   "source_name": "Terna monthly report, September 2026",
+   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+   "checked": "2026-12-13"
+  }
+ ]
+}
