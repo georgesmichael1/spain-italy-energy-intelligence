@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-13T23:35+02:00",
-  "pass_no": 1,
+  "updated": "2026-12-14T00:10+02:00",
+  "pass_no": 2,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 31
+  "count": 36
  },
  "facts": [
   {
@@ -440,6 +440,193 @@
    "source_url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
    "published": "2025-12-19",
    "checked": "2026-12-13"
+  },
+  {
+   "id": "es-balance-oct-2026",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Net international balance, October 2026 (REE sign: negative is net export)",
+   "value": -1841.09,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "Imports 911.09 GWh, exports -2,752.18 GWh in the same table.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Intercambios internacionales (XLSX)",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "published": "2026-12-02",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-fr-oct-2026",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Balance with France, October 2026 (negative is net export)",
+   "value": 504.32,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "A net import month from France, after four export months in a row from June to September 2026.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Intercambios internacionales (XLSX)",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "published": "2026-12-02",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-pt-oct-2026",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Balance with Portugal, October 2026 (negative is net export)",
+   "value": -1777.78,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "The largest single flow of the month, and the largest export to Portugal in the thirteen months in this file.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Intercambios internacionales (XLSX)",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "published": "2026-12-02",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-ma-oct-2026",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Balance with Morocco, October 2026 (negative is net export)",
+   "value": -545.46,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "Export every month in the file.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Intercambios internacionales (XLSX)",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "published": "2026-12-02",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "es-pt-capacity",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Exchange capacity with Portugal after the July 2026 link",
+   "value": "4,200 MW Spain to Portugal; 3,500 MW Portugal to Spain",
+   "unit": "MW",
+   "period": "from 2 July 2026",
+   "note": "The new 400 kV Pontevedra-Viana do Castelo link added about 1,000 MW. Beariz and Fontefría substations on the Spanish side.",
+   "source_name": "Red Eléctrica press release, 2 July 2026",
+   "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
+   "published": "2026-07-02",
+   "checked": "2026-12-13"
+  }
+ ],
+ "series": [
+  {
+   "id": "es-monthly-balance",
+   "title": "Spain: monthly net balance by border (REE sign: negative is net export)",
+   "unit": "GWh",
+   "note": "Thirteen months, October 2025 to October 2026, exactly as the bulletin's balance table publishes them. No month is computed.",
+   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Intercambios internacionales (XLSX)",
+   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+   "checked": "2026-12-13",
+   "points": [
+    {
+     "period": "2025-10",
+     "andorra": -11.26246,
+     "france": 549.57595,
+     "morocco": -390.7548,
+     "portugal": -1431.130622,
+     "total": -1283.571932
+    },
+    {
+     "period": "2025-11",
+     "andorra": -12.24121,
+     "france": -34.789623,
+     "morocco": -315.850968,
+     "portugal": -821.398561,
+     "total": -1184.280362
+    },
+    {
+     "period": "2025-12",
+     "andorra": -24.35474,
+     "france": 735.256136,
+     "morocco": -360.212184,
+     "portugal": -737.779594,
+     "total": -387.090382
+    },
+    {
+     "period": "2026-01",
+     "andorra": -38.60852,
+     "france": -517.745464,
+     "morocco": -202.595472,
+     "portugal": -308.002284,
+     "total": -1066.95174
+    },
+    {
+     "period": "2026-02",
+     "andorra": -23.72567,
+     "france": -630.907724,
+     "morocco": -318.776904,
+     "portugal": 250.346473,
+     "total": -723.063825
+    },
+    {
+     "period": "2026-03",
+     "andorra": -22.94896,
+     "france": -608.835789,
+     "morocco": -243.613629,
+     "portugal": -435.330409,
+     "total": -1310.728787
+    },
+    {
+     "period": "2026-04",
+     "andorra": -1.86367,
+     "france": 423.12229,
+     "morocco": -429.530904,
+     "portugal": -1068.793808,
+     "total": -1077.066092
+    },
+    {
+     "period": "2026-05",
+     "andorra": -0.87021,
+     "france": 271.465613,
+     "morocco": -439.460424,
+     "portugal": -1223.078506,
+     "total": -1391.943527
+    },
+    {
+     "period": "2026-06",
+     "andorra": -12.14995,
+     "france": 268.671459,
+     "morocco": -437.810616,
+     "portugal": -1442.160757,
+     "total": -1623.449864
+    },
+    {
+     "period": "2026-07",
+     "andorra": -22.91068,
+     "france": 551.461978,
+     "morocco": -529.84152,
+     "portugal": -1613.674257,
+     "total": -1614.964479
+    },
+    {
+     "period": "2026-08",
+     "andorra": -24.71178,
+     "france": 441.346062,
+     "morocco": -502.118351,
+     "portugal": -1615.960818,
+     "total": -1701.444887
+    },
+    {
+     "period": "2026-09",
+     "andorra": -25.072987,
+     "france": 446.282037,
+     "morocco": -507.441025,
+     "portugal": -1616.460224,
+     "total": -1702.692199
+    },
+    {
+     "period": "2026-10",
+     "andorra": -22.173534,
+     "france": 504.321212,
+     "morocco": -545.461711,
+     "portugal": -1777.776522,
+     "total": -1841.090555
+    }
+   ]
   }
  ]
 }
