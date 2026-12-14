@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T13:10+02:00",
-    "pass_no": 28,
+    "updated": "2026-12-14T13:40+02:00",
+    "pass_no": 29,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -312,6 +312,17 @@
       "why": "The existence of the capacity market is not the variable; the parameters are. A firmness coefficient that treats a battery as a small fraction of firm capacity, or a duration requirement written for gas, would leave storage with little or nothing. Worth reading as the range of outcomes to plan against, not a forecast.",
       "source_name": "El Periodico de la Energia, 10 December 2026, reporting AleaSoft Energy Forecasting",
       "source_url": "https://elperiodicodelaenergia.com/el-diseno-del-mercado-de-capacidad-determinara-cuanto-mejora-la-rentabilidad-de-las-baterias-en-espana",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-09-it-net-exporter",
+      "date": "2026-12-09",
+      "country": "IT",
+      "theme": "trade",
+      "what": "Italy was a net exporter of electricity in the first eight days of December 2026, with six consecutive days of net export, which Staffetta quotidiana says is the longest run on record against two consecutive days in December 2022. Preliminary Terna data as analysed by Staffetta: 755 GWh exported against 373 GWh imported in the window, which it rounds to almost 0.4 TWh net. Days of net export in the year to 8 December: 11 in 2026 against one in 2021, three in 2022, none in 2023, three in 2024 and none in 2025. The driver named is German wholesale prices running above Italian ones on a wind lull in cold weather.",
+      "why": "This is the Italian export valve opening, and it opens on other people's scarcity rather than Italian surplus. For the second question it cuts against the simple version of the thesis: Italy can export when its neighbours are short, so a position built for export is an option on their scarcity, not a business plan. Note the figures are preliminary and second-hand through Staffetta, so they need Terna's own monthly numbers before they are treated as final.",
+      "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana on preliminary Terna data",
+      "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
       "checked": "2026-12-14"
     }
   ]
