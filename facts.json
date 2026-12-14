@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T01:50+02:00",
-  "pass_no": 6,
+  "updated": "2026-12-14T02:20+02:00",
+  "pass_no": 7,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 53
+  "count": 57
  },
  "facts": [
   {
@@ -747,6 +747,62 @@
    "source_name": "Flexibilidad Eléctrica, El BOE publica la orden del mercado de capacidad",
    "source_url": "https://flexibilidadelectrica.es/novedades/orden-mercado-de-capacidad-publicada",
    "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-queue-2026-10",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Generation queue: wind, solar PV and hybrid",
+   "value": "in service 76.8 GW; not in service with an access permit 71.3 GW; requested and in progress without an access permit 28.8 GW",
+   "unit": "GW",
+   "period": "at 31 October 2026",
+   "note": "The permitted-but-unbuilt pile is almost as large as everything in service.",
+   "source_name": "Red Eléctrica, Estado del acceso y conexión de la generación, data to 31 October 2026",
+   "source_url": "https://www.ree.es/es/operacion/desarrollo-sistema/acceso-conexion-red",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-queue-pv-2026-10",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Solar PV queue",
+   "value": "in service 22.5 GW; with a connection permit 39.8 GW; requested without a permit 13.1 GW",
+   "unit": "GW",
+   "period": "at 31 October 2026",
+   "note": "Wind for comparison: 23.8 GW in service, 15.5 GW permitted, 11.9 GW requested. Hybrid: 16.0 GW in service, 3.8 GW permitted.",
+   "source_name": "Red Eléctrica, Estado del acceso y conexión de la generación, data to 31 October 2026",
+   "source_url": "https://www.ree.es/es/operacion/desarrollo-sistema/acceso-conexion-red",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-queue-2026-09",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Connection requests held by Terna",
+   "value": 108,
+   "unit": "GW",
+   "period": "at September 2026",
+   "note": "Against about 2 GW ready to build, in the same presentation.",
+   "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
+   "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-ferx-award",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER-X capacity still to be awarded",
+   "value": 16,
+   "unit": "GW",
+   "period": "by 2027",
+   "note": "Stated alongside MACSE's up to 16 GWh to be awarded, in Terna's nine-month results presentation.",
+   "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
+   "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
+   "published": "2026-11-12",
    "checked": "2026-12-14"
   }
  ],
