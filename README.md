@@ -52,8 +52,8 @@ Working answer, to be tested as the store grows:
 
 ## What is not verified yet
 
-- Italian border capacities are sourced but old: ARERA's table stops at 2023, so Italy's 11,235 MW of import capacity and 5,665 MW of export capacity are 2023 winter peaks, not today's. A current Terna figure is needed.
-- Italy-Malta capacity: not in ARERA's table.
+- Italian border capacities are sourced but old: ARERA's table stops at 2023, so Italy's 11,235 MW of import capacity and 5,665 MW of export capacity are 2023 winter peaks, not today's. Re-checked on 14 December 2026 and still 2023. Terna now publishes the Switzerland and Italy border NTC only through the ENTSO-E transparency platform, which needs a registered API token, so a current figure needs either that token or Terna's own yearly NTC table for 2026.
+- Italy-Malta capacity is now sourced from the operators rather than ARERA: 200 MW bidirectional at 230 kV today (Enemalta), with a third cable, IC3, of 200 MW HVDC at 320 kV at basic engineering stage and no commissioning date (InterConnect Malta).
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
 - Italian prices are in the store month by month as GME band prices (F1, F2, F3), not as a single PUN average, so they are not yet on exactly the same footing as the Spanish series.
 - The convocatoria for the first Spanish capacity auction: price cap, firmness coefficients per technology, technology quotas, and the auction date.
@@ -62,6 +62,7 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 10, 14 December 2026, 03:55 Cairo.** Closed the Italy-Malta gap from the operators instead of the regulator: 200 MW bidirectional at 230 kV today between Malta and Sicily (Enemalta), and a third cable, IC3, of 200 MW HVDC at 320 kV at basic engineering stage, in TYNDP 2026 and proposed for the 2027 PCI list, with no date (InterConnect Malta). Added a Borders row for the link. Also re-checked ARERA's border table: still stops at 2023, and Terna now routes the Switzerland-Italy NTC through the ENTSO-E transparency platform, which needs a token, so that gap stays open with the reason recorded. 73 facts, 19 news items.
 - **Pass 9, 14 December 2026, 03:25 Cairo.** Italy's grid access is now allocated by microzone: Terna published the first microzone map of the transmission grid on 19 November 2026 under MASE decree 291 of 8 September 2026, with every municipality assigned to one microzone and open seasons at least quarterly. Added the published figures: 97.76 GW in operation, 45.15 GW authorised and 449.25 GW of requests nationally, Sicily eight microzones with 87.75 GW of requests against 7.27 GW in operation, Lombardy one microzone with 16.15 GW against over 13 GW. Kept Terna's own caution that perimeters are not connectable capacity. 71 facts, 18 news items.
 - **Pass 8, 14 December 2026, 02:55 Cairo.** Terna's own connection portal opened: 304.89 GW of renewable requests, 282.89 GW of storage requests, 120.50 GW of consumption requests at 31 October 2026; solar PV 3,447 requests for 138.36 GW, and 234 PV projects for 10.78 GW at ready to build. Flagged the definition gap against the 108 GW in Terna's results presentation. 60 facts, 17 news items.
 - **Pass 7b, 14 December 2026, 02:35 Cairo.** Added the "how to read this" cautions above: no Spanish convocatoria published, the Italian band differences are descriptive not tradable, and the third answer stays a set of hypotheses with the four tests named.
