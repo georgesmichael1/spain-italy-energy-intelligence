@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T00:20+02:00",
-    "pass_no": 48,
+    "updated": "2026-12-15T00:50+02:00",
+    "pass_no": 49,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 33
+    "count": 34
   },
   "news": [
     {
@@ -367,6 +367,17 @@
       "why": "Ceuta is the third Spanish link across the Strait, after the two to Morocco, and it is the only one inside the Spanish system: about 58 km of submarine cable, two circuits, energised from 13 March 2026 and connected definitively on 10 August 2026, with commercial scheduling due from 1 December. A court annulling authorisations after a link is already in service is the kind of regulatory risk that sits on top of any cross-border or cross-Strait capacity in Spain, and it is worth keeping beside the Morocco plan, whose third link is still at study stage.",
       "source_name": "El Periodico de la Energia, 14 December 2026, reporting Red Electrica's statement; Red Electrica press note 21 September 2026",
       "source_url": "https://elperiodicodelaenergia.com/red-electrica-colaborara-con-las-administraciones-publicas-para-asegurar-la-interconexion-peninsula-ceuta/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-15-it-econnextion",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna's download centre now serves the connection-request table behind the Econnextion view as a file: region, technology, connection stage, MW and number of applications, in one row each. The renewable table has 198 rows and the storage table 221. The largest single lines are Puglia solar with permits in hand at 19,065.7 MW across 440 applications, and Puglia stand-alone storage with permits in hand at 25,800.9 MW across 241 applications.",
+      "why": "This is the first cut of the Italian queue by stage and technology that we can check line by line, and it says where the permits actually are rather than how big the queue is. Puglia and Sicily lead on solar and onshore wind with permits; storage with permits concentrates in the same two regions. For the third question that is the map of where a buyer of ready projects would have to look, and it is a set of facts, not a conclusion.",
+      "source_name": "Terna, Download Center, Econnextion (FER and Accumuli tables), read 15 December 2026",
+      "source_url": "https://dati.terna.it/download-center",
       "checked": "2026-12-14"
     }
   ]
