@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T14:40+02:00",
-    "pass_no": 31,
+    "updated": "2026-12-14T15:10+02:00",
+    "pass_no": 32,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 155
+    "count": 158
   },
   "facts": [
     {
@@ -2175,6 +2175,48 @@
       "source_name": "Terna, Monthly Report on the Electricity System, April 2026 (English edition)",
       "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_april_26_EN_8ded8f982080543.pdf",
       "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-omie-avg-nov2026",
+      "country": "ES",
+      "theme": "price",
+      "metric": "Day-ahead market arithmetic average price",
+      "value": 167.89,
+      "unit": "EUR/MWh",
+      "period": "November 2026",
+      "note": "OMIE's own monthly series. Its October figure is 166.66 EUR/MWh, against the 166.59 the store carries from Red Electrica for the same month: two publishers, slightly different calculations, both kept side by side.",
+      "source_name": "OMIE, monthly arithmetic average price of the day-ahead market, 2026",
+      "source_url": "https://www.omie.es/es/market-results/annual/daily-market/daily-prices?scope=annual&year=2026",
+      "published": "2026-12",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-omie-max-nov2026",
+      "country": "ES",
+      "theme": "price",
+      "metric": "Highest daily average price in the month",
+      "value": 326.49,
+      "unit": "EUR/MWh",
+      "period": "November 2026",
+      "note": "OMIE's highest daily average in November 2026. October's was 324.72.",
+      "source_name": "OMIE, monthly arithmetic average price of the day-ahead market, 2026",
+      "source_url": "https://www.omie.es/es/market-results/annual/daily-market/daily-prices?scope=annual&year=2026",
+      "published": "2026-12",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-omie-min-nov2026",
+      "country": "ES",
+      "theme": "price",
+      "metric": "Lowest daily average price in the month",
+      "value": -0.5,
+      "unit": "EUR/MWh",
+      "period": "November 2026",
+      "note": "OMIE's lowest daily average in November 2026, a negative day. October's was -1.46.",
+      "source_name": "OMIE, monthly arithmetic average price of the day-ahead market, 2026",
+      "source_url": "https://www.omie.es/es/market-results/annual/daily-market/daily-prices?scope=annual&year=2026",
+      "published": "2026-12",
       "checked": "2026-12-14"
     }
   ],
