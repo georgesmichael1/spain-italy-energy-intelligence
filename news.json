@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-14T21:55+02:00",
-    "pass_no": 44,
+    "updated": "2026-12-14T22:55+02:00",
+    "pass_no": 46,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 24
+    "count": 32
   },
   "news": [
     {
@@ -345,6 +345,17 @@
       "why": "This is the mix a Spanish battery is arbitraging against: a majority-renewable system with gas still running a fifth of the time, and a demand that is flat to falling. It supports the case that value sits in flexibility and firm capacity rather than in adding more midday output.",
       "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
       "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-ic2-cable-sails",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "grid",
+      "what": "The submarine cable for Malta's second link to Sicily (IC2), about 100 km, was loaded onto the cable-laying vessel Electra at Nexans' Charleston plant and has set sail for Malta, expected by the end of December. Installation starts at Bahar ic-Caghaq, where the cable is pulled ashore through a 300-metre duct drilled under the coastline, then runs to Marina di Ragusa in two sections of about 50 km.",
+      "why": "Until this cable is in service Malta has a single 200 MW link to Italy, so the Italian export valve towards Malta stays small and any Italian surplus has almost nowhere to go south. A second 225 MW cable roughly doubles the island's import capacity and turns the Malta border into a real exit for Sicilian generation.",
+      "source_name": "TVM News, 14 December 2026",
+      "source_url": "https://tvmnews.mt/en/news/malta-italy-second-interconnector-cable-leaves-the-united-states-on-its-voyage-to-malta/",
       "checked": "2026-12-14"
     }
   ]
