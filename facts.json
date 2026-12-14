@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T12:40+02:00",
-    "pass_no": 27,
+    "updated": "2026-12-14T13:10+02:00",
+    "pass_no": 28,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 141
+    "count": 144
   },
   "facts": [
     {
@@ -1979,6 +1979,48 @@
       "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
       "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
       "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-microzones-legal-basis",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Legal basis of the microzone map",
+      "value": "DL Bollette and implementing decree 291/2026",
+      "unit": "decree",
+      "period": "in force",
+      "note": "Terna published the interactive microzone map under this decree. The microzones are the territorial reference for managing connection requests and for the maximum additional capacity Terna will compute for each.",
+      "source_name": "pv magazine Italia, 20 November 2026, reading Terna's microzone map",
+      "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+      "published": "2026-11-20",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-microzones-open-seasons",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Cadence of the microzone open seasons",
+      "value": "at least quarterly",
+      "unit": "cadence",
+      "period": "as published",
+      "note": "Within each open season a requester picks one of the minimum technical solutions published in the offer to try to obtain an attestation of the connection solution.",
+      "source_name": "pv magazine Italia, 20 November 2026, reading Terna's microzone map",
+      "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+      "published": "2026-11-20",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-microzones-puglia-count",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Microzones in Puglia",
+      "value": "8",
+      "unit": "microzones",
+      "period": "at 19 November 2026",
+      "note": "Sicily also has eight; Lombardy, Liguria, Valle d'Aosta and Umbria have one each.",
+      "source_name": "pv magazine Italia, 20 November 2026, reading Terna's microzone map",
+      "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+      "published": "2026-11-20",
       "checked": "2026-12-14"
     }
   ],
