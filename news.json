@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-14T22:55+02:00",
-    "pass_no": 46,
+    "updated": "2026-12-15T00:20+02:00",
+    "pass_no": 48,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 32
+    "count": 33
   },
   "news": [
     {
@@ -356,6 +356,17 @@
       "why": "Until this cable is in service Malta has a single 200 MW link to Italy, so the Italian export valve towards Malta stays small and any Italian surplus has almost nowhere to go south. A second 225 MW cable roughly doubles the island's import capacity and turns the Malta border into a real exit for Sicilian generation.",
       "source_name": "TVM News, 14 December 2026",
       "source_url": "https://tvmnews.mt/en/news/malta-italy-second-interconnector-cable-leaves-the-united-states-on-its-voyage-to-malta/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-ceuta-link-ruling",
+      "date": "2026-12-14",
+      "country": "ES",
+      "theme": "grid",
+      "what": "Spain's Supreme Court has annulled the authorisations for the Peninsula-Ceuta electricity interconnection, on the ground that the environmental impact assessment needs complementary cumulative and synergistic studies. The court did not question the need for the link or the siting of its substation. Red Electrica says the infrastructure has been finished since December 2025 and is in service, that it is ready to supply Ceuta from the Peninsula, and that it is waiting for the distributor to fix deficiencies found in its network.",
+      "why": "Ceuta is the third Spanish link across the Strait, after the two to Morocco, and it is the only one inside the Spanish system: about 58 km of submarine cable, two circuits, energised from 13 March 2026 and connected definitively on 10 August 2026, with commercial scheduling due from 1 December. A court annulling authorisations after a link is already in service is the kind of regulatory risk that sits on top of any cross-border or cross-Strait capacity in Spain, and it is worth keeping beside the Morocco plan, whose third link is still at study stage.",
+      "source_name": "El Periodico de la Energia, 14 December 2026, reporting Red Electrica's statement; Red Electrica press note 21 September 2026",
+      "source_url": "https://elperiodicodelaenergia.com/red-electrica-colaborara-con-las-administraciones-publicas-para-asegurar-la-interconexion-peninsula-ceuta/",
       "checked": "2026-12-14"
     }
   ]
