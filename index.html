@@ -1,334 +1,334 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spain and Italy: grid, market, news</title>
-<style>
-  :root{
-    --bg:#f4f6f8; --card:#ffffff; --ink:#1b2430; --muted:#6b7785; --line:#e2e7ec;
-    --es:#c8443c; --es2:#e9a13b; --it:#2b6cb0; --it2:#63b3ed; --ok:#2f855a;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-  #app{display:grid;grid-template-columns:216px 1fr;min-height:100vh}
-  aside{background:#fff;border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh}
-  aside h1{font-size:15px;margin:0 0 2px}
-  aside .sub{font-size:11px;color:var(--muted);margin-bottom:16px}
-  nav button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px 10px;border-radius:8px;font:inherit;color:var(--ink);cursor:pointer;margin-bottom:2px}
-  nav button:hover{background:#f0f3f6}
-  nav button.on{background:#1b2430;color:#fff}
-  nav .grp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px;padding-left:10px}
-  main{padding:18px 22px 40px}
-  header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;gap:16px;flex-wrap:wrap}
-  header h2{margin:0;font-size:20px}
-  header .meta{font-size:12px;color:var(--muted)}
-  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
-  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-  .kpi .lab{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-  .kpi .val{font-size:22px;font-weight:600;margin:4px 0 2px}
-  .kpi .sub{font-size:11px;color:var(--muted)}
-  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:12px}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-  .card h3{margin:0 0 2px;font-size:13px;font-weight:600}
-  .card .hint{font-size:11px;color:var(--muted);margin-bottom:10px}
-  .src{font-size:10.5px;color:var(--muted);margin-top:8px}
-  .src a{color:var(--muted)}
-  table{width:100%;border-collapse:collapse;font-size:12.5px}
-  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
-  .pill{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:99px;background:#eef2f6;color:#44505e}
-  .pill.es{background:#fdecea;color:#9b2c26}
-  .pill.it{background:#e8f1fa;color:#1d4e80}
-  .pill.ok{background:#e6f4ec;color:#22543d}
-  .list{margin:0;padding-left:16px}
-  .list li{margin-bottom:7px}
-  .note{background:#fffbea;border:1px solid #f2e2a8;border-radius:8px;padding:10px 12px;font-size:12px}
-  .empty{color:var(--muted);font-size:12px}
-  footer{margin-top:18px;font-size:11px;color:var(--muted)}
-  .chart text{font-size:10.5px;fill:#44505e}
-</style>
-</head>
-<body>
-<div id="app">
-  <aside>
-    <h1>Spain &amp; Italy</h1>
-    <div class="sub">grid, market, news<br><span id="updated">loading</span></div>
-    <nav id="nav">
-      <div class="grp">Read</div>
-      <button data-p="overview" class="on">Overview</button>
-      <button data-p="answers">Three answers</button>
-      <div class="grp">Country</div>
-      <button data-p="spain">Spain</button>
-      <button data-p="italy">Italy</button>
-      <div class="grp">Evidence</div>
-      <button data-p="borders">Borders</button>
-      <button data-p="news">News log</button>
-      <button data-p="sources">Sources</button>
-    </nav>
-  </aside>
-  <main>
-    <header>
-      <h2 id="title">Overview</h2>
-      <div class="meta">Every figure is the publisher's own. Source and date on each panel.</div>
-    </header>
-    <section id="view"></section>
-    <footer>Store: facts.json, news.json, interconnectors.json. Rebuilt each pass; nothing here is our own estimate.</footer>
-  </main>
-</div>
-<script>
+
+ 
+ 
+ 
+ 
+ Spain and Italy: grid, market, news 
+ 
+ :root{
+ --bg:#f4f6f8; --card:#ffffff; --ink:#1b2430; --muted:#6b7785; --line:#e2e7ec;
+ --es:#c8443c; --es2:#e9a13b; --it:#2b6cb0; --it2:#63b3ed; --ok:#2f855a;
+ }
+ *{box-sizing:border-box}
+ body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+ #app{display:grid;grid-template-columns:216px 1fr;min-height:100vh}
+ aside{background:#fff;border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh}
+ aside h1{font-size:15px;margin:0 0 2px}
+ aside .sub{font-size:11px;color:var(--muted);margin-bottom:16px}
+ nav button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px 10px;border-radius:8px;font:inherit;color:var(--ink);cursor:pointer;margin-bottom:2px}
+ nav button:hover{background:#f0f3f6}
+ nav button.on{background:#1b2430;color:#fff}
+ nav .grp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px;padding-left:10px}
+ main{padding:18px 22px 40px}
+ header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;gap:16px;flex-wrap:wrap}
+ header h2{margin:0;font-size:20px}
+ header .meta{font-size:12px;color:var(--muted)}
+ .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+ .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+ .kpi .lab{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+ .kpi .val{font-size:22px;font-weight:600;margin:4px 0 2px}
+ .kpi .sub{font-size:11px;color:var(--muted)}
+ .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:12px}
+ .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+ .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+ .card h3{margin:0 0 2px;font-size:13px;font-weight:600}
+ .card .hint{font-size:11px;color:var(--muted);margin-bottom:10px}
+ .src{font-size:10.5px;color:var(--muted);margin-top:8px}
+ .src a{color:var(--muted)}
+ table{width:100%;border-collapse:collapse;font-size:12.5px}
+ th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+ th{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+ .pill{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:99px;background:#eef2f6;color:#44505e}
+ .pill.es{background:#fdecea;color:#9b2c26}
+ .pill.it{background:#e8f1fa;color:#1d4e80}
+ .pill.ok{background:#e6f4ec;color:#22543d}
+ .list{margin:0;padding-left:16px}
+ .list li{margin-bottom:7px}
+ .note{background:#fffbea;border:1px solid #f2e2a8;border-radius:8px;padding:10px 12px;font-size:12px}
+ .empty{color:var(--muted);font-size:12px}
+ footer{margin-top:18px;font-size:11px;color:var(--muted)}
+ .chart text{font-size:10.5px;fill:#44505e}
+ 
+ 
+ 
+ 
+ 
+ Spain & Italy 
+ grid, market, news loading 
+ 
+ Read 
+ Overview 
+ Three answers 
+ Country 
+ Spain 
+ Italy 
+ Evidence 
+ Borders 
+ News log 
+ Sources 
+ 
+ 
+ 
+ 
+ Overview 
+ Every figure is the publisher's own. Source and date on each panel. 
+ 
+ 
+ Store: facts.json, news.json, interconnectors.json. Rebuilt each pass; nothing here is our own estimate. 
+ 
+ 
+ 
 const state={facts:[],news:[],links:[],meta:{}};
 const $=s=>document.querySelector(s);
 const fmt=n=>typeof n==='number'?n.toLocaleString('en-US'):n;
-const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&','<':'<','>':'>'}[c]));
 
 async function load(){
-  const [f,n,l]=await Promise.all(['facts.json','news.json','interconnectors.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
-  state.facts=f.facts; state.series=f.series||[]; state.news=n.news; state.links=l.interconnectors; state.meta=f.meta;
-  $('#updated').textContent='updated '+new Date(f.meta.updated).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+ const [f,n,l]=await Promise.all(['facts.json','news.json','interconnectors.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
+ state.facts=f.facts; state.series=f.series||[]; state.news=n.news; state.links=l.interconnectors; state.meta=f.meta;
+ $('#updated').textContent='updated '+new Date(f.meta.updated).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
 }
 
 function fact(id){return state.facts.find(x=>x.id===id)||{}}
 function srcLine(ids){
-  const seen=new Set(); const out=[];
-  ids.forEach(id=>{const f=fact(id); if(f.source_url&&!seen.has(f.source_url)){seen.add(f.source_url);out.push(`<a href="${f.source_url}" target="_blank" rel="noopener">${esc(f.source_name)}</a>`)}});
-  return `<div class="src">Source: ${out.join(' · ')}</div>`;
+ const seen=new Set(); const out=[];
+ ids.forEach(id=>{const f=fact(id); if(f.source_url&&!seen.has(f.source_url)){seen.add(f.source_url);out.push(` ${esc(f.source_name)} `)}});
+ return ` Source: ${out.join(' · ')} `;
 }
 
 /* ---------- tiny SVG bar chart ---------- */
 function bars(rows,opts={}){
-  const w=opts.w||520,h=opts.h||190,pad={t:14,r:12,b:34,l:64};
-  const max=Math.max(...rows.map(r=>Math.abs(r.v)),1);
-  const bw=(w-pad.l-pad.r)/rows.length;
-  const y=v=>h-pad.b-(Math.abs(v)/max)*(h-pad.t-pad.b);
-  let s=`<svg class="chart" viewBox="0 0 ${w} ${h}" width="100%" height="${h}">`;
-  [0,.25,.5,.75,1].forEach(t=>{const yy=h-pad.b-t*(h-pad.t-pad.b);s+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${yy}" y2="${yy}" stroke="#e8ecf0"/>`;s+=`<text x="${pad.l-8}" y="${yy+3}" text-anchor="end">${fmt(Math.round(max*t))}</text>`});
-  rows.forEach((r,i)=>{
-    const x=pad.l+i*bw+bw*0.18, bwidth=bw*0.64;
-    const top=y(r.v), height=Math.max(2,h-pad.b-top);
-    s+=`<rect x="${x}" y="${top}" width="${bwidth}" height="${height}" rx="3" fill="${r.c||'#2b6cb0'}"/>`;
-    s+=`<text x="${x+bwidth/2}" y="${top-4}" text-anchor="middle" font-weight="600">${esc(r.lab2||fmt(r.v))}</text>`;
-    s+=`<text x="${x+bwidth/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(r.lab)}</text>`;
-    if(r.lab3)s+=`<text x="${x+bwidth/2}" y="${h-pad.b+26}" text-anchor="middle" fill="#6b7785">${esc(r.lab3)}</text>`;
-  });
-  return s+`</svg>`;
+ const w=opts.w||520,h=opts.h||190,pad={t:14,r:12,b:34,l:64};
+ const max=Math.max(...rows.map(r=>Math.abs(r.v)),1);
+ const bw=(w-pad.l-pad.r)/rows.length;
+ const y=v=>h-pad.b-(Math.abs(v)/max)*(h-pad.t-pad.b);
+ let s=` `;
+ [0,.25,.5,.75,1].forEach(t=>{const yy=h-pad.b-t*(h-pad.t-pad.b);s+=` `;s+=` ${fmt(Math.round(max*t))} `});
+ rows.forEach((r,i)=>{
+ const x=pad.l+i*bw+bw*0.18, bwidth=bw*0.64;
+ const top=y(r.v), height=Math.max(2,h-pad.b-top);
+ s+=` `;
+ s+=` ${esc(r.lab2||fmt(r.v))} `;
+ s+=` ${esc(r.lab)} `;
+ if(r.lab3)s+=` ${esc(r.lab3)} `;
+ });
+ return s+` `;
 }
 
-
 function diverge(pts,opts={}){
-  const w=opts.w||860,h=opts.h||220,pad={t:16,r:14,b:44,l:70};
-  const vals=pts.map(p=>p.v);
-  const max=Math.max(...vals.map(Math.abs),1);
-  const zero=pad.t+(h-pad.t-pad.b)/2;
-  const scale=(h-pad.t-pad.b)/2/max;
-  const bw=(w-pad.l-pad.r)/pts.length;
-  let s=`<svg class="chart" viewBox="0 0 ${w} ${h}" width="100%" height="${h}">`;
-  s+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${zero}" y2="${zero}" stroke="#c9d2db"/>`;
-  pts.forEach((p,i)=>{
-    const x=pad.l+i*bw+bw*0.16, bwid=bw*0.68;
-    const hgt=Math.abs(p.v)*scale;
-    const y=p.v<0?zero:zero-hgt;
-    s+=`<rect x="${x}" y="${y}" width="${bwid}" height="${Math.max(hgt,1)}" rx="2" fill="${p.v<0?'#c8443c':'#2b6cb0'}"/>`;
-    s+=`<text x="${x+bwid/2}" y="${h-pad.b+14}" text-anchor="middle">${esc(p.period.slice(2))}</text>`;
-    s+=`<text x="${x+bwid/2}" y="${y+13}" text-anchor="middle" font-size="9" fill="#fff">${fmt(Math.round(Math.abs(p.v)))}</text>`;
-  });
-  return s+`</svg>`;
+ const w=opts.w||860,h=opts.h||220,pad={t:16,r:14,b:44,l:70};
+ const vals=pts.map(p=>p.v);
+ const max=Math.max(...vals.map(Math.abs),1);
+ const zero=pad.t+(h-pad.t-pad.b)/2;
+ const scale=(h-pad.t-pad.b)/2/max;
+ const bw=(w-pad.l-pad.r)/pts.length;
+ let s=` `;
+ s+=` `;
+ pts.forEach((p,i)=>{
+ const x=pad.l+i*bw+bw*0.16, bwid=bw*0.68;
+ const hgt=Math.abs(p.v)*scale;
+ const y=p.v<0?zero:zero-hgt;
+ s+=` `;
+ s+=` ${esc(p.period.slice(2))} `;
+ s+=` ${fmt(Math.round(Math.abs(p.v)))} `;
+ });
+ return s+` `;
 }
 
 /* ---------- pages ---------- */
 const pages={};
 
 pages.overview=()=>{
-  const k=[
-    ['Spain 2025 net export',fmt(13004)+' GWh', '26,206 GWh out, 13,202 GWh in','es'],
-    ['Italy 2025 imports',fmt(51798)+' GWh','exports 4,909 GWh','it'],
-    ['Spain curtailment H1 2026','2.5 TWh','3x H1 2025','es'],
-    ['MACSE 2nd auction','11,382 EUR/MWh-yr','16 GWh awarded, reserve 27,000','it']
-  ];
-  const rows=[
-    {lab:'Spain out',v:26206,c:'#c8443c',lab2:'26,206'},
-    {lab:'Spain in',v:13202,c:'#e9a13b',lab2:'13,202'},
-    {lab:'Italy in',v:51798,c:'#2b6cb0',lab2:'51,798'},
-    {lab:'Italy out',v:4909,c:'#63b3ed',lab2:'4,909'}
-  ];
-  const itNow=[{lab:'Imports 2026',v:41582,c:'#2b6cb0',lab2:'41,582'},{lab:'Imports 2025',v:38891,c:'#9ec7e8',lab2:'38,891'},{lab:'Exports 2026',v:2935,c:'#63b3ed',lab2:'2,935'},{lab:'Exports 2025',v:3637,c:'#cfe3f5',lab2:'3,637'}];
-  return `
-  <div class="kpis">${k.map(x=>`<div class="kpi"><div class="lab">${x[0]}</div><div class="val" style="color:${x[3]==='es'?'var(--es)':'var(--it)'}">${x[1]}</div><div class="sub">${x[2]}</div></div>`).join('')}</div>
-  <div class="grid">
-    <div class="card"><h3>Cross-border trade, 2025</h3><div class="hint">Electricity scheduled or imported, GWh</div>
-      ${bars(rows,{unit:'GWh'})}
-      ${srcLine(['es-exports-2025','it-imports-2025'])}
-    </div>
-    <div class="card"><h3>Italy, January to September</h3><div class="hint">2026 against 2025, GWh. Imports up, exports down.</div>
-      ${bars(itNow,{unit:'GWh'})}
-      ${srcLine(['it-imports-9m2026','it-exports-9m2026'])}
-    </div>
-  </div>
-  <div class="grid" style="margin-top:12px">
-    <div class="card"><h3>Borders and what is coming</h3>
-      <table><thead><tr><th>Border</th><th>Now</th><th>Planned</th><th>Online</th></tr></thead><tbody>
-      ${state.links.filter(l=>l.capacity_mw_planned).map(l=>`<tr><td>${esc(l.route)}<div class="hint" style="margin:2px 0 0">${esc(l.project)}</div></td><td>${l.capacity_mw_now?fmt(l.capacity_mw_now)+' MW':'—'}</td><td>${fmt(l.capacity_mw_planned)} MW</td><td>${esc(l.online)}</td></tr>`).join('')}
-      </tbody></table>${srcLine(['es-fr-biscay','es-ma-third-link','it-elmed'])}</div>
-    <div class="card"><h3>The queue is the asset</h3>
-      <table><thead><tr><th></th><th>Spain, Oct 2026</th><th>Italy, Sept 2026</th></tr></thead><tbody>
-        <tr><td>In service</td><td>76.8 GW</td><td>—</td></tr>
-        <tr><td>Permitted, not built</td><td>71.3 GW</td><td>—</td></tr>
-        <tr><td>Requested, no permit</td><td>28.8 GW</td><td>—</td></tr>
-        <tr><td>Connection requests held</td><td>—</td><td>108 GW (Sept, Terna results)</td></tr>
-        <tr><td>Renewable requests, Terna portal</td><td>—</td><td>304.89 GW (Oct)</td></tr>
-        <tr><td>Storage requests, Terna portal</td><td>—</td><td>282.89 GW (Oct)</td></tr>
-        <tr><td>Ready to build</td><td>—</td><td>about 2 GW (Sept); 10.78 GW solar (Oct)</td></tr>
-      </tbody></table>
-      <div class="hint" style="margin-top:8px">Spanish figures are wind, solar PV and hybrid together. The two Italian request figures are different measures and are not reconciled. A dash means the source does not publish that cut.</div>
-      ${srcLine(['es-queue-2026-10','it-queue-2026-09'])}</div>
-    <div class="card"><h3>What decides the answer</h3>
-      <ul class="list">
-        <li>Spain exports every month and curtails 2.5 TWh in half a year: the valve, not the resource, is the limit.</li>
-        <li>Italy imported 51,798 GWh in 2025 and sold 4,909 GWh, and its new link points to Tunisia, not to a buyer for Italian power.</li>
-        <li>Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy.</li>
-      </ul>
-      ${srcLine(['es-curtailment-h1-2026','it-net-exchange-9m2026','es-capmarket-first-auction'])}</div>
-  </div>`;
+ const k=[
+ ['Spain 2025 net export',fmt(13004)+' GWh', '26,206 GWh out, 13,202 GWh in','es'],
+ ['Italy 2025 imports',fmt(51798)+' GWh','exports 4,909 GWh','it'],
+ ['Spain curtailment H1 2026','2.5 TWh','3x H1 2025','es'],
+ ['MACSE 2nd auction','11,382 EUR/MWh-yr','16 GWh awarded, reserve 27,000','it'],
+ ['Italy microzone requests','449.25 GW','Sicily alone 87.75 GW','it']
+ ];
+ const rows=[
+ {lab:'Spain out',v:26206,c:'#c8443c',lab2:'26,206'},
+ {lab:'Spain in',v:13202,c:'#e9a13b',lab2:'13,202'},
+ {lab:'Italy in',v:51798,c:'#2b6cb0',lab2:'51,798'},
+ {lab:'Italy out',v:4909,c:'#63b3ed',lab2:'4,909'}
+ ];
+ const itNow=[{lab:'Imports 2026',v:41582,c:'#2b6cb0',lab2:'41,582'},{lab:'Imports 2025',v:38891,c:'#9ec7e8',lab2:'38,891'},{lab:'Exports 2026',v:2935,c:'#63b3ed',lab2:'2,935'},{lab:'Exports 2025',v:3637,c:'#cfe3f5',lab2:'3,637'}];
+ return `
+ ${k.map(x=>` ${x[0]} ${x[1]} ${x[2]} `).join('')} 
+ 
+ Cross-border trade, 2025 Electricity scheduled or imported, GWh 
+ ${bars(rows,{unit:'GWh'})}
+ ${srcLine(['es-exports-2025','it-imports-2025'])}
+ 
+ Italy, January to September 2026 against 2025, GWh. Imports up, exports down. 
+ ${bars(itNow,{unit:'GWh'})}
+ ${srcLine(['it-imports-9m2026','it-exports-9m2026'])}
+ 
+ 
+ 
+ Borders and what is coming 
+ Border Now Planned Online 
+ ${state.links.filter(l=>l.capacity_mw_planned).map(l=>` ${esc(l.route)} ${esc(l.project)} ${l.capacity_mw_now?fmt(l.capacity_mw_now)+' MW':'—'} ${fmt(l.capacity_mw_planned)} MW ${esc(l.online)} `).join('')}
+ ${srcLine(['es-fr-biscay','es-ma-third-link','it-elmed'])} 
+ The queue is the asset 
+ Spain, Oct 2026 Italy, Sept 2026 
+ In service 76.8 GW — 
+ Permitted, not built 71.3 GW — 
+ Requested, no permit 28.8 GW — 
+ Connection requests held — 108 GW (Sept, Terna results) 
+ Renewable requests, Terna portal — 304.89 GW (Oct) 
+ Storage requests, Terna portal — 282.89 GW (Oct) 
+ Ready to build — about 2 GW (Sept); 10.78 GW solar (Oct) 
+ 
+ Spanish figures are wind, solar PV and hybrid together. The two Italian request figures are different measures and are not reconciled. A dash means the source does not publish that cut. 
+ ${srcLine(['es-queue-2026-10','it-queue-2026-09'])} 
+ What decides the answer 
+ 
+ Spain exports every month and curtails 2.5 TWh in half a year: the valve, not the resource, is the limit. 
+ Italy imported 51,798 GWh in 2025 and sold 4,909 GWh, and its new link points to Tunisia, not to a buyer for Italian power. 
+ Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy. 
+ 
+ ${srcLine(['es-curtailment-h1-2026','it-net-exchange-9m2026','es-capmarket-first-auction'])} 
+ `;
 };
 
 pages.answers=()=>`
-  <div class="grid">
-    <div class="card"><h3>1. Do they export, and to whom</h3>
-      <p><span class="pill es">Spain</span> Net exporter for 50 months. 2025: 26,206 GWh out, 13,202 GWh in, net 13,004 GWh. Portugal, Morocco and Andorra were export balances every month; France in January to May and November.</p>
-      <p><span class="pill it">Italy</span> Structural importer. 2025: 51,798 GWh in, 4,909 GWh out, demand 311,324 GWh. September 2026 imports: France 44%, Switzerland 36%; exports: Switzerland 35%, Greece 24%.</p>
-      ${srcLine(['es-net-2025','es-balance-by-neighbour-2025','it-imports-2025','it-sep2026-import-mix'])}</div>
-    <div class="card"><h3>2. Build there and export elsewhere?</h3>
-      <p>The export route is a cable, and both countries' cables are small next to their fleets.</p>
-      <p><span class="pill es">Spain</span> 2,800 MW to France today, 5,000 MW in 2028 with the Bay of Biscay link. 1,400 MW to Morocco, third link at study stage for around 2030. Curtailment 2.5 TWh in H1 2026.</p>
-      <p><span class="pill it">Italy</span> ELMED to Tunisia, 600 MW both ways, 2028-2030, under construction. It imports Tunisian power as much as it exports Italian power.</p>
-      <p><b>Working hypothesis, not a conclusion:</b> the money is in the domestic market, in firm capacity, not in exporting electrons. The tests that would settle it are named on this page.</p>
-      ${srcLine(['es-fr-capacity-now','es-ma-capacity-now','it-elmed','es-curtailment-h1-2026'])}</div>
-  </div>
-  <div class="grid" style="margin-top:12px">
-    <div class="card"><h3>3. Highest gain for an early-to-mid development IPP</h3>
-      <div class="hint">Hypotheses, not conclusions. Each one has to survive four tests: hourly zonal spreads rather than monthly averages, round-trip efficiency and cycling cost against those spreads, whether the grid access can actually be used, and whether revenues can be stacked.</div>
-      <ul class="list">
-        <li><b>Spain, before the first capacity auction.</b> Scheme approved on 29 May 2026 at up to EUR 9,000m for 2026-2036; framework order in force since 17 September 2026; first auction expected early 2027, sealed-bid pay-as-bid. New investment can win up to 15 years, with 5 years to start service, or 9 under the exceptional quota.</li>
-        <li><b>Italy, the permitted projects that won nothing.</b> 16 GWh awarded at 11,382 against a 27,000 reserve; 67 GWh qualified, 43 GWh offered.</li>
-        <li><b>Hybrid over standalone.</b> Spain: 48.00 hybrid against 30.93 standalone, EUR/MWh, Q3 2026.</li>
-      </ul>
-      ${srcLine(['es-capmarket-eu-approval','es-capmarket-mechanics','it-macse-2nd-auction','es-ppa-hybrid','es-ppa-solar'])}</div>
-    <div class="card"><h3>What would break it</h3>
-      <ul class="list">
-        <li>Two Spanish decrees against permit speculation, in preparation: a bought queue position could lose value or transferability.</li>
-        <li>Italian auction rents compressing: MACSE average fell against the reserve; FER-X solar cleared at a 37.34% discount.</li>
-        <li>The convocatoria's firmness coefficients: a low coefficient for solar would shrink the firm megawatts a hybrid position can bid.</li>
-      </ul>
-      ${srcLine(['es-grid-saturation','it-ferx-pv','es-capmarket-first-auction'])}</div>
-  </div>`;
+ 
+ 1. Do they export, and to whom 
+ Spain Net exporter for 50 months. 2025: 26,206 GWh out, 13,202 GWh in, net 13,004 GWh. Portugal, Morocco and Andorra were export balances every month; France in January to May and November. 
+ Italy Structural importer. 2025: 51,798 GWh in, 4,909 GWh out, demand 311,324 GWh. September 2026 imports: France 44%, Switzerland 36%; exports: Switzerland 35%, Greece 24%. 
+ ${srcLine(['es-net-2025','es-balance-by-neighbour-2025','it-imports-2025','it-sep2026-import-mix'])} 
+ 2. Build there and export elsewhere? 
+ The export route is a cable, and both countries' cables are small next to their fleets. 
+ Spain 2,800 MW to France today, 5,000 MW in 2028 with the Bay of Biscay link. 1,400 MW to Morocco, third link at study stage for around 2030. Curtailment 2.5 TWh in H1 2026. 
+ Italy ELMED to Tunisia, 600 MW both ways, 2028-2030, under construction. It imports Tunisian power as much as it exports Italian power. 
+ Working hypothesis, not a conclusion: the money is in the domestic market, in firm capacity, not in exporting electrons. The tests that would settle it are named on this page. 
+ ${srcLine(['es-fr-capacity-now','es-ma-capacity-now','it-elmed','es-curtailment-h1-2026'])} 
+ 
+ 
+ 3. Highest gain for an early-to-mid development IPP 
+ Hypotheses, not conclusions. Each one has to survive four tests: hourly zonal spreads rather than monthly averages, round-trip efficiency and cycling cost against those spreads, whether the grid access can actually be used, and whether revenues can be stacked. 
+ 
+ Spain, before the first capacity auction. Scheme approved on 29 May 2026 at up to EUR 9,000m for 2026-2036; framework order in force since 17 September 2026; first auction expected early 2027, sealed-bid pay-as-bid. New investment can win up to 15 years, with 5 years to start service, or 9 under the exceptional quota. 
+ Italy, the permitted projects that won nothing. 16 GWh awarded at 11,382 against a 27,000 reserve; 67 GWh qualified, 43 GWh offered. 
+ Hybrid over standalone. Spain: 48.00 hybrid against 30.93 standalone, EUR/MWh, Q3 2026. 
+ 
+ ${srcLine(['es-capmarket-eu-approval','es-capmarket-mechanics','it-macse-2nd-auction','es-ppa-hybrid','es-ppa-solar'])} 
+ What would break it 
+ 
+ Two Spanish decrees against permit speculation, in preparation: a bought queue position could lose value or transferability. 
+ Italian auction rents compressing: MACSE average fell against the reserve; FER-X solar cleared at a 37.34% discount. 
+ The convocatoria's firmness coefficients: a low coefficient for solar would shrink the firm megawatts a hybrid position can bid. 
+ 
+ ${srcLine(['es-grid-saturation','it-ferx-pv','es-capmarket-first-auction'])} 
+ `;
 
 pages.spain=()=>{
-  const rows=[{lab:'Export 2025',v:26206,c:'#c8443c',lab2:'26,206'},{lab:'Import 2025',v:13202,c:'#e9a13b',lab2:'13,202'},{lab:'Net export',v:13004,c:'#8a5a44',lab2:'13,004'}];
-  const ppa=[{lab:'Standalone solar',v:30.93,c:'#e9a13b',lab2:'30.93'},{lab:'Hybrid',v:48.00,c:'#c8443c',lab2:'48.00'}];
-  return `<div class="grid">
-    <div class="card"><h3>Scheduled exchanges, 2025</h3><div class="hint">GWh, Red Eléctrica provisional data</div>${bars(rows,{unit:'GWh'})}${srcLine(['es-exports-2025','es-imports-2025','es-net-2025'])}</div>
-    <div class="card"><h3>PPA price, Q3 2026</h3><div class="hint">EUR/MWh, P25, LevelTen index</div>${bars(ppa,{unit:'EUR/MWh'})}${srcLine(['es-ppa-solar','es-ppa-hybrid'])}</div>
-  </div>
-  <div class="grid3" style="margin-top:12px">
-    <div class="card"><h3>Export capacity</h3>
-      <p style="font-size:22px;margin:6px 0 2px;font-weight:600">2,800 <span style="font-size:13px;color:#6b7785">MW to France today</span></p>
-      <p style="font-size:22px;margin:0 0 2px;font-weight:600">5,000 <span style="font-size:13px;color:#6b7785">MW from 2028</span></p>
-      <p style="font-size:22px;margin:0;font-weight:600">1,400 <span style="font-size:13px;color:#6b7785">MW to Morocco</span></p>
-      ${srcLine(['es-fr-capacity-now','es-fr-biscay','es-ma-capacity-now'])}</div>
-    <div class="card"><h3>Capacity market</h3>
-      <ul class="list"><li>Approved by the Commission on 29 May 2026, up to EUR 9,000m for 2026 to 2036.</li><li>Framework order TED/966/2026 published 17 September 2026 and in force.</li><li>First auction expected early 2027; each convocatoria sets the price cap, firmness coefficients, technology quotas and service period.</li><li>Service: 12 months for existing plant, up to 15 years for new investment; lead time 5 years, or up to 9 under an exceptional quota.</li></ul>
-      ${srcLine(['es-capmarket-eu-approval','es-capmarket-first-auction','es-capmarket-mechanics'])}</div>
-    <div class="card"><h3>Grid and curtailment</h3>
-      <p style="font-size:22px;margin:6px 0 2px;font-weight:600">2.5 <span style="font-size:13px;color:#6b7785">TWh curtailed, H1 2026</span></p>
-      <p style="font-size:22px;margin:0;font-weight:600">83.4% <span style="font-size:13px;color:#6b7785">of distribution networks saturated, Sept 2025</span></p>
-      ${srcLine(['es-curtailment-h1-2026','es-grid-saturation'])}</div>
-  </div>
-  <div class="card" style="margin-top:12px"><h3>Spain: monthly net balance by border</h3>
-    <div class="hint">GWh, October 2025 to October 2026, Red Eléctrica's own monthly table. Bars below the line are net exports; the number inside each bar is the size of the balance.</div>
-    ${diverge((state.series&&state.series[0]?state.series[0].points:[]).map(p=>({period:p.period,v:p.total})))}
-    ${srcLine(['es-balance-oct-2026'])}
-  </div>
-  <div class="card" style="margin-top:12px"><h3>Spain: day-ahead monthly average</h3>
-    <div class="hint">EUR/MWh, October 2025 to October 2026, Red Eléctrica's market table. Monthly maximum and minimum are in the store.</div>
-    ${bars((state.series&&state.series[1]?state.series[1].points:[]).map(p=>({lab:p.period.slice(2),v:p.avg,c:'#8a5a44',lab2:p.avg.toFixed(2)})),{w:860,h:210})}
-    ${srcLine(['es-dayahead-2026-10'])}
-  </div>`;
+ const rows=[{lab:'Export 2025',v:26206,c:'#c8443c',lab2:'26,206'},{lab:'Import 2025',v:13202,c:'#e9a13b',lab2:'13,202'},{lab:'Net export',v:13004,c:'#8a5a44',lab2:'13,004'}];
+ const ppa=[{lab:'Standalone solar',v:30.93,c:'#e9a13b',lab2:'30.93'},{lab:'Hybrid',v:48.00,c:'#c8443c',lab2:'48.00'}];
+ return ` 
+ Scheduled exchanges, 2025 GWh, Red Eléctrica provisional data ${bars(rows,{unit:'GWh'})}${srcLine(['es-exports-2025','es-imports-2025','es-net-2025'])} 
+ PPA price, Q3 2026 EUR/MWh, P25, LevelTen index ${bars(ppa,{unit:'EUR/MWh'})}${srcLine(['es-ppa-solar','es-ppa-hybrid'])} 
+ 
+ 
+ Export capacity 
+ 2,800 MW to France today 
+ 5,000 MW from 2028 
+ 1,400 MW to Morocco 
+ ${srcLine(['es-fr-capacity-now','es-fr-biscay','es-ma-capacity-now'])} 
+ Capacity market 
+ Approved by the Commission on 29 May 2026, up to EUR 9,000m for 2026 to 2036. Framework order TED/966/2026 published 17 September 2026 and in force. First auction expected early 2027; each convocatoria sets the price cap, firmness coefficients, technology quotas and service period. Service: 12 months for existing plant, up to 15 years for new investment; lead time 5 years, or up to 9 under an exceptional quota. 
+ ${srcLine(['es-capmarket-eu-approval','es-capmarket-first-auction','es-capmarket-mechanics'])} 
+ Grid and curtailment 
+ 2.5 TWh curtailed, H1 2026 
+ 83.4% of distribution networks saturated, Sept 2025 
+ ${srcLine(['es-curtailment-h1-2026','es-grid-saturation'])} 
+ 
+ Spain: monthly net balance by border 
+ GWh, October 2025 to October 2026, Red Eléctrica's own monthly table. Bars below the line are net exports; the number inside each bar is the size of the balance. 
+ ${diverge((state.series&&state.series[0]?state.series[0].points:[]).map(p=>({period:p.period,v:p.total})))}
+ ${srcLine(['es-balance-oct-2026'])}
+ 
+ Spain: day-ahead monthly average 
+ EUR/MWh, October 2025 to October 2026, Red Eléctrica's market table. Monthly maximum and minimum are in the store. 
+ ${bars((state.series&&state.series[1]?state.series[1].points:[]).map(p=>({lab:p.period.slice(2),v:p.avg,c:'#8a5a44',lab2:p.avg.toFixed(2)})),{w:860,h:210})}
+ ${srcLine(['es-dayahead-2026-10'])}
+ `;
 };
 
 pages.italy=()=>{
-  const y25=[{lab:'Imports',v:51798,c:'#2b6cb0',lab2:'51,798'},{lab:'Exports',v:4909,c:'#63b3ed',lab2:'4,909'},{lab:'Demand',v:311324,c:'#cbd5e0',lab2:'311,324'}];
-  const gen=[{lab:'PV 2026',v:44472,c:'#2b6cb0',lab2:'44,472'},{lab:'PV 2025',v:36913,c:'#9ec7e8',lab2:'36,913'},{lab:'Hydro 2026',v:27113,c:'#63b3ed',lab2:'27,113'},{lab:'Hydro 2025',v:33956,c:'#cfe3f5',lab2:'33,956'}];
-  return `<div class="grid">
-    <div class="card"><h3>2025 electricity balance</h3><div class="hint">GWh, Terna annual report</div>${bars(y25,{unit:'GWh'})}${srcLine(['it-imports-2025','it-exports-2025','it-demand-2025'])}</div>
-    <div class="card"><h3>Generation, January to September</h3><div class="hint">GWh, 2026 against 2025: solar up 20.5%, hydro down 20.2%</div>${bars(gen,{unit:'GWh'})}${srcLine(['it-pv-9m2026','it-hydro-9m2026'])}</div>
-  </div>
-  <div class="grid3" style="margin-top:12px">
-    <div class="card"><h3>Trade, January to September 2026</h3>
-      <p style="font-size:22px;margin:6px 0 2px;font-weight:600">41,582 <span style="font-size:13px;color:#6b7785">GWh imported, +6.9%</span></p>
-      <p style="font-size:22px;margin:0 0 2px;font-weight:600">2,935 <span style="font-size:13px;color:#6b7785">GWh exported, -19.3%</span></p>
-      <p style="font-size:22px;margin:0;font-weight:600">38,647 <span style="font-size:13px;color:#6b7785">GWh net foreign exchange, +9.6%</span></p>
-      ${srcLine(['it-imports-9m2026','it-exports-9m2026','it-net-exchange-9m2026'])}</div>
-    <div class="card"><h3>Price spread, September 2026</h3>
-      <p style="font-size:22px;margin:6px 0 2px;font-weight:600">62.5 <span style="font-size:13px;color:#6b7785">EUR/MWh against France</span></p>
-      <p style="font-size:22px;margin:0;font-weight:600">37.4 <span style="font-size:13px;color:#6b7785">EUR/MWh against Switzerland</span></p>
-      <p class="hint" style="margin-top:8px">That spread is what the cable monetises, not what a generator earns.</p>
-      ${srcLine(['it-spread-sep2026'])}</div>
-    <div class="card"><h3>Storage auctions and the new cable</h3>
-      <ul class="list"><li>MACSE 2nd auction: 16 GWh at 11,382 EUR/MWh-year, reserve 27,000, 15 years, operation 2029.</li><li>67 GWh qualified, 43 GWh offered.</li><li>ELMED to Tunisia: 600 MW both ways, about EUR 1.42bn, 2028-2030.</li></ul>
-      ${srcLine(['it-macse-2nd-auction','it-elmed'])}</div>
-  </div>
-  <div class="card" style="margin-top:12px"><h3>Prices, September 2026</h3>
-    <div class="hint">PUN and zonal spreads, EUR/MWh, Terna's monthly report.</div>
-    <p style="font-size:26px;margin:6px 0 2px;font-weight:600">207.5 <span style="font-size:13px;color:#6b7785">EUR/MWh PUN average, about +15% on the year</span></p>
-    <table style="margin-top:8px"><thead><tr><th>Zone</th><th>Against the PUN</th></tr></thead><tbody>
-      <tr><td>Sicily</td><td>+18.4</td></tr><tr><td>Calabria</td><td>+0.7</td></tr><tr><td>Centre-North</td><td>+0.2</td></tr>
-      <tr><td>South</td><td>+0.1</td></tr><tr><td>Central-South</td><td>+0.1</td></tr><tr><td>Sardinia</td><td>-1.4</td></tr><tr><td>North</td><td>-2.9</td></tr>
-    </tbody></table>
-    ${srcLine(['it-pun-2026-09','it-zonal-2026-09'])}</div>
-  <div class="card" style="margin-top:12px"><h3>Italy: average purchase price by band</h3>
-    <div class="hint">EUR/MWh, 2026 to November, GME's monthly PDFs. Peak (F1), mid-level (F2) and off-peak (F3) as ARERA defines them.</div>
-    ${bars((state.series&&state.series[2]?state.series[2].points:[]).map(p=>({lab:p.period.slice(2),v:p.f1,c:'#2b6cb0',lab2:p.f1.toFixed(0)})),{w:860,h:210})}
-    <div class="hint">Peak band shown. Off-peak in the same months runs from 105.30 (February) to 225.05 (November).</div>
-    ${srcLine(['it-price-bands-2026-11'])}</div>`;
+ const y25=[{lab:'Imports',v:51798,c:'#2b6cb0',lab2:'51,798'},{lab:'Exports',v:4909,c:'#63b3ed',lab2:'4,909'},{lab:'Demand',v:311324,c:'#cbd5e0',lab2:'311,324'}];
+ const gen=[{lab:'PV 2026',v:44472,c:'#2b6cb0',lab2:'44,472'},{lab:'PV 2025',v:36913,c:'#9ec7e8',lab2:'36,913'},{lab:'Hydro 2026',v:27113,c:'#63b3ed',lab2:'27,113'},{lab:'Hydro 2025',v:33956,c:'#cfe3f5',lab2:'33,956'}];
+ return ` 
+ 2025 electricity balance GWh, Terna annual report ${bars(y25,{unit:'GWh'})}${srcLine(['it-imports-2025','it-exports-2025','it-demand-2025'])} 
+ Generation, January to September GWh, 2026 against 2025: solar up 20.5%, hydro down 20.2% ${bars(gen,{unit:'GWh'})}${srcLine(['it-pv-9m2026','it-hydro-9m2026'])} 
+ 
+ 
+ Trade, January to September 2026 
+ 41,582 GWh imported, +6.9% 
+ 2,935 GWh exported, -19.3% 
+ 38,647 GWh net foreign exchange, +9.6% 
+ ${srcLine(['it-imports-9m2026','it-exports-9m2026','it-net-exchange-9m2026'])} 
+ Price spread, September 2026 
+ 62.5 EUR/MWh against France 
+ 37.4 EUR/MWh against Switzerland 
+ That spread is what the cable monetises, not what a generator earns. 
+ ${srcLine(['it-spread-sep2026'])} 
+ Storage auctions and the new cable 
+ MACSE 2nd auction: 16 GWh at 11,382 EUR/MWh-year, reserve 27,000, 15 years, operation 2029. 67 GWh qualified, 43 GWh offered. ELMED to Tunisia: 600 MW both ways, about EUR 1.42bn, 2028-2030. 
+ ${srcLine(['it-macse-2nd-auction','it-elmed'])} 
+ 
+ Prices, September 2026 
+ PUN and zonal spreads, EUR/MWh, Terna's monthly report. 
+ 207.5 EUR/MWh PUN average, about +15% on the year 
+ Zone Against the PUN 
+ Sicily +18.4 Calabria +0.7 Centre-North +0.2 
+ South +0.1 Central-South +0.1 Sardinia -1.4 North -2.9 
+ 
+ ${srcLine(['it-pun-2026-09','it-zonal-2026-09'])} 
+ Italy: average purchase price by band 
+ EUR/MWh, 2026 to November, GME's monthly PDFs. Peak (F1), mid-level (F2) and off-peak (F3) as ARERA defines them. 
+ ${bars((state.series&&state.series[2]?state.series[2].points:[]).map(p=>({lab:p.period.slice(2),v:p.f1,c:'#2b6cb0',lab2:p.f1.toFixed(0)})),{w:860,h:210})}
+ Peak band shown. Off-peak in the same months runs from 105.30 (February) to 225.05 (November). 
+ ${srcLine(['it-price-bands-2026-11'])} `;
 };
 
 pages.borders=()=>`
-  <div class="card"><h3>Every border in the store</h3><div class="hint">MW only where a source publishes it. A dash means not yet sourced, not zero.</div>
-  <table><thead><tr><th>Border</th><th>Now</th><th>Planned</th><th>Status</th><th>Online</th><th>Note</th></tr></thead><tbody>
-  ${state.links.map(l=>`<tr><td><b>${esc(l.route)}</b></td><td>${l.capacity_mw_now!=null?fmt(l.capacity_mw_now)+' MW':'—'}</td><td>${l.capacity_mw_planned!=null?fmt(l.capacity_mw_planned)+' MW':'—'}</td><td>${esc(l.status)}</td><td>${esc(l.online||'—')}</td><td style="max-width:340px">${esc(l.note)}<div class="src"><a href="${l.source_url}" target="_blank" rel="noopener">${esc(l.source_name)}</a></div></td></tr>`).join('')}
-  </tbody></table></div>`;
+ Every border in the store MW only where a source publishes it. A dash means not yet sourced, not zero. 
+ Border Now Planned Status Online Note 
+ ${state.links.map(l=>` ${esc(l.route)} ${l.capacity_mw_now!=null?fmt(l.capacity_mw_now)+' MW':'—'} ${l.capacity_mw_planned!=null?fmt(l.capacity_mw_planned)+' MW':'—'} ${esc(l.status)} ${esc(l.online||'—')} ${esc(l.note)} ${esc(l.source_name)} `).join('')}
+ `;
 
 pages.news=()=>`
-  <div class="card"><h3>News log</h3><div class="hint">Newest first. Each item in our words, with the publisher and the date we checked it.</div>
-  ${state.news.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(n=>`
-    <div style="padding:10px 0;border-bottom:1px solid var(--line)">
-      <div><span class="pill ${n.country==='ES'?'es':'it'}">${n.country}</span> <b>${esc(n.date)}</b></div>
-      <div style="margin:4px 0">${esc(n.what)}</div>
-      <div style="color:#44505e"><b>Why it matters:</b> ${esc(n.why)}</div>
-      <div class="src"><a href="${n.source_url}" target="_blank" rel="noopener">${esc(n.source_name)}</a></div>
-    </div>`).join('')}</div>`;
+ News log Newest first. Each item in our words, with the publisher and the date we checked it. 
+ ${state.news.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(n=>`
+ 
+ ${n.country} ${esc(n.date)} 
+ ${esc(n.what)} 
+ Why it matters: ${esc(n.why)} 
+ ${esc(n.source_name)} 
+ `).join('')} `;
 
 pages.sources=()=>{
-  const m=new Map();
-  [...state.facts,...state.news,...state.links].forEach(r=>{if(r.source_url)m.set(r.source_url,r.source_name)});
-  return `<div class="card"><h3>Sources opened</h3><div class="hint">${m.size} publishers. Every row in the store points at one of these.</div>
-  <table><thead><tr><th>Publisher and page</th><th>Link</th></tr></thead><tbody>
-  ${[...m].map(([u,n])=>`<tr><td>${esc(n)}</td><td><a href="${u}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,72))}${u.length>80?'…':''}</a></td></tr>`).join('')}
-  </tbody></table></div>`;
+ const m=new Map();
+ [...state.facts,...state.news,...state.links].forEach(r=>{if(r.source_url)m.set(r.source_url,r.source_name)});
+ return ` Sources opened ${m.size} publishers. Every row in the store points at one of these. 
+ Publisher and page Link 
+ ${[...m].map(([u,n])=>` ${esc(n)} ${esc(u.replace(/^https?:\/\//,'').slice(0,72))}${u.length>80?'…':''} `).join('')}
+ `;
 };
 
 function render(p){
-  $('#title').textContent={overview:'Overview',answers:'The three answers',spain:'Spain',italy:'Italy',borders:'Borders',news:'News log',sources:'Sources'}[p];
-  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));
-  $('#view').innerHTML=pages[p]();
-  location.hash=p;
+ $('#title').textContent={overview:'Overview',answers:'The three answers',spain:'Spain',italy:'Italy',borders:'Borders',news:'News log',sources:'Sources'}[p];
+ document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));
+ $('#view').innerHTML=pages[p]();
+ location.hash=p;
 }
 
 document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>render(b.dataset.p));
 load().then(()=>render((location.hash||'#overview').slice(1))).catch(e=>{
-  $('#view').innerHTML=`<div class="note">The data files could not be read here. Open the GitHub Pages link, or serve the folder, rather than the raw file. (${esc(e.message)})</div>`;
+ $('#view').innerHTML=` The data files could not be read here. Open the GitHub Pages link, or serve the folder, rather than the raw file. (${esc(e.message)}) `;
 });
-</script>
-</body>
-</html>
+ 
+ 
+ 
