@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T20:00+02:00",
-    "pass_no": 41,
+    "updated": "2026-12-14T21:15+02:00",
+    "pass_no": 43,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 179
+    "count": 184
   },
   "facts": [
     {
@@ -2511,6 +2511,76 @@
       "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
       "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
       "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-ref-pv",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER-X reference price, solar PV",
+      "value": 80,
+      "unit": "EUR/MWh",
+      "period": "FER X Definitivo, prices at publication",
+      "note": "The exercise price. The discount offered in a competitive procedure is applied to the upper price, 95 EUR/MWh, and the lower bound is 65 EUR/MWh.",
+      "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-ref-wind",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER-X reference price, wind",
+      "value": 85,
+      "unit": "EUR/MWh",
+      "period": "FER X Definitivo, prices at publication",
+      "note": "Upper price 95 EUR/MWh, lower bound 70 EUR/MWh.",
+      "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-ref-hydro",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER-X reference price, hydro",
+      "value": 90,
+      "unit": "EUR/MWh",
+      "period": "FER X Definitivo, prices at publication",
+      "note": "Upper price 105 EUR/MWh, lower bound 80 EUR/MWh.",
+      "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-bonus-asbestos",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER-X correction for PV built in place of asbestos roofing",
+      "value": 27,
+      "unit": "EUR/MWh",
+      "period": "FER X Definitivo, prices at publication",
+      "note": "Added to the awarded price for solar plants replacing eternit or asbestos.",
+      "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-bonus-floating",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER-X correction for PV built on water",
+      "value": 10,
+      "unit": "EUR/MWh",
+      "period": "FER X Definitivo, prices at publication",
+      "note": "Added to the awarded price for floating solar.",
+      "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
+      "published": "2026",
       "checked": "2026-12-14"
     }
   ],
