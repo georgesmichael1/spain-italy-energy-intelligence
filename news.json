@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T06:25+02:00",
-  "pass_no": 15,
+  "updated": "2026-12-14T07:25+02:00",
+  "pass_no": 17,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 23
+  "count": 24
  },
  "news": [
   {
@@ -257,6 +257,17 @@
    "why": "This is the other half of the Spanish case. The queue is not the asset if nothing behind it can be financed, and the capacity market is the only instrument on the table that would give a battery a fixed payment. It also means a buyer of a permitted position is buying an option on that payment, not a project.",
    "source_name": "merca2, 11 December 2026, citing Red Eléctrica and ASEALEN",
    "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-12-14-es-transitional-detail",
+   "date": "2026-12-14",
+   "country": "ES",
+   "theme": "market",
+   "what": "The order's transitional provision, read in full: from entry into force until the first service period from the main auction begins, transitional capacity auctions are to be held to cover demand. They carry the same characteristics as the main auctions except that one is held for each calendar year in that window, each covers an annual service period, they may be held simultaneously, and their firm power curve may carry a maximum price different from the main auctions.",
+   "why": "The first capacity contract available to a Spanish project is likely a one-year transitional award, possibly with its own price cap, and it could be held before the main auction is ever called. For planning, that means watching for a resolution covering a single calendar year, not only for the headline auction.",
+   "source_name": "BOE, Orden TED/966/2026, consolidated text",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
    "checked": "2026-12-14"
   }
  ]
