@@ -78,7 +78,7 @@ def source_rows(rows):
     """rows of facts -> table rows with source and link columns"""
     out = []
     for f in rows:
-        out.append([f["metric"], f.get("value"), f.get("unit"), f.get("period"), f.get("note", ""),
+        out.append([f["metric"], f.get("value"), (" " + f["unit"]) if f.get("unit") else "", f.get("period"), f.get("note", ""),
                     f.get("source_name", ""), f.get("checked", "")])
     return out
 
