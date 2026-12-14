@@ -97,6 +97,10 @@ k = fact("es-net-2025"); kpi(ov, 6, 1, "SPAIN 2025 NET EXPORT", "{:,} GWh".forma
 k = fact("it-imports-2025"); kpi(ov, 6, 4, "ITALY 2025 IMPORTS", "{:,} GWh".format(k.get("value", 0)), "exports 4,909 GWh", IT)
 k = fact("es-curtailment-h1-2026"); kpi(ov, 6, 7, "SPAIN CURTAILMENT H1 2026", str(k.get("value", "")) + " TWh", "three times H1 2025", ES)
 k = fact("it-macse-2nd-auction"); kpi(ov, 10, 1, "MACSE 2ND AUCTION", "11,382 EUR/MWh-yr", "16 GWh awarded, reserve 27,000", IT)
+k = fact("it-microzones-national-requests"); s2 = fact("it-microzones-sicily-requests")
+kpi(ov, 10, 4, "ITALY MICROZONE REQUESTS", "{:,.2f} GW".format(k.get("value", 0)), "Sicily alone {:,.2f} GW".format(s2.get("value", 0)), IT)
+k = fact("it-renewable-capacity-oct2026"); pv = fact("it-solar-capacity-oct2026"); st = fact("it-storage-energy-oct2026")
+kpi(ov, 10, 7, "ITALY RENEWABLES INSTALLED", "{:,.1f} GW".format(k.get("value", 0)), "{:,.1f} GW solar, {:,.1f} GWh storage".format(pv.get("value", 0), st.get("value", 0)), IT)
 
 # chart data block
 ov.write("B15", "Cross-border trade, 2025 (GWh)", f_section)
