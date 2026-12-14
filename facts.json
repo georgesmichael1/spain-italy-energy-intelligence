@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T05:58+02:00",
-  "pass_no": 14,
+  "updated": "2026-12-14T06:25+02:00",
+  "pass_no": 15,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 97
+  "count": 100
  },
  "facts": [
   {
@@ -1363,6 +1363,48 @@
    "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
    "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-battery-operating-2026-12",
+   "country": "ES",
+   "theme": "storage",
+   "metric": "Battery storage in operation",
+   "value": 323.9,
+   "unit": "MW",
+   "period": "December 2026",
+   "note": "Less than 1% of the capacity holding access and connection permits, as the article puts it.",
+   "source_name": "merca2, citing Red Eléctrica's December 2026 count and ASEALEN",
+   "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
+   "published": "2026-12-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-battery-permitted-2026-11",
+   "country": "ES",
+   "theme": "storage",
+   "metric": "Storage holding access and connection permits",
+   "value": 35000,
+   "unit": "MW",
+   "period": "November 2026",
+   "note": "The article states over 35,000 MW.",
+   "source_name": "merca2, citing Red Eléctrica's December 2026 count and ASEALEN",
+   "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
+   "published": "2026-12-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-battery-queue-2026-11",
+   "country": "ES",
+   "theme": "storage",
+   "metric": "Storage waiting in the authorisation queue",
+   "value": 14700,
+   "unit": "MW",
+   "period": "November 2026",
+   "note": null,
+   "source_name": "merca2, citing Red Eléctrica's December 2026 count and ASEALEN",
+   "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
+   "published": "2026-12-11",
    "checked": "2026-12-14"
   }
  ],
