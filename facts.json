@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T13:40+02:00",
-    "pass_no": 29,
+    "updated": "2026-12-14T14:15+02:00",
+    "pass_no": 30,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 147
+    "count": 154
   },
   "facts": [
     {
@@ -2063,6 +2063,104 @@
       "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana's reading of preliminary Terna data",
       "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
       "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-01",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 132.7,
+      "unit": "EUR/MWh",
+      "period": "January 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, January 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_gennaio_26_8de72eb920ebc63.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-02",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 114.4,
+      "unit": "EUR/MWh",
+      "period": "February 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, February 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_Mensile_febbraio_26_8dea05ecff70578.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-03",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 143.4,
+      "unit": "EUR/MWh",
+      "period": "March 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, March 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_marzo_26_8de9f99a71fa118.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-05",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 119.4,
+      "unit": "EUR/MWh",
+      "period": "May 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, May 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_maggio_26_8decd2d55474ac2.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-06",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 132.5,
+      "unit": "EUR/MWh",
+      "period": "June 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, June 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_giugno_26_8dee643711349c9.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-07",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 156.9,
+      "unit": "EUR/MWh",
+      "period": "July 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, July 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_luglio_26_8df0360bbb1bdee.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-08",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 180.0,
+      "unit": "EUR/MWh",
+      "period": "August 2026",
+      "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, August 2026 (Italian edition)",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_agosto_26_8df1eda13900c17.pdf",
+      "published": "2026",
       "checked": "2026-12-14"
     }
   ],
