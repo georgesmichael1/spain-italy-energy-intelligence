@@ -209,18 +209,21 @@ pages.answers=()=>`
     <div class="card"><h3>3. Highest gain for an early-to-mid development IPP</h3>
       <div class="hint">Hypotheses, not conclusions. Each one has to survive four tests: hourly zonal spreads rather than monthly averages, round-trip efficiency and cycling cost against those spreads, whether the grid access can actually be used, and whether revenues can be stacked.</div>
       <ul class="list">
-        <li><b>Spain, before the first capacity auction.</b> Scheme approved on 29 May 2026 at up to EUR 9,000m for 2026-2036; framework order in force since 17 September 2026; first auction expected early 2027, sealed-bid pay-as-bid. New investment can win up to 15 years, with 5 years to start service, or 9 under the exceptional quota.</li>
+        <li><b>Spain, before the first capacity auction.</b> Scheme approved on 29 May 2026 at up to EUR 9,000m for 2026-2036; framework order in force since 17 September 2026; no convocatoria published, so "early 2027" is an expectation, not a date. Transitional auctions are provided for, one per calendar year until the main auction service period begins, each covering a year and possibly with its own maximum price. New investment can win up to 15 years, with 5 years to start service, or 9 under the exceptional quota, and in main auctions new build must be renewable, storage or demand.</li>
+        <li><b>Spain's storage gap is the clearest asymmetry.</b> 323.9 MW of batteries in operation against more than 35,000 MW holding access and connection permits, with bankability named by the industry as the constraint. A permitted storage position is an option on a capacity payment, not a project.</li>
+        <li><b>Italy's storage is small against its build.</b> 20.2 GWh of electrochemical storage against 89.7 GW of installed renewables, with 6.2 GW added in the first ten months of 2026.</li>
         <li><b>Italy, the permitted projects that won nothing.</b> 16 GWh awarded at 11,382 against a 27,000 reserve; 67 GWh qualified, 43 GWh offered.</li>
         <li><b>Hybrid over standalone.</b> Spain: 48.00 hybrid against 30.93 standalone, EUR/MWh, Q3 2026.</li>
       </ul>
-      ${srcLine(['es-capmarket-eu-approval','es-capmarket-mechanics','it-macse-2nd-auction','es-ppa-hybrid','es-ppa-solar'])}</div>
+      ${srcLine(['es-capmarket-eu-approval','es-capmarket-transitional-period','es-battery-operating-2026-12','it-storage-energy-oct2026','it-renewable-capacity-oct2026','it-macse-2nd-auction','es-ppa-hybrid','es-ppa-solar'])}</div>
     <div class="card"><h3>What would break it</h3>
       <ul class="list">
         <li>Two Spanish decrees against permit speculation, in preparation: a bought queue position could lose value or transferability.</li>
         <li>Italian auction rents compressing: MACSE average fell against the reserve; FER-X solar cleared at a 37.34% discount.</li>
         <li>The convocatoria's firmness coefficients: a low coefficient for solar would shrink the firm megawatts a hybrid position can bid.</li>
+        <li>Zonal spreads that do not persist: Sicily was 18.4 EUR/MWh above the PUN in September 2026 and 15.7 below it in October, so a position priced on a zonal premium is exposed to that swing.</li>
       </ul>
-      ${srcLine(['es-grid-saturation','it-ferx-pv','es-capmarket-first-auction'])}</div>
+      ${srcLine(['es-grid-saturation','it-ferx-pv','es-capmarket-first-auction','it-pun-oct2026','it-zonal-sicily-oct2026'])}</div>
   </div>`;
 
 pages.spain=()=>{
