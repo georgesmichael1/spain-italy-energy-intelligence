@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-14T02:20+02:00",
-  "pass_no": 7,
+  "updated": "2026-12-14T02:55+02:00",
+  "pass_no": 8,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
  },
  "news": [
@@ -179,6 +179,17 @@
    "why": "Italy's queue is far larger than its ready-to-build pipeline. Any Italian entry has to start from a position already inside that queue, not from a fresh application.",
    "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
    "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-11-30-econnextion",
+   "date": "2026-11-30",
+   "country": "IT",
+   "theme": "grid",
+   "what": "Terna's own connection portal shows, at 31 October 2026, 304.89 GW of renewable requests, 282.89 GW of storage requests and 120.50 GW of consumption requests. Solar PV alone is 3,447 requests for 138.36 GW, and 234 PV projects for 10.78 GW are ready to build.",
+   "why": "The Italian queue is bigger than Terna's results presentation suggests, and the definition gap matters: 108 GW against 304.89 GW is not a revision, it is two different measures. Until we know which, treat the Italian queue size as a range.",
+   "source_name": "Terna, Econnextion connection dashboard, dati.terna.it/connessioni",
+   "source_url": "https://dati.terna.it/connessioni",
    "checked": "2026-12-14"
   }
  ]
