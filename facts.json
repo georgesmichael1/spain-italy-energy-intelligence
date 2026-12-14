@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T19:35+02:00",
-    "pass_no": 40,
+    "updated": "2026-12-14T20:00+02:00",
+    "pass_no": 41,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 176
+    "count": 179
   },
   "facts": [
     {
@@ -2466,6 +2466,48 @@
       "unit": "MWh",
       "period": "auction held 24 November 2026",
       "note": "Terna's own total: 16,000 MWh of capacity, 16,409.208 MWh of energy, 2,534.035 MW of injection power. All selected systems are lithium-ion batteries.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-systems",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage systems selected in the MACSE 2029 auction",
+      "value": 16,
+      "unit": "systems",
+      "period": "auction held 24 November 2026",
+      "note": "Terna lists sixteen awardees' systems. The largest are Enel Produzione at Corigliano-Rossano, BESS by Erry at Melfi, Field at Melfi, Enel Produzione at Priolo Gargallo, two A2A Storage systems at San Filippo del Mela, ACL SPV 2 at Palo del Colle and PVEXO Apollo 2 at Andria.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-largest-award",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Largest single award in the MACSE 2029 auction",
+      "value": 3399,
+      "unit": "MWh",
+      "period": "auction held 24 November 2026",
+      "note": "Enel Produzione, Corigliano-Rossano in the province of Cosenza, Sud e Calabria area. 3,460.866 MWh of energy selected, 549.517 MW of injection power.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-sardinia-award",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage selected in Sardinia in the MACSE 2029 auction",
+      "value": 531,
+      "unit": "MWh",
+      "period": "auction held 24 November 2026",
+      "note": "One system: W Selargius at Selargius, Cagliari. 553.125 MWh of energy, 89.447 MW of injection power. Sardinia received a single award while Sud e Calabria received nine.",
       "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
       "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
       "published": "2026-12-01",
