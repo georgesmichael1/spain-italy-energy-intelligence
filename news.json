@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T01:50+02:00",
-    "pass_no": 51,
+    "updated": "2026-12-15T02:20+02:00",
+    "pass_no": 52,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 36
+    "count": 37
   },
   "news": [
     {
@@ -400,6 +400,17 @@
       "why": "This is the frame every Spanish connection decision now sits inside, and it is the first thing in the store that says where the state is putting transmission money rather than how big the queue is. Two readings matter for the third answer: the international share is small next to the national programme, so the export valve stays a 2,010 M€ line item against 15,133 M€ of domestic reinforcement; and the constraint-relief and renewable-integration amounts are the government's own statement that the grid, not the resource, is what limits new plant. The parts overlap, so nothing here is added up.",
       "source_name": "BOE no. 294, 26 November 2026, publishing the Council of Ministers agreement of 20 November 2026",
       "source_url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24895.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-20-es-access-void",
+      "date": "2026-11-20",
+      "country": "ES",
+      "theme": "grid",
+      "what": "With the Horizonte 2030 plan approved, the access capacities at Spain's transmission nodes calculated on the previous H2026 scenarios cease to be valid. For two months Red Electrica suspends admission of access applications and the issuance of access permits at the nodes covered by the general criterion in article 7 of the access royal decree, and acceptability reports for distribution-connected requests. Analysis of the suspended procedures resumes on 27 January 2027 on the newly calculated capacities.",
+      "why": "This is the practical consequence of the plan for anyone developing in Spain: there is no current node-level access picture to plan against until late January 2027, and the queue does not move in the meantime. It also means any access map published before 20 November 2026, including the ones this store would otherwise rely on, describes the old plan. For the third answer the grid-access test now has a date attached rather than a range.",
+      "source_name": "Red Electrica, Conoce la capacidad de acceso (page updated after the Horizonte 2030 approval)",
+      "source_url": "https://www.ree.es/es/clientes/generador/acceso-conexion/conoce-la-capacidad-de-acceso",
       "checked": "2026-12-14"
     }
   ]
