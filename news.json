@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T03:55+02:00",
-  "pass_no": 10,
+  "updated": "2026-12-14T04:25+02:00",
+  "pass_no": 11,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 19
+  "count": 20
  },
  "news": [
   {
@@ -213,6 +213,17 @@
    "why": "Malta is a 200 MW valve into Sicily today and possibly 400 MW later. It is small against the island's 87.75 GW queue, but it is another route out of the zone with the highest prices, and it is not in ARERA's border table, so it is easy to miss.",
    "source_name": "Enemalta; InterConnect Malta (IC3 project page)",
    "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-11-23-it-october",
+   "date": "2026-11-23",
+   "country": "IT",
+   "theme": "system",
+   "what": "Terna's October 2026 figures: demand 25,784 GWh, up 0.4% on the year and up 4.7% over January to October at 271,559 GWh. Renewables produced 9,728 GWh and covered 37.7% of demand; solar was up 18.8% while wind fell 20% and hydro 22.2%. Net imports met 13.7% of demand, with imports down 6.2% and exports up 27.5%. About 1 GW of renewables was installed in October, taking installed renewable capacity to 89.7 GW, of which 49.2 GW solar and 14.1 GW wind. Electrochemical storage reached 20.2 GWh and 8.6 GW, with utility-scale systems at 7.4 GWh. Year to date 6.2 GW of new renewables has been installed, leaving 480 MW to the 2026 DM Aree Idonee target as Terna states it.",
+   "why": "Italy is adding renewables at roughly 0.6 GW a month and storing very little of it: 20.2 GWh of batteries against 89.7 GW of renewables. That ratio is the case for a storage developer, and it is Terna's own numbers, not ours.",
+   "source_name": "Terna, electricity demand October 2026 (press release)",
+   "source_url": "https://download.terna.it/terna/Terna_electricity_demand_October_2026_8df4966b5aafc7e.pdf",
    "checked": "2026-12-14"
   }
  ]
