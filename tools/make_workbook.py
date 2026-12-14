@@ -30,7 +30,7 @@ f_sub = wb.add_format({"font_size": 9, "font_color": MUTED})
 f_h = wb.add_format({"bold": True, "font_size": 9, "font_color": "#FFFFFF", "bg_color": INK,
                      "align": "left", "valign": "vcenter", "text_wrap": True, "border": 0})
 f_txt = wb.add_format({"font_size": 10, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
-f_num = wb.add_format({"font_size": 10, "num_format": "#,##0", "valign": "top", "border": 1, "border_color": LINE})
+f_num = wb.add_format({"font_size": 10, "num_format": "#,##0.##", "valign": "top", "border": 1, "border_color": LINE})
 f_dec = wb.add_format({"font_size": 10, "num_format": "#,##0.00", "valign": "top", "border": 1, "border_color": LINE})
 f_small = wb.add_format({"font_size": 8.5, "font_color": MUTED, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
 f_link = wb.add_format({"font_size": 8.5, "font_color": "#2B6CB0", "underline": 1, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE})
@@ -114,7 +114,7 @@ ch.add_series({"name": "GWh", "categories": ["Overview", 16, 1, 19, 1], "values"
                "points": [{"fill": {"color": c}} for _, _, c in data], "data_labels": {"value": True, "font": {"size": 8}}})
 ch.set_title({"name": "Cross-border trade, 2025 (GWh)", "name_font": {"size": 10}})
 ch.set_legend({"none": True}); ch.set_size({"width": 480, "height": 260})
-ch.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+ch.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 ov.insert_chart("B22", ch)
 
 ov.write("B22", "What decides the answer", f_section)
@@ -152,7 +152,7 @@ c1.add_series({"categories": ["Spain", base + 1, 0, base + 3, 0], "values": ["Sp
                "points": [{"fill": {"color": c}} for _, _, c in ex], "data_labels": {"value": True, "font": {"size": 8}}})
 c1.set_title({"name": "Scheduled exchanges, 2025 (GWh)", "name_font": {"size": 10}})
 c1.set_legend({"none": True}); c1.set_size({"width": 400, "height": 240})
-c1.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+c1.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 es.insert_chart(base, 0, c1)
 ppa = [("Standalone solar", fact("es-ppa-solar")["value"], ES2), ("Hybrid", fact("es-ppa-hybrid")["value"], ES)]
 for i, (lab, val, _) in enumerate(ppa, start=base + 6):
@@ -182,7 +182,7 @@ if ser:
     c5.set_title({"name": "Spain: monthly net balance, GWh (negative is export)", "name_font": {"size": 10}})
     c5.set_legend({"none": True}); c5.set_size({"width": 820, "height": 300})
     c5.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
-    c5.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    c5.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     es.insert_chart(s0, 3, c5)
 
 if len(ser) > 1:
@@ -223,7 +223,7 @@ c3.add_series({"categories": ["Italy", base + 1, 0, base + 4, 0], "values": ["It
                "points": [{"fill": {"color": c}} for _, _, c in series], "data_labels": {"value": True, "font": {"size": 8}}})
 c3.set_title({"name": "Imports and exports, GWh", "name_font": {"size": 10}})
 c3.set_legend({"none": True}); c3.set_size({"width": 460, "height": 240})
-c3.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+c3.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 it.insert_chart(base, 0, c3)
 gen = [("PV 2026", fact("it-pv-9m2026")["value"], IT), ("PV 2025", 36913, "#9EC7E8"),
        ("Hydro 2026", fact("it-hydro-9m2026")["value"], IT2), ("Hydro 2025", 33956, "#CFE3F5")]
@@ -234,7 +234,7 @@ c4.add_series({"categories": ["Italy", base + 6, 0, base + 9, 0], "values": ["It
                "points": [{"fill": {"color": c}} for _, _, c in gen], "data_labels": {"value": True, "font": {"size": 8}}})
 c4.set_title({"name": "Generation, January to September (GWh)", "name_font": {"size": 10}})
 c4.set_legend({"none": True}); c4.set_size({"width": 460, "height": 240})
-c4.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+c4.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
 it.insert_chart(base + 6, 0, c4)
 
 if len(ser) > 2:
