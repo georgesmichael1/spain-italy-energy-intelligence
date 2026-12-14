@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T00:50+02:00",
-    "pass_no": 49,
+    "updated": "2026-12-15T01:20+02:00",
+    "pass_no": 50,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 34
+    "count": 35
   },
   "news": [
     {
@@ -378,6 +378,17 @@
       "why": "This is the first cut of the Italian queue by stage and technology that we can check line by line, and it says where the permits actually are rather than how big the queue is. Puglia and Sicily lead on solar and onshore wind with permits; storage with permits concentrates in the same two regions. For the third question that is the map of where a buyer of ready projects would have to look, and it is a set of facts, not a conclusion.",
       "source_name": "Terna, Download Center, Econnextion (FER and Accumuli tables), read 15 December 2026",
       "source_url": "https://dati.terna.it/download-center",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-01-01-it-ntc-2026",
+      "date": "2026-01-01",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna publishes net transfer capacity for 2026 in its download centre: 10,495 MW into Italy across the northern border at winter peak and 4,685 MW out, against 8,965 MW in and 4,130 MW out at summer peak. By border at winter peak, imports are France 4,485 MW, Switzerland 4,572, Austria 685, Slovenia 753, Greece 500 and Montenegro 600; exports are France 1,995, Switzerland 1,810, Austria 220, Slovenia 660, Greece 500 and Montenegro 600.",
+      "why": "The store had been carrying 2024 as the newest published year, and the 2026 table shows how little moved: France, Switzerland, Slovenia, Greece and Montenegro are unchanged at winter peak, while Austria goes from 625 MW to 685 MW on import and from 200 MW to 220 MW on export. The seasonal swing is the part that matters for an export case: the northern border carries 10,495 MW into Italy at winter peak and 8,965 MW at summer peak, so the import valve is smallest in the months when a southern generator or battery would most want to sell into Italy.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
       "checked": "2026-12-14"
     }
   ]
