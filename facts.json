@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T23:20+02:00",
-    "pass_no": 47,
+    "updated": "2026-12-15T00:20+02:00",
+    "pass_no": 48,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 194
+    "count": 198
   },
   "facts": [
     {
@@ -2721,6 +2721,62 @@
       "source_name": "Terna, TE.R.R.A. microzone report (portal states Ultimo aggiornamento 31/10/2026)",
       "source_url": "https://dati.terna.it/connessioni/terra",
       "published": "2026-10-31",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-ceuta-link-circuits",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Penisula-Ceuta link, number of circuits",
+      "value": 2,
+      "unit": "circuits",
+      "period": "in service 2026",
+      "note": "Two electrical circuits between the Peninsula and Ceuta on a submarine route of about 58 km through the Strait of Gibraltar, integrated at the new 132 kV Virgen de Africa substation in Ceuta.",
+      "source_name": "Red Electrica, Peninsula-Ceuta interconnection project page",
+      "source_url": "https://www.ree.es/es/transporte-electricidad/proyectos-transporte/interconexion-peninsula-ceuta",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-ceuta-link-length",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Penisula-Ceuta link, submarine length",
+      "value": 58,
+      "unit": "km",
+      "period": "in service 2026",
+      "note": "Red Electrica's own figure for the submarine route; the deepest point of the laying is stated at 900 m.",
+      "source_name": "Red Electrica, Peninsula-Ceuta interconnection project page",
+      "source_url": "https://www.ree.es/es/transporte-electricidad/proyectos-transporte/interconexion-peninsula-ceuta",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-ceuta-link-depth",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Penisula-Ceuta link, maximum laying depth",
+      "value": 900,
+      "unit": "m",
+      "period": "in service 2026",
+      "note": "Stated in Red Electrica's headline figures for the project.",
+      "source_name": "Red Electrica, Peninsula-Ceuta interconnection project page",
+      "source_url": "https://www.ree.es/es/transporte-electricidad/proyectos-transporte/interconexion-peninsula-ceuta",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-ceuta-link-co2",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Penisula-Ceuta link, estimated emissions avoided",
+      "value": 300000,
+      "unit": "t/year",
+      "period": "Red Electrica's estimate",
+      "note": "Red Electrica's estimate of greenhouse gas emissions avoided each year, not a measured outcome. Kept as the publisher's projection.",
+      "source_name": "Red Electrica, Peninsula-Ceuta interconnection project page",
+      "source_url": "https://www.ree.es/es/transporte-electricidad/proyectos-transporte/interconexion-peninsula-ceuta",
+      "published": null,
       "checked": "2026-12-14"
     }
   ],
