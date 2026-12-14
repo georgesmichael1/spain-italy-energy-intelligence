@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-14T01:50+02:00",
-  "pass_no": 6,
+  "updated": "2026-12-14T02:20+02:00",
+  "pass_no": 7,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
  },
  "news": [
@@ -157,6 +157,28 @@
    "why": "Correction to what we had: the order is not pending, it is in force. What remains is the convocatoria, which is where the price cap, the firmness coefficients and the technology quota for new investment will be fixed. The window is still open, but narrower than we said.",
    "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-11-30-es-queue",
+   "date": "2026-11-30",
+   "country": "ES",
+   "theme": "grid",
+   "what": "At 31 October 2026 Spain had 76.8 GW of wind, solar and hybrid generation in service and 71.3 GW more holding an access permit but not built, plus 28.8 GW of requests in progress without a permit. Solar PV alone: 22.5 GW in service, 39.8 GW permitted, 13.1 GW requested.",
+   "why": "The permit, not the module, is the scarce good. It is also why the permit-speculation decrees matter and why a bought position has value.",
+   "source_name": "Red Eléctrica, Estado del acceso y conexión de la generación, data to 31 October 2026",
+   "source_url": "https://www.ree.es/es/operacion/desarrollo-sistema/acceso-conexion-red",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-11-12-it-queue",
+   "date": "2026-11-12",
+   "country": "IT",
+   "theme": "grid",
+   "what": "Terna held 108 GW of connection requests at September 2026, against about 2 GW ready to build. It also puts 16 GW of FER-X capacity still to be awarded by 2027 and up to 16 GWh through MACSE.",
+   "why": "Italy's queue is far larger than its ready-to-build pipeline. Any Italian entry has to start from a position already inside that queue, not from a fresh application.",
+   "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
+   "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
    "checked": "2026-12-14"
   }
  ]
