@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T21:15+02:00",
-    "pass_no": 43,
+    "updated": "2026-12-14T21:55+02:00",
+    "pass_no": 44,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 184
+    "count": 190
   },
   "facts": [
     {
@@ -2581,6 +2581,90 @@
       "source_name": "GSE, FER X Definitivo, awarded prices page (reference prices from Annex 1 of the FER X decree)",
       "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
       "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-renewables-share-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Renewable share of electricity generation",
+      "value": 53.8,
+      "unit": "%",
+      "period": "November 2026",
+      "note": "Share of total generation as Red Electrica reported it, before self-consumption is added.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-wind-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Wind generation",
+      "value": 6718.3,
+      "unit": "GWh",
+      "period": "November 2026",
+      "note": "29% of generation, the largest single technology in the month.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-pv-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Solar PV generation",
+      "value": 3070.9,
+      "unit": "GWh",
+      "period": "November 2026",
+      "note": "13.2% of generation.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-ccgt-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Combined cycle gas generation",
+      "value": 4572.9,
+      "unit": "GWh",
+      "period": "November 2026",
+      "note": "19.7% of generation, the second largest source in the month.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-nuclear-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Nuclear generation",
+      "value": 4317.7,
+      "unit": "GWh",
+      "period": "November 2026",
+      "note": "18.6% of generation.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-demand-nov2026",
+      "country": "ES",
+      "theme": "system",
+      "metric": "Electricity demand",
+      "value": 20942.2,
+      "unit": "GWh",
+      "period": "November 2026",
+      "note": "1.2% below November 2025 on Red Electrica's figures.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
+      "published": "2026-12-09",
       "checked": "2026-12-14"
     }
   ],
