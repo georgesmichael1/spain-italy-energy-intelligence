@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T14:15+02:00",
-    "pass_no": 30,
+    "updated": "2026-12-14T14:40+02:00",
+    "pass_no": 31,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 154
+    "count": 155
   },
   "facts": [
     {
@@ -2160,6 +2160,20 @@
       "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
       "source_name": "Terna, Monthly Report on the Electricity System, August 2026 (Italian edition)",
       "source_url": "https://download.terna.it/terna/Rapporto_mensile_agosto_26_8df1eda13900c17.pdf",
+      "published": "2026",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-pun-2026-04",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Average purchase price, PUN",
+      "value": 119.5,
+      "unit": "EUR/MWh",
+      "period": "April 2026",
+      "note": "Taken from the English edition of Terna's April report, which states the figure; the Italian edition of the same month does not carry the sentence.",
+      "source_name": "Terna, Monthly Report on the Electricity System, April 2026 (English edition)",
+      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_april_26_EN_8ded8f982080543.pdf",
       "published": "2026",
       "checked": "2026-12-14"
     }
