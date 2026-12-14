@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T15:10+02:00",
-    "pass_no": 32,
+    "updated": "2026-12-14T15:40+02:00",
+    "pass_no": 33,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 158
+    "count": 159
   },
   "facts": [
     {
@@ -1989,9 +1989,9 @@
       "value": "DL Bollette and implementing decree 291/2026",
       "unit": "decree",
       "period": "in force",
-      "note": "Terna published the interactive microzone map under this decree. The microzones are the territorial reference for managing connection requests and for the maximum additional capacity Terna will compute for each.",
-      "source_name": "pv magazine Italia, 20 November 2026, reading Terna's microzone map",
-      "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+      "note": "Terna's own TE.R.R.A. page states the basis: article 7 of the 2026 DL Bollette, and decree 291 of 8 September 2026 from the environment ministry, whose article 3 comma 2 requires the transmission grid to be divided into microzones. Each region or autonomous province is divided into one or more microzones and each microzone covers whole municipalities. The microzones are the territorial reference for managing connection requests and for the maximum additional capacity Terna will compute for each.",
+      "source_name": "Terna, TE.R.R.A. microzone page on its data portal",
+      "source_url": "https://dati.terna.it/connessioni/terra",
       "published": "2026-11-20",
       "checked": "2026-12-14"
     },
@@ -2217,6 +2217,20 @@
       "source_name": "OMIE, monthly arithmetic average price of the day-ahead market, 2026",
       "source_url": "https://www.omie.es/es/market-results/annual/daily-market/daily-prices?scope=annual&year=2026",
       "published": "2026-12",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-terra-data-levels",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Levels at which Terna publishes connection capacity data",
+      "value": "national, regional and per microzone",
+      "unit": "levels",
+      "period": "data last updated 31 October 2026",
+      "note": "Terna's TE.R.R.A. page publishes, in megawatts, renewables and storage in operation, requests already authorised, and all other active requests, at each of the three levels. This is where the regional breakdown the store is missing can be read.",
+      "source_name": "Terna, TE.R.R.A. microzone page on its data portal",
+      "source_url": "https://dati.terna.it/connessioni/terra",
+      "published": "2026-11",
       "checked": "2026-12-14"
     }
   ],
