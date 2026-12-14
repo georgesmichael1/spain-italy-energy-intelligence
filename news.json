@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T13:40+02:00",
-    "pass_no": 29,
+    "updated": "2026-12-14T17:50+02:00",
+    "pass_no": 37,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -323,6 +323,17 @@
       "why": "This is the Italian export valve opening, and it opens on other people's scarcity rather than Italian surplus. For the second question it cuts against the simple version of the thesis: Italy can export when its neighbours are short, so a position built for export is an option on their scarcity, not a business plan. Note the figures are preliminary and second-hand through Staffetta, so they need Terna's own monthly numbers before they are treated as final.",
       "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana on preliminary Terna data",
       "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-it-frv-bess-sale",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "storage",
+      "what": "Fotowatio Renewable Ventures, part of Jameel Energy, completed the sale of two battery projects in Italy: Redipuglia in Friuli-Venezia Giulia at 206.5 MW and Fano in the Marche at 175 MW. Both went with the land, the high-voltage grid connection and all authorisations granted under the single authorisation, in other words ready to build. The buyer is not named and no price was disclosed; JLL advised FRV and Dentons advised the buyers.",
+      "why": "This is the Italian version of the Spanish ready-to-build premium: what changed hands is a permitted, connected project, not a plant. For an early-to-mid developer it is evidence that the exit at ready-to-build exists in Italy, in the same week the Spanish press put that price at up to EUR 120,000 a megawatt. It is one transaction, not a market, and the price is unknown, so it supports the route without pricing it.",
+      "source_name": "Energia Magazine (energmagazine.it), 14 December 2026",
+      "source_url": "https://energmagazine.it/2026121426183/accumulo/aziende-prodotti-accumulo/accumulo-frv-vende-i-progetti-bess-di-redipuglia-e-fano/",
       "checked": "2026-12-14"
     }
   ]
