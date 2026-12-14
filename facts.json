@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T01:50+02:00",
-    "pass_no": 51,
+    "updated": "2026-12-15T02:20+02:00",
+    "pass_no": 52,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 222
+    "count": 224
   },
   "facts": [
     {
@@ -3113,6 +3113,34 @@
       "source_name": "BOE no. 294, 26 November 2026: Resolution of 24 November publishing the Council of Ministers agreement of 20 November 2026 approving the Horizonte 2030 transmission plan",
       "source_url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24895.pdf",
       "published": "2026-11-26",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-access-suspension-months",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Suspension of Spanish access applications after the 2030 plan",
+      "value": 2,
+      "unit": "months",
+      "period": "from the approval of the Horizonte 2030 plan, 20 November 2026",
+      "note": "Red Electrica's page states that, with the approval of the Horizonte 2030 planning, the generation and demand access capacities at transmission nodes calculated on the previous H2026 planning scenarios cease to be valid; that for two months the system operator suspends admission of access applications and issuance of access permits at the nodes covered by the general criterion in article 7 of the royal decree, and acceptability reports for distribution-connected requests; and that analysis of the suspended procedures resumes on 27 January 2027 with the newly calculated capacities.",
+      "source_name": "Red Electrica, Conoce la capacidad de acceso",
+      "source_url": "https://www.ree.es/es/clientes/generador/acceso-conexion/conoce-la-capacidad-de-acceso",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-access-resume-date",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Date Spanish access analysis resumes on the new capacities",
+      "value": "2027-01-27",
+      "unit": "date",
+      "period": "stated by Red Electrica",
+      "note": "Red Electrica's page states that, with the approval of the Horizonte 2030 planning, the generation and demand access capacities at transmission nodes calculated on the previous H2026 planning scenarios cease to be valid; that for two months the system operator suspends admission of access applications and issuance of access permits at the nodes covered by the general criterion in article 7 of the royal decree, and acceptability reports for distribution-connected requests; and that analysis of the suspended procedures resumes on 27 January 2027 with the newly calculated capacities.",
+      "source_name": "Red Electrica, Conoce la capacidad de acceso",
+      "source_url": "https://www.ree.es/es/clientes/generador/acceso-conexion/conoce-la-capacidad-de-acceso",
+      "published": null,
       "checked": "2026-12-14"
     }
   ],
