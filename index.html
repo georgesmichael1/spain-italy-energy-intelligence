@@ -278,14 +278,16 @@ pages.italy=()=>{
       <ul class="list"><li>MACSE 2nd auction: 16 GWh at 11,382 EUR/MWh-year, reserve 27,000, 15 years, operation 2029.</li><li>67 GWh qualified, 43 GWh offered.</li><li>ELMED to Tunisia: 600 MW both ways, about EUR 1.42bn, 2028-2030.</li></ul>
       ${srcLine(['it-macse-2nd-auction','it-elmed'])}</div>
   </div>
-  <div class="card" style="margin-top:12px"><h3>Prices, September 2026</h3>
-    <div class="hint">PUN and zonal spreads, EUR/MWh, Terna's monthly report.</div>
-    <p style="font-size:26px;margin:6px 0 2px;font-weight:600">207.5 <span style="font-size:13px;color:#6b7785">EUR/MWh PUN average, about +15% on the year</span></p>
-    <table style="margin-top:8px"><thead><tr><th>Zone</th><th>Against the PUN</th></tr></thead><tbody>
-      <tr><td>Sicily</td><td>+18.4</td></tr><tr><td>Calabria</td><td>+0.7</td></tr><tr><td>Centre-North</td><td>+0.2</td></tr>
-      <tr><td>South</td><td>+0.1</td></tr><tr><td>Central-South</td><td>+0.1</td></tr><tr><td>Sardinia</td><td>-1.4</td></tr><tr><td>North</td><td>-2.9</td></tr>
+  <div class="card" style="margin-top:12px"><h3>Prices, October 2026</h3>
+    <div class="hint">PUN and zonal deviations, EUR/MWh, Terna's monthly report. September is kept beside it because the zonal picture reversed.</div>
+    <p style="font-size:26px;margin:6px 0 2px;font-weight:600">230.8 <span style="font-size:13px;color:#6b7785">EUR/MWh PUN average, +11% on September, +108% on the year</span></p>
+    <table style="margin-top:8px"><thead><tr><th>Zone</th><th>Against the PUN, October</th><th>September</th></tr></thead><tbody>
+      <tr><td>Sicily</td><td>-15.7</td><td>+18.4</td></tr><tr><td>Calabria</td><td>-19.5</td><td>+0.7</td></tr>
+      <tr><td>South</td><td>-18.8</td><td>+0.1</td></tr><tr><td>Sardinia</td><td>-31.6</td><td>-1.4</td></tr>
+      <tr><td>North</td><td>—</td><td>-2.9</td></tr><tr><td>Average zonal differential</td><td>-10.9</td><td>—</td></tr>
     </tbody></table>
-    ${srcLine(['it-pun-2026-09','it-zonal-2026-09'])}</div>
+    <div class="hint" style="margin-top:8px">A zone premium that flips sign inside a month is why the zonal-spread route stays a hypothesis, not a plan.</div>
+    ${srcLine(['it-pun-oct2026','it-zonal-sicily-oct2026'])}</div>
   <div class="card" style="margin-top:12px"><h3>Italy: average purchase price by band</h3>
     <div class="hint">EUR/MWh, 2026 to November, GME's monthly PDFs. Peak (F1), mid-level (F2) and off-peak (F3) as ARERA defines them.</div>
     ${bars((state.series&&state.series[2]?state.series[2].points:[]).map(p=>({lab:p.period.slice(2),v:p.f1,c:'#2b6cb0',lab2:p.f1.toFixed(0)})),{w:860,h:210})}
