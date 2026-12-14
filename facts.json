@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T16:45+02:00",
-    "pass_no": 35,
+    "updated": "2026-12-14T17:50+02:00",
+    "pass_no": 37,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 169
+    "count": 171
   },
   "facts": [
     {
@@ -2371,6 +2371,34 @@
       "source_name": "Terna, TE.R.R.A. microzone table (download centre), data at 31 October 2026",
       "source_url": "https://dati.terna.it/connessioni/terra",
       "published": "2026-11-19",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-frv-redipuglia-bess",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage project sold ready to build: Redipuglia, Friuli-Venezia Giulia",
+      "value": 206.5,
+      "unit": "MW",
+      "period": "announced 14 December 2026",
+      "note": "Fotowatio Renewable Ventures sold the project with land, high-voltage grid connection and all authorisations granted under the single authorisation. No price disclosed.",
+      "source_name": "Energia Magazine (energmagazine.it), 14 December 2026",
+      "source_url": "https://energmagazine.it/2026121426183/accumulo/aziende-prodotti-accumulo/accumulo-frv-vende-i-progetti-bess-di-redipuglia-e-fano/",
+      "published": "2026-12-14",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-frv-fano-bess",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage project sold ready to build: Fano, Marche",
+      "value": 175,
+      "unit": "MW",
+      "period": "announced 14 December 2026",
+      "note": "Sold in the same transaction as Redipuglia, on the same terms: land, grid connection and authorisations included.",
+      "source_name": "Energia Magazine (energmagazine.it), 14 December 2026",
+      "source_url": "https://energmagazine.it/2026121426183/accumulo/aziende-prodotti-accumulo/accumulo-frv-vende-i-progetti-bess-di-redipuglia-e-fano/",
+      "published": "2026-12-14",
       "checked": "2026-12-14"
     }
   ],
