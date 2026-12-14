@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T05:58+02:00",
-  "pass_no": 14,
+  "updated": "2026-12-14T06:25+02:00",
+  "pass_no": 15,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 22
+  "count": 23
  },
  "news": [
   {
@@ -246,6 +246,17 @@
    "why": "A zone premium that reverses within a month is the clearest evidence yet that the zonal-spread route stays a hypothesis. Sicily was the reason to look south in September and the reason to be careful in October; nothing here supports a revenue case, and the store now holds both months side by side.",
    "source_name": "Terna, Monthly Report on the Electricity System, October 2026",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-12-11-es-storage-funnel",
+   "date": "2026-12-11",
+   "country": "ES",
+   "theme": "storage",
+   "what": "Spain operates 323.9 MW of battery storage, against more than 35,000 MW holding access and connection permits in November 2026 and another 14,700 MW in the authorisation queue, on Red Eléctrica's December count as reported by merca2. The article quotes ASEALEN's director distinguishing requested capacity, permitted capacity and projects actually buildable, and names bankability rather than permitting as the binding constraint: arbitrage and ancillary revenues are variable, so system need does not turn into financeable income.",
+   "why": "This is the other half of the Spanish case. The queue is not the asset if nothing behind it can be financed, and the capacity market is the only instrument on the table that would give a battery a fixed payment. It also means a buyer of a permitted position is buying an option on that payment, not a project.",
+   "source_name": "merca2, 11 December 2026, citing Red Eléctrica and ASEALEN",
+   "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
    "checked": "2026-12-14"
   }
  ]
