@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T17:50+02:00",
-    "pass_no": 37,
+    "updated": "2026-12-14T21:55+02:00",
+    "pass_no": 44,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -334,6 +334,17 @@
       "why": "This is the Italian version of the Spanish ready-to-build premium: what changed hands is a permitted, connected project, not a plant. For an early-to-mid developer it is evidence that the exit at ready-to-build exists in Italy, in the same week the Spanish press put that price at up to EUR 120,000 a megawatt. It is one transaction, not a market, and the price is unknown, so it supports the route without pricing it.",
       "source_name": "Energia Magazine (energmagazine.it), 14 December 2026",
       "source_url": "https://energmagazine.it/2026121426183/accumulo/aziende-prodotti-accumulo/accumulo-frv-vende-i-progetti-bess-di-redipuglia-e-fano/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-09-es-november-mix",
+      "date": "2026-12-09",
+      "country": "ES",
+      "theme": "system",
+      "what": "In November 2026 renewables covered 53.8% of Spanish generation. Wind led with 29% and 6,718.3 GWh, ahead of combined cycle gas at 19.7% and 4,572.9 GWh and nuclear at 18.6% and 4,317.7 GWh; solar PV contributed 13.2% and 3,070.9 GWh. Demand was 20,942.2 GWh, 1.2% below November 2025. Red Electrica had not yet added self-consumption when it published, which in October was 1,474.9 GWh.",
+      "why": "This is the mix a Spanish battery is arbitraging against: a majority-renewable system with gas still running a fifth of the time, and a demand that is flat to falling. It supports the case that value sits in flexibility and firm capacity rather than in adding more midday output.",
+      "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
+      "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
       "checked": "2026-12-14"
     }
   ]
