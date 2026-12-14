@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T04:55+02:00",
-  "pass_no": 12,
+  "updated": "2026-12-14T05:58+02:00",
+  "pass_no": 14,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 21
+  "count": 22
  },
  "news": [
   {
@@ -235,6 +235,17 @@
    "why": "For a developer the first capacity revenue may come from an annual transitional auction rather than the main one, and the technology limit means solar, storage and demand are the eligible new build. That is a different timetable question from the one the trade press has been answering, and the answer is still not published.",
    "source_name": "BOE, Orden TED/966/2026 consolidated text; Cinco Dias, 9 December 2026",
    "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-12-14-it-october-prices",
+   "date": "2026-12-14",
+   "country": "IT",
+   "theme": "price",
+   "what": "Terna's October 2026 report puts the PUN average at about 230.8 EUR/MWh, up 11% on September and 108% on October 2025. The zonal picture flipped: Sicily traded 15.7 EUR/MWh below the PUN, after trading 18.4 above it in September. The South was 18.8 below, Calabria 19.5 below and Sardinia 31.6 below, with an average zonal differential of -10.9 EUR/MWh. Peak hours traded 6.3 EUR/MWh below off-peak on average, with the North and Centre-North the only zones positive at 3.8. The price differential with France was 69.5 EUR/MWh and with Switzerland 13.2.",
+   "why": "A zone premium that reverses within a month is the clearest evidence yet that the zonal-spread route stays a hypothesis. Sicily was the reason to look south in September and the reason to be careful in October; nothing here supports a revenue case, and the store now holds both months side by side.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
    "checked": "2026-12-14"
   }
  ]
