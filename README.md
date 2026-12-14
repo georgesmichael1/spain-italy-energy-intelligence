@@ -32,6 +32,8 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 **What the market pays now.** Spain's day-ahead average went from 75.73 EUR/MWh in October 2025 to 166.59 EUR/MWh in October 2026, with a monthly maximum of 324.72 and a minimum of -1.46 in October 2026 (Red Eléctrica market table). Italy's PUN averaged about 207.5 EUR/MWh in September 2026, up about 15% on the year, and the only zone with a real premium was Sicily at +18.4 EUR/MWh above the PUN, with the North at -2.9 (Terna). GME's band prices show the Italian curve month by month through 2026: peak hours ran from 107.17 EUR/MWh in May to 274.27 in November, off-peak from 105.30 in February to 225.05 in November. Different months and different measures, so Spain and Italy are not compared here.
 
+**The queue is the asset, and it is measurable.** At 31 October 2026 Spain had 76.8 GW of wind, solar and hybrid in service, 71.3 GW more holding an access permit and not built, and 28.8 GW of requests in progress without a permit (Red Eléctrica). Terna held 108 GW of connection requests at September 2026 against about 2 GW ready to build (Terna 9M 2026). In both countries the permit and the connection, not the module, are what a developer is really buying.
+
 ### 3. Where the highest gain sits for an IPP of our shape
 
 Working answer, to be tested as the store grows:
@@ -47,10 +49,11 @@ Working answer, to be tested as the store grows:
 - Spain's 2026 year-to-date net exchange, from Red Eléctrica directly rather than a third-party series.
 - Italian prices are in the store month by month as GME band prices (F1, F2, F3), not as a single PUN average, so they are not yet on exactly the same footing as the Spanish series.
 - The convocatoria for the first Spanish capacity auction: price cap, firmness coefficients per technology, technology quotas, and the auction date.
-- Italian grid queue volumes and regional connection limits.
+- Italian connection requests split by technology and by region, and the regional connection limits behind them.
 
 ## Log
 
+- **Pass 7, 14 December 2026, 02:20 Cairo.** The queue measured in both countries: Spain 76.8 GW in service, 71.3 GW permitted and unbuilt, 28.8 GW requested without a permit (Red Eléctrica, 31 October 2026); Italy 108 GW of connection requests against about 2 GW ready to build (Terna 9M 2026). New panel on the Overview page and a news item each. 57 facts, 16 news items.
 - **Pass 6, 14 December 2026, 01:50 Cairo.** Read the capacity market order itself. Correction to what the store said: the framework order is published and in force since 17 September 2026; what is still missing is the convocatoria for each auction. Added from the order: service periods (12 months existing, up to 15 years new, 1 to 10 years demand), the lead time (5 years, or 9 under the exceptional quota), how firm power is counted, and the three auction models. 53 facts, 14 news items.
 - **Pass 5, 14 December 2026, 01:20 Cairo.** Italian prices month by month from GME's own monthly PDFs: eleven months of 2026 by band, peak from 107.17 in May to 274.27 in November, off-peak from 105.30 in February to 225.05 in November. Charted on the Italy page and the Italy sheet. Borders sheet row heights fixed so the notes read. 48 facts, 13 news items.
 - **Pass 4, 14 December 2026, 00:50 Cairo.** Prices added. Spain: thirteen months of day-ahead monthly averages from Red Eléctrica's own market workbook, charted on the Spain page and in the workbook, October 2026 at 166.59 EUR/MWh against 75.73 a year earlier. Italy: PUN at about 207.5 EUR/MWh in September 2026 and the full zonal spread table, where Sicily is the only large premium at +18.4. 47 facts, 12 news items.
