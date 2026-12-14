@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T02:20+02:00",
-  "pass_no": 7,
+  "updated": "2026-12-14T02:55+02:00",
+  "pass_no": 8,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 57
+  "count": 60
  },
  "facts": [
   {
@@ -785,7 +785,7 @@
    "value": 108,
    "unit": "GW",
    "period": "at September 2026",
-   "note": "Against about 2 GW ready to build, in the same presentation.",
+   "note": "Against about 2 GW ready to build, in the same presentation. Note the definition gap: Terna's own Econnextion portal shows 304.89 GW of renewable requests and 282.89 GW of storage requests at 31 October 2026, a much larger total. The two figures are not the same measure and we have not reconciled them.",
    "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
    "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
    "published": "2026-11-12",
@@ -803,6 +803,48 @@
    "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
    "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
    "published": "2026-11-12",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-queue-econnextion-2026-10",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Connection requests by category, Terna's own portal",
+   "value": "renewables 304.89 GW; storage 282.89 GW; consumption users 120.50 GW",
+   "unit": "GW",
+   "period": "at 31 October 2026",
+   "note": "Every request lodged with Terna for connection at 10 MW and above.",
+   "source_name": "Terna, Econnextion connection dashboard, dati.terna.it/connessioni",
+   "source_url": "https://dati.terna.it/connessioni",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-queue-pv-2026-10",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Solar PV connection requests",
+   "value": 138.36,
+   "unit": "GW",
+   "period": "at 31 October 2026",
+   "note": "3,447 requests, down 59 requests and about 1.4 GW on the previous update, and down from 3,889 requests for 155 GW in August 2025. Solar is 45.38% of the 304.89 GW of renewable requests.",
+   "source_name": "RNAnews, quoting Terna's Econnextion portal, data to 31 October 2026",
+   "source_url": "https://www.rnanews.eu/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-10-78-gw-1118827.html",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-ready-to-build-2026-10",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Solar PV projects at ready-to-build",
+   "value": "234 projects, 10.78 GW",
+   "unit": "GW",
+   "period": "at 31 October 2026",
+   "note": "Up 4 projects and 430 MW on September.",
+   "source_name": "RNAnews, quoting Terna's Econnextion portal, data to 31 October 2026",
+   "source_url": "https://www.rnanews.eu/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-10-78-gw-1118827.html",
+   "published": "2026-11",
    "checked": "2026-12-14"
   }
  ],
