@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T01:20+02:00",
-    "pass_no": 50,
+    "updated": "2026-12-15T01:50+02:00",
+    "pass_no": 51,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 35
+    "count": 36
   },
   "news": [
     {
@@ -389,6 +389,17 @@
       "why": "The store had been carrying 2024 as the newest published year, and the 2026 table shows how little moved: France, Switzerland, Slovenia, Greece and Montenegro are unchanged at winter peak, while Austria goes from 625 MW to 685 MW on import and from 200 MW to 220 MW on export. The seasonal swing is the part that matters for an export case: the northern border carries 10,495 MW into Italy at winter peak and 8,965 MW at summer peak, so the import valve is smallest in the months when a southern generator or battery would most want to sell into Italy.",
       "source_name": "Terna, NTC values on the Italian borders, year 2026",
       "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-20-es-plan-2030",
+      "date": "2026-11-20",
+      "country": "ES",
+      "theme": "grid",
+      "what": "Spain's Council of Ministers approved the Horizonte 2030 transmission plan on 20 November 2026, published in the BOE on 26 November. It carries a total investment cost of 17,143 M€, of which 2,010 M€ goes to interconnections with France, Portugal, Andorra and Morocco and 15,133 M€ to the national transmission network. The agreement also states more than 3,300 M€ of support to distribution and new connections, close to 4,023 M€ of network actions to integrate renewables and cut curtailment, and more than 6,400 M€ aimed at the technical constraints in its 2030 scenario. It is sized to integrate 154 GW of renewable generation by 2030 and for demand around 50% above 2025, and it improves 10,127 km of lines, stated as 22% of the current transmission network.",
+      "why": "This is the frame every Spanish connection decision now sits inside, and it is the first thing in the store that says where the state is putting transmission money rather than how big the queue is. Two readings matter for the third answer: the international share is small next to the national programme, so the export valve stays a 2,010 M€ line item against 15,133 M€ of domestic reinforcement; and the constraint-relief and renewable-integration amounts are the government's own statement that the grid, not the resource, is what limits new plant. The parts overlap, so nothing here is added up.",
+      "source_name": "BOE no. 294, 26 November 2026, publishing the Council of Ministers agreement of 20 November 2026",
+      "source_url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24895.pdf",
       "checked": "2026-12-14"
     }
   ]
