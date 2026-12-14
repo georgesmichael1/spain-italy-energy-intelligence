@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T00:20+02:00",
-    "pass_no": 48,
+    "updated": "2026-12-15T00:50+02:00",
+    "pass_no": 49,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
     "count": 198
   },
@@ -3059,6 +3059,2961 @@
           "f1": 274.27,
           "f2": 259.16,
           "f3": 225.05
+        }
+      ]
+    },
+    {
+      "id": "it-econnextion-fer",
+      "title": "Italy: renewable connection requests by region, technology and stage (MW)",
+      "unit": "MW",
+      "note": "Every row of Terna's Econnextion table, exactly as its CSV export orders it: descending MW within region, technology and connection stage. 198 rows. The portal prints no data date for this dataset and the year/month filter does not change the figures, so the period is the day we read it, not a stated as-of date.",
+      "source_name": "Terna, Download Center, Econnextion dataset (region view, year 2026, month 12), read 15 December 2026",
+      "source_url": "https://dati.terna.it/download-center",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "region": "PUGLIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 19065.71425,
+          "applications": 440
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 15567.907,
+          "applications": 275
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 14664.77673,
+          "applications": 279
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 12568.0,
+          "applications": 15
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 12265.75,
+          "applications": 15
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 8111.89808,
+          "applications": 211
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 7328.6,
+          "applications": 150
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 7184.0,
+          "applications": 15
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 7156.14362,
+          "applications": 183
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 6651.0581,
+          "applications": 150
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 6120.095,
+          "applications": 88
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 5962.65,
+          "applications": 123
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 5192.61,
+          "applications": 101
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 5067.58576,
+          "applications": 129
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 5048.6347,
+          "applications": 113
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 4905.725,
+          "applications": 84
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 4877.925,
+          "applications": 76
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 4794.90016,
+          "applications": 70
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 4229.81661,
+          "applications": 105
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 4210.79,
+          "applications": 90
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 3904.0,
+          "applications": 5
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 3466.79919,
+          "applications": 177
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 3396.7,
+          "applications": 75
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 3312.0,
+          "applications": 7
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 3183.25,
+          "applications": 5
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG da accettare",
+          "mw": 3143.0,
+          "applications": 4
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 3106.864,
+          "applications": 57
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 2924.99873,
+          "applications": 111
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 2754.38266,
+          "applications": 67
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 2540.04,
+          "applications": 67
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 2535.99544,
+          "applications": 21
+        },
+        {
+          "region": "VENETO",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 2516.77106,
+          "applications": 56
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 2498.8,
+          "applications": 61
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 2459.15345,
+          "applications": 119
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 2447.9,
+          "applications": 44
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 2447.67772,
+          "applications": 51
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 2348.90304,
+          "applications": 60
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 2323.2,
+          "applications": 48
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 2297.5,
+          "applications": 50
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 2274.74,
+          "applications": 33
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 2232.2128,
+          "applications": 62
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 2212.65378,
+          "applications": 47
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 2118.0,
+          "applications": 4
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 2001.6,
+          "applications": 30
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 1997.9,
+          "applications": 40
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 1961.8122,
+          "applications": 50
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1854.36036,
+          "applications": 46
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 1847.47036,
+          "applications": 51
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 1818.0,
+          "applications": 3
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1804.0,
+          "applications": 2
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 1709.34,
+          "applications": 28
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1622.8,
+          "applications": 32
+        },
+        {
+          "region": "VENETO",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 1566.89848,
+          "applications": 29
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 1555.44692,
+          "applications": 33
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1505.7,
+          "applications": 29
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 1499.9,
+          "applications": 26
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 1488.27572,
+          "applications": 49
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1386.8,
+          "applications": 3
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico off-shore",
+          "stage": "STMG da accettare",
+          "mw": 1345.0,
+          "applications": 1
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 1332.73104,
+          "applications": 32
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1313.144,
+          "applications": 28
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1302.7,
+          "applications": 22
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 1230.0,
+          "applications": 3
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 1227.5,
+          "applications": 21
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1224.6946,
+          "applications": 48
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 1160.0,
+          "applications": 3
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1128.11605,
+          "applications": 32
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1084.78955,
+          "applications": 29
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 1072.30834,
+          "applications": 25
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 1067.35652,
+          "applications": 28
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 1008.194,
+          "applications": 20
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 1001.30196,
+          "applications": 26
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 1000.0,
+          "applications": 1
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 983.627,
+          "applications": 24
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 981.3,
+          "applications": 23
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 978.7192,
+          "applications": 21
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 965.325,
+          "applications": 25
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 940.27,
+          "applications": 16
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico off-shore",
+          "stage": "STMG da accettare",
+          "mw": 895.0,
+          "applications": 1
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 873.28,
+          "applications": 20
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 870.0,
+          "applications": 11
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 868.8,
+          "applications": 16
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 843.909,
+          "applications": 21
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 832.7738,
+          "applications": 21
+        },
+        {
+          "region": "VENETO",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 818.687,
+          "applications": 21
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 816.6023,
+          "applications": 16
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 794.5,
+          "applications": 2
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 760.4,
+          "applications": 22
+        },
+        {
+          "region": "VENETO",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 749.30272,
+          "applications": 15
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 727.3064,
+          "applications": 21
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 659.8509,
+          "applications": 19
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 651.54065,
+          "applications": 37
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 640.0,
+          "applications": 1
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 627.99,
+          "applications": 18
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 620.5,
+          "applications": 14
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 612.0,
+          "applications": 1
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 610.8,
+          "applications": 15
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 610.4,
+          "applications": 12
+        },
+        {
+          "region": "VENETO",
+          "tech": "Eolico off-shore",
+          "stage": "STMG accettate",
+          "mw": 600.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 597.68,
+          "applications": 23
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 577.98483,
+          "applications": 25
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 577.4,
+          "applications": 16
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 565.8,
+          "applications": 12
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico off-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 555.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Idroelettrico",
+          "stage": "Progetti con nulla osta",
+          "mw": 550.0,
+          "applications": 1
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 506.65,
+          "applications": 16
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 498.8,
+          "applications": 17
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 490.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 438.874,
+          "applications": 17
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 428.0038,
+          "applications": 7
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 412.295,
+          "applications": 11
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 375.0,
+          "applications": 8
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 374.606,
+          "applications": 5
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 368.2,
+          "applications": 3
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 363.038,
+          "applications": 10
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 355.77326,
+          "applications": 9
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 355.204,
+          "applications": 10
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 352.723,
+          "applications": 11
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 349.729,
+          "applications": 15
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 346.2,
+          "applications": 4
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 314.6,
+          "applications": 4
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 312.6,
+          "applications": 5
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 307.04,
+          "applications": 11
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 295.4,
+          "applications": 8
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 272.253,
+          "applications": 9
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 263.27915,
+          "applications": 9
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 262.46,
+          "applications": 9
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 251.0308,
+          "applications": 4
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 247.605,
+          "applications": 5
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 238.8,
+          "applications": 2
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 238.0236,
+          "applications": 5
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 227.3,
+          "applications": 4
+        },
+        {
+          "region": "TRENTINO-ALTO ADIGE",
+          "tech": "Idroelettrico",
+          "stage": "STMD/Contratti",
+          "mw": 217.0,
+          "applications": 3
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 209.84,
+          "applications": 4
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 185.6,
+          "applications": 3
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 178.427,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 177.0,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 175.2,
+          "applications": 3
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 170.8,
+          "applications": 4
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 167.1,
+          "applications": 5
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 161.72,
+          "applications": 4
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 160.0,
+          "applications": 1
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 158.369,
+          "applications": 3
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 146.3,
+          "applications": 4
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 145.4,
+          "applications": 4
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 142.8,
+          "applications": 2
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 131.4,
+          "applications": 4
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 127.88,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 121.94,
+          "applications": 2
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 120.18,
+          "applications": 4
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 110.487,
+          "applications": 3
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 109.578,
+          "applications": 6
+        },
+        {
+          "region": "VENETO",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 107.0,
+          "applications": 2
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 102.6,
+          "applications": 2
+        },
+        {
+          "region": "VALLE D'AOSTA",
+          "tech": "Idroelettrico",
+          "stage": "Progetti in valutazione",
+          "mw": 102.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 99.5,
+          "applications": 3
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 99.2,
+          "applications": 1
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 99.0,
+          "applications": 1
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti in valutazione",
+          "mw": 99.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 91.7,
+          "applications": 4
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 80.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 79.278,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Eolico on-shore",
+          "stage": "Progetti con nulla osta",
+          "mw": 78.4,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 78.0,
+          "applications": 1
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 76.8,
+          "applications": 2
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 75.0,
+          "applications": 3
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 62.76,
+          "applications": 2
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG accettate",
+          "mw": 62.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 60.0,
+          "applications": 2
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Biomasse",
+          "stage": "STMG accettate",
+          "mw": 57.8,
+          "applications": 2
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Solare",
+          "stage": "Progetti in valutazione",
+          "mw": 49.92,
+          "applications": 2
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 49.71,
+          "applications": 4
+        },
+        {
+          "region": "VENETO",
+          "tech": "Biomasse",
+          "stage": "STMG accettate",
+          "mw": 46.5,
+          "applications": 1
+        },
+        {
+          "region": "VALLE D'AOSTA",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 40.0,
+          "applications": 1
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Solare",
+          "stage": "STMG da accettare",
+          "mw": 40.0,
+          "applications": 3
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Biomasse",
+          "stage": "STMD/Contratti",
+          "mw": 38.0,
+          "applications": 1
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Solare",
+          "stage": "STMD/Contratti",
+          "mw": 37.6,
+          "applications": 3
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 36.0,
+          "applications": 1
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Idroelettrico",
+          "stage": "Progetti con nulla osta",
+          "mw": 32.8,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 31.5,
+          "applications": 1
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMG da accettare",
+          "mw": 30.0,
+          "applications": 1
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Biomasse",
+          "stage": "Progetti in valutazione",
+          "mw": 25.5,
+          "applications": 1
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Idroelettrico",
+          "stage": "STMD/Contratti",
+          "mw": 24.835,
+          "applications": 3
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Geotermico",
+          "stage": "Progetti con nulla osta",
+          "mw": 24.445,
+          "applications": 1
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Biomasse",
+          "stage": "STMG accettate",
+          "mw": 23.25,
+          "applications": 1
+        },
+        {
+          "region": "VENETO",
+          "tech": "Idroelettrico",
+          "stage": "Progetti con nulla osta",
+          "mw": 22.95,
+          "applications": 1
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Geotermico",
+          "stage": "Progetti con nulla osta",
+          "mw": 22.201,
+          "applications": 3
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Eolico on-shore",
+          "stage": "STMD/Contratti",
+          "mw": 21.5,
+          "applications": 1
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Geotermico",
+          "stage": "STMG accettate",
+          "mw": 20.0,
+          "applications": 1
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Idroelettrico",
+          "stage": "STMD/Contratti",
+          "mw": 19.76,
+          "applications": 1
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Biomasse",
+          "stage": "Progetti in valutazione",
+          "mw": 16.0,
+          "applications": 1
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Biomasse",
+          "stage": "Progetti in valutazione",
+          "mw": 15.5,
+          "applications": 1
+        },
+        {
+          "region": "VENETO",
+          "tech": "Biomasse",
+          "stage": "Progetti con nulla osta",
+          "mw": 12.5,
+          "applications": 1
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Biomasse",
+          "stage": "STMG accettate",
+          "mw": 10.0,
+          "applications": 1
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Biomasse",
+          "stage": "Progetti con nulla osta",
+          "mw": 10.0,
+          "applications": 1
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Biomasse",
+          "stage": "Progetti con nulla osta",
+          "mw": 10.0,
+          "applications": 1
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Idroelettrico",
+          "stage": "STMG accettate",
+          "mw": 9.0,
+          "applications": 1
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Solare",
+          "stage": "STMG accettate",
+          "mw": 0.0828,
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "id": "it-econnextion-accumuli",
+      "title": "Italy: storage connection requests by region, technology and stage (MW)",
+      "unit": "MW",
+      "note": "Every row of Terna's Econnextion storage table, as exported: 221 rows, descending MW. Same caveat as the renewable table: no data date is printed on the portal.",
+      "source_name": "Terna, Download Center, Econnextion dataset (region view, year 2026, month 12), read 15 December 2026",
+      "source_url": "https://dati.terna.it/download-center",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "region": "PUGLIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 25800.94339,
+          "applications": 241
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 19031.85364,
+          "applications": 146
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 12131.562,
+          "applications": 130
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 12093.77268,
+          "applications": 108
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 10853.49399,
+          "applications": 109
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 8633.24399,
+          "applications": 78
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 6469.682,
+          "applications": 41
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 6067.665,
+          "applications": 61
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 6037.356,
+          "applications": 53
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 5803.889,
+          "applications": 58
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 5157.434,
+          "applications": 41
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 5144.28,
+          "applications": 45
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 4917.824,
+          "applications": 37
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 4866.6,
+          "applications": 35
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 4708.4861,
+          "applications": 44
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 4659.08,
+          "applications": 43
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 4571.755,
+          "applications": 43
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 4307.19,
+          "applications": 48
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 4194.994,
+          "applications": 45
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 4145.939,
+          "applications": 30
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 4038.531,
+          "applications": 32
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 3834.06,
+          "applications": 38
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 3766.35,
+          "applications": 35
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 3551.6,
+          "applications": 42
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 3450.916,
+          "applications": 22
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 3422.51,
+          "applications": 30
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 3331.85,
+          "applications": 24
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 3172.67675,
+          "applications": 34
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 2901.1,
+          "applications": 17
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 2524.646,
+          "applications": 23
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 2491.33,
+          "applications": 23
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 2379.09,
+          "applications": 23
+        },
+        {
+          "region": "VENETO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 2261.6,
+          "applications": 19
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 2246.3,
+          "applications": 19
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 2244.0,
+          "applications": 24
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 2152.0,
+          "applications": 12
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 2138.12,
+          "applications": 22
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 2121.11,
+          "applications": 18
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1999.438,
+          "applications": 14
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 1982.95,
+          "applications": 14
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1886.536,
+          "applications": 20
+        },
+        {
+          "region": "VENETO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 1861.5286,
+          "applications": 16
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 1750.619,
+          "applications": 18
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1725.94525,
+          "applications": 13
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1657.407,
+          "applications": 24
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1502.3,
+          "applications": 11
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 1465.26,
+          "applications": 16
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 1400.375,
+          "applications": 16
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1391.04,
+          "applications": 61
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1327.659,
+          "applications": 13
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 1290.61,
+          "applications": 83
+        },
+        {
+          "region": "VENETO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 1278.95,
+          "applications": 11
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 1227.6,
+          "applications": 12
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 1200.65,
+          "applications": 13
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 1153.699,
+          "applications": 13
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 1152.0,
+          "applications": 9
+        },
+        {
+          "region": "VENETO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 1146.348,
+          "applications": 10
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 1052.4,
+          "applications": 7
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 1010.53,
+          "applications": 25
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 1008.858,
+          "applications": 48
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 1004.1,
+          "applications": 12
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 989.42,
+          "applications": 9
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 962.5712,
+          "applications": 47
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 942.71,
+          "applications": 41
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 905.58118,
+          "applications": 46
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 885.11,
+          "applications": 10
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 853.59,
+          "applications": 20
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 829.6,
+          "applications": 6
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 827.0,
+          "applications": 2
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 808.7,
+          "applications": 33
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 798.3,
+          "applications": 9
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 741.45,
+          "applications": 9
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 738.444,
+          "applications": 20
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 711.715,
+          "applications": 51
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 664.74,
+          "applications": 24
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 663.499,
+          "applications": 3
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 661.0,
+          "applications": 13
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Pompaggio puro",
+          "stage": "STMG da accettare",
+          "mw": 608.0,
+          "applications": 1
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Pompaggio puro",
+          "stage": "Progetti con nulla osta",
+          "mw": 600.0,
+          "applications": 2
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 586.0,
+          "applications": 4
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 585.899,
+          "applications": 8
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 556.0,
+          "applications": 2
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 555.923,
+          "applications": 23
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Pompaggio Misto",
+          "stage": "Progetti con nulla osta",
+          "mw": 550.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 547.8,
+          "applications": 6
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 523.55,
+          "applications": 8
+        },
+        {
+          "region": "VENETO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 513.0,
+          "applications": 5
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 499.2,
+          "applications": 27
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 492.384,
+          "applications": 6
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Pompaggio Misto",
+          "stage": "STMG accettate",
+          "mw": 490.0,
+          "applications": 1
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Pompaggio puro",
+          "stage": "Progetti con nulla osta",
+          "mw": 490.0,
+          "applications": 2
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Pompaggio puro",
+          "stage": "Progetti con nulla osta",
+          "mw": 470.0,
+          "applications": 2
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 462.9,
+          "applications": 4
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 451.5,
+          "applications": 5
+        },
+        {
+          "region": "TRENTINO-ALTO ADIGE",
+          "tech": "Pompaggio puro",
+          "stage": "STMG da accettare",
+          "mw": 422.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 421.6,
+          "applications": 6
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Pompaggio puro",
+          "stage": "Progetti in valutazione",
+          "mw": 400.0,
+          "applications": 1
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 400.0,
+          "applications": 3
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 363.0,
+          "applications": 4
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 362.0,
+          "applications": 1
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Pompaggio puro",
+          "stage": "Progetti in valutazione",
+          "mw": 350.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 345.0,
+          "applications": 1
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 324.85,
+          "applications": 9
+        },
+        {
+          "region": "VENETO",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 314.614,
+          "applications": 15
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 312.34,
+          "applications": 21
+        },
+        {
+          "region": "VENETO",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 310.8,
+          "applications": 11
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 279.39,
+          "applications": 29
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 278.0,
+          "applications": 10
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 271.928,
+          "applications": 11
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 270.292,
+          "applications": 30
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 266.4,
+          "applications": 3
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 261.4,
+          "applications": 10
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 260.3144,
+          "applications": 21
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 260.0,
+          "applications": 1
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 253.463,
+          "applications": 12
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 251.85,
+          "applications": 4
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 251.58,
+          "applications": 13
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 233.75,
+          "applications": 9
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 225.64,
+          "applications": 2
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 224.0,
+          "applications": 4
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 222.8,
+          "applications": 15
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 220.0,
+          "applications": 4
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 214.44,
+          "applications": 12
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 214.0,
+          "applications": 5
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 210.4,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 208.0,
+          "applications": 9
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti con nulla osta",
+          "mw": 205.0,
+          "applications": 2
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 205.0,
+          "applications": 1
+        },
+        {
+          "region": "TRENTINO-ALTO ADIGE",
+          "tech": "Pompaggio puro",
+          "stage": "STMG accettate",
+          "mw": 204.2,
+          "applications": 2
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 189.4,
+          "applications": 11
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 183.14,
+          "applications": 8
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 179.0,
+          "applications": 9
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 175.0,
+          "applications": 1
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 172.32,
+          "applications": 7
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 168.0,
+          "applications": 7
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Pompaggio Misto",
+          "stage": "STMG accettate",
+          "mw": 160.0,
+          "applications": 1
+        },
+        {
+          "region": "SARDEGNA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 159.0,
+          "applications": 8
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 157.42,
+          "applications": 5
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 155.854,
+          "applications": 4
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Pompaggio Misto",
+          "stage": "STMG accettate",
+          "mw": 152.0,
+          "applications": 1
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 150.552,
+          "applications": 3
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 150.5,
+          "applications": 5
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 148.97,
+          "applications": 8
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 147.70238,
+          "applications": 2
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 145.0,
+          "applications": 5
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 138.8,
+          "applications": 4
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 133.9,
+          "applications": 4
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 133.0,
+          "applications": 7
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 132.4,
+          "applications": 9
+        },
+        {
+          "region": "VENETO",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 114.0,
+          "applications": 6
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 113.5,
+          "applications": 3
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 111.448,
+          "applications": 6
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 108.6,
+          "applications": 5
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 99.0,
+          "applications": 1
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMD/Contratti",
+          "mw": 99.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 98.6,
+          "applications": 6
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 94.044,
+          "applications": 9
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG da accettare",
+          "mw": 89.204,
+          "applications": 2
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 88.6,
+          "applications": 2
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 84.24,
+          "applications": 2
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 84.08,
+          "applications": 5
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 83.4,
+          "applications": 6
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 80.681,
+          "applications": 6
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 80.0,
+          "applications": 1
+        },
+        {
+          "region": "TRENTINO-ALTO ADIGE",
+          "tech": "Accumulo stand-alone",
+          "stage": "Progetti in valutazione",
+          "mw": 80.0,
+          "applications": 1
+        },
+        {
+          "region": "TRENTINO-ALTO ADIGE",
+          "tech": "Accumulo stand-alone",
+          "stage": "STMG accettate",
+          "mw": 80.0,
+          "applications": 1
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Pompaggio Misto",
+          "stage": "STMG accettate",
+          "mw": 80.0,
+          "applications": 1
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 77.44,
+          "applications": 7
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 77.0,
+          "applications": 5
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 75.786,
+          "applications": 6
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 71.0,
+          "applications": 5
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 70.88,
+          "applications": 4
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 70.344,
+          "applications": 5
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 69.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 65.0,
+          "applications": 1
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 63.06,
+          "applications": 8
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 63.0,
+          "applications": 1
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 63.0,
+          "applications": 4
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 60.0,
+          "applications": 3
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 60.0,
+          "applications": 3
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 59.692,
+          "applications": 4
+        },
+        {
+          "region": "VENETO",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 59.5,
+          "applications": 3
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 57.665,
+          "applications": 5
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 56.096,
+          "applications": 2
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 55.0,
+          "applications": 2
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 51.54,
+          "applications": 3
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 50.4,
+          "applications": 1
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 50.0,
+          "applications": 1
+        },
+        {
+          "region": "VENETO",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 50.0,
+          "applications": 1
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Integrato a solare",
+          "stage": "STMG accettate",
+          "mw": 46.59,
+          "applications": 3
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 43.84,
+          "applications": 2
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 43.0,
+          "applications": 2
+        },
+        {
+          "region": "UMBRIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 40.5,
+          "applications": 2
+        },
+        {
+          "region": "BASILICATA",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 40.3,
+          "applications": 4
+        },
+        {
+          "region": "LAZIO",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 40.02,
+          "applications": 5
+        },
+        {
+          "region": "PIEMONTE",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 39.1,
+          "applications": 3
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 38.0,
+          "applications": 3
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 36.0,
+          "applications": 3
+        },
+        {
+          "region": "PUGLIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMD/Contratti",
+          "mw": 35.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 32.2,
+          "applications": 8
+        },
+        {
+          "region": "TOSCANA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 31.0,
+          "applications": 3
+        },
+        {
+          "region": "CALABRIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 30.0,
+          "applications": 2
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 30.0,
+          "applications": 2
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 30.0,
+          "applications": 1
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 30.0,
+          "applications": 1
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 27.0,
+          "applications": 2
+        },
+        {
+          "region": "LOMBARDIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti con nulla osta",
+          "mw": 26.89,
+          "applications": 3
+        },
+        {
+          "region": "MARCHE",
+          "tech": "Integrato a solare",
+          "stage": "STMG da accettare",
+          "mw": 25.0,
+          "applications": 1
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 21.0,
+          "applications": 2
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 20.0,
+          "applications": 1
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 20.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Integrato a eolico",
+          "stage": "STMG accettate",
+          "mw": 20.0,
+          "applications": 2
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMG da accettare",
+          "mw": 19.9,
+          "applications": 2
+        },
+        {
+          "region": "MOLISE",
+          "tech": "Integrato a solare",
+          "stage": "STMD/Contratti",
+          "mw": 19.0,
+          "applications": 1
+        },
+        {
+          "region": "ABRUZZO",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 12.0,
+          "applications": 1
+        },
+        {
+          "region": "LIGURIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 10.3,
+          "applications": 1
+        },
+        {
+          "region": "EMILIA-ROMAGNA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti in valutazione",
+          "mw": 8.0,
+          "applications": 1
+        },
+        {
+          "region": "FRIULI-VENEZIA GIULIA",
+          "tech": "Integrato a solare",
+          "stage": "Progetti in valutazione",
+          "mw": 5.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a eolico",
+          "stage": "Progetti con nulla osta",
+          "mw": 3.0,
+          "applications": 2
+        },
+        {
+          "region": "SICILIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMD/Contratti",
+          "mw": 2.0,
+          "applications": 1
+        },
+        {
+          "region": "CAMPANIA",
+          "tech": "Integrato a eolico",
+          "stage": "STMD/Contratti",
+          "mw": 1.0,
+          "applications": 1
         }
       ]
     }
