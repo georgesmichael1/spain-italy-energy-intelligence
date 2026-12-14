@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T09:40+02:00",
-    "pass_no": 21,
+    "updated": "2026-12-14T10:05+02:00",
+    "pass_no": 22,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 122
+    "count": 128
   },
   "facts": [
     {
@@ -1713,6 +1713,90 @@
       "source_name": "Terna, NTC values on the Italian borders, year 2024 (import and export tables)",
       "source_url": "https://download.terna.it/terna/Italy_North-Yearly_NTC_values-2024_8dbe5e92d405469.pdf",
       "published": "2024",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-fr-es-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours congested France to Spain",
+      "value": 36.85,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0.3684563758 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-es-fr-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours congested Spain to France",
+      "value": 36.21,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0.3620805369 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-none-fr-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours uncongested on the French border",
+      "value": 26.95,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0.2694630872 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-pt-es-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours congested Portugal to Spain",
+      "value": 7.42,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0.0741610738 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-es-pt-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours congested Spain to Portugal",
+      "value": 0.0,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-cong-none-pt-oct2026",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Share of quarter-hours uncongested on the Portuguese border",
+      "value": 92.58,
+      "unit": "%",
+      "period": "October 2026",
+      "note": "Red Electrica publishes this as the fraction 0.9258389262 of quarter-hours. Shown here as a percentage of the month's quarter-hours.",
+      "source_name": "Red Electrica, monthly international exchange bulletin, October 2026 (workbook, congestion indicators)",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "published": "2026-11",
       "checked": "2026-12-14"
     }
   ],
