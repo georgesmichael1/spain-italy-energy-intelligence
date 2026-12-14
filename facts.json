@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T03:25+02:00",
-  "pass_no": 9,
+  "updated": "2026-12-14T03:55+02:00",
+  "pass_no": 10,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 71
+  "count": 73
  },
  "facts": [
   {
@@ -999,6 +999,34 @@
    "source_name": "pv magazine Italia, 20 November 2026, reading Terna's published microzone map",
    "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
    "published": "2026-11-20",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-malta-link-capacity",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Malta - Italy interconnector capacity",
+   "value": 200,
+   "unit": "MW",
+   "period": "in operation",
+   "note": "Bidirectional, 230 kV, from Bahar ic-Caghaq in Malta to Marina di Ragusa in Sicily, over 98 km of submarine cable and almost 20 km of land cable. Malta is the importing end; the link is not in ARERA's border table.",
+   "source_name": "Enemalta, Malta - Italy Interconnector",
+   "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
+   "published": "2017-11-16",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-malta-ic3-capacity",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Third Malta - Sicily cable capacity",
+   "value": 200,
+   "unit": "MW",
+   "period": "announced April 2026",
+   "note": "HVDC at 320 kV connecting to Sicily's 380 kV backbone. At basic engineering stage; included in TYNDP 2026; planned as a candidate for the 2027 PCI list; tenders for basic design and financial engineering published in May 2026. No commissioning date published.",
+   "source_name": "InterConnect Malta, IC3 project page",
+   "source_url": "https://icm.mt/ic3/",
+   "published": "2026",
    "checked": "2026-12-14"
   }
  ],
