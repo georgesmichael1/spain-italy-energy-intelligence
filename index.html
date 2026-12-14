@@ -170,6 +170,16 @@ pages.overview=()=>{
       <table><thead><tr><th>Border</th><th>Now</th><th>Planned</th><th>Online</th></tr></thead><tbody>
       ${state.links.filter(l=>l.capacity_mw_planned).map(l=>`<tr><td>${esc(l.route)}<div class="hint" style="margin:2px 0 0">${esc(l.project)}</div></td><td>${l.capacity_mw_now?fmt(l.capacity_mw_now)+' MW':'—'}</td><td>${fmt(l.capacity_mw_planned)} MW</td><td>${esc(l.online)}</td></tr>`).join('')}
       </tbody></table>${srcLine(['es-fr-biscay','es-ma-third-link','it-elmed'])}</div>
+    <div class="card"><h3>The queue is the asset</h3>
+      <table><thead><tr><th></th><th>Spain, Oct 2026</th><th>Italy, Sept 2026</th></tr></thead><tbody>
+        <tr><td>In service</td><td>76.8 GW</td><td>—</td></tr>
+        <tr><td>Permitted, not built</td><td>71.3 GW</td><td>—</td></tr>
+        <tr><td>Requested, no permit</td><td>28.8 GW</td><td>—</td></tr>
+        <tr><td>Connection requests held</td><td>—</td><td>108 GW</td></tr>
+        <tr><td>Ready to build</td><td>—</td><td>about 2 GW</td></tr>
+      </tbody></table>
+      <div class="hint" style="margin-top:8px">Spanish figures are wind, solar PV and hybrid together. A dash means the source does not publish that cut.</div>
+      ${srcLine(['es-queue-2026-10','it-queue-2026-09'])}</div>
     <div class="card"><h3>What decides the answer</h3>
       <ul class="list">
         <li>Spain exports every month and curtails 2.5 TWh in half a year: the valve, not the resource, is the limit.</li>
