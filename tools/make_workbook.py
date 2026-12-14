@@ -287,6 +287,25 @@ for i, l in enumerate(L, start=5):
 bd.freeze_panes(5, 0)
 page(bd)
 
+# ---------------- Italy queue ----------------
+ser = {s["id"]: s for s in facts.get("series", [])}
+iq = wb.add_worksheet("Italy queue"); iq.hide_gridlines(2)
+iq.write("A1", "Italy: connection requests by region, technology and stage", f_title)
+iq.write("A2", "Every row of Terna's Econnextion export, in the order it serves them. No data date is printed by the portal; read 15 December 2026.", f_sub)
+qhead = ["Dataset", "Region", "Technology", "Connection stage", "MW", "Applications"]
+qwid = [12, 16, 24, 26, 14, 13]
+for c, hh in enumerate(qhead): iq.write(4, c, hh, f_h)
+for i, w in enumerate(qwid): iq.set_column(i, i, w)
+row = 5
+for key, lab in (("it-econnextion-fer", "Renewables"), ("it-econnextion-accumuli", "Storage")):
+    for p in ser.get(key, {}).get("points", []):
+        iq.write(row, 0, lab, f_txt); iq.write(row, 1, p["region"], f_txt)
+        iq.write(row, 2, p["tech"], f_txt); iq.write(row, 3, p["stage"], f_txt)
+        iq.write_number(row, 4, p["mw"], f_num); iq.write_number(row, 5, p["applications"], f_txt)
+        row += 1
+iq.freeze_panes(5, 0)
+page(iq)
+
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
