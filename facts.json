@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T13:10+02:00",
-    "pass_no": 28,
+    "updated": "2026-12-14T13:40+02:00",
+    "pass_no": 29,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 144
+    "count": 147
   },
   "facts": [
     {
@@ -2021,6 +2021,48 @@
       "source_name": "pv magazine Italia, 20 November 2026, reading Terna's microzone map",
       "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
       "published": "2026-11-20",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-dec2026-exports-1-8",
+      "country": "IT",
+      "theme": "trade",
+      "metric": "Electricity exported, 1 to 8 December 2026",
+      "value": 755,
+      "unit": "GWh",
+      "period": "1-8 December 2026",
+      "note": "Preliminary Terna data as analysed by Staffetta quotidiana. Same window: 373 GWh imported, which the publisher rounds to a net export balance of almost 0.4 TWh.",
+      "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana's reading of preliminary Terna data",
+      "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-dec2026-imports-1-8",
+      "country": "IT",
+      "theme": "trade",
+      "metric": "Electricity imported, 1 to 8 December 2026",
+      "value": 373,
+      "unit": "GWh",
+      "period": "1-8 December 2026",
+      "note": "Preliminary Terna data as analysed by Staffetta quotidiana.",
+      "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana's reading of preliminary Terna data",
+      "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
+      "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-net-export-days-2026",
+      "country": "IT",
+      "theme": "trade",
+      "metric": "Days of net export in 2026",
+      "value": 11,
+      "unit": "days",
+      "period": "1 January to 8 December 2026",
+      "note": "The same source counts one day in 2021, three in 2022, none in 2023, three in 2024 and none in 2025. The first eight days of December 2026 held six consecutive days of net export, which the publisher says is the longest run on record against two consecutive days in December 2022.",
+      "source_name": "Quotidiano Nazionale, 9 December 2026, reporting Staffetta quotidiana's reading of preliminary Terna data",
+      "source_url": "https://www.quotidiano.net/economia/ultimaora/elettricita-italia-esportatrice-netta-a-8c17a79c",
+      "published": "2026-12-09",
       "checked": "2026-12-14"
     }
   ],
