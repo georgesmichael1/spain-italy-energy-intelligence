@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T07:25+02:00",
-  "pass_no": 17,
+  "updated": "2026-12-14T08:25+02:00",
+  "pass_no": 19,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 101
+  "count": 108
  },
  "facts": [
   {
@@ -1419,6 +1419,104 @@
    "source_name": "BOE, Orden TED/966/2026, consolidated text (disposición transitoria única)",
    "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
    "published": "2026-09-17",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-imports-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Electricity imported in October",
+   "value": 4032,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "-6.2% on October 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-exports-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Electricity exported in October",
+   "value": 492,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "+27.5% on October 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-net-exchange-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Net foreign exchange in October",
+   "value": 3540,
+   "unit": "GWh",
+   "period": "October 2026",
+   "note": "-9.5% on October 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-imports-ytd-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Electricity imported, January to October",
+   "value": 45614,
+   "unit": "GWh",
+   "period": "January to October 2026",
+   "note": "+5.6% on the same period of 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-exports-ytd-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Electricity exported, January to October",
+   "value": 3427,
+   "unit": "GWh",
+   "period": "January to October 2026",
+   "note": "-14.8% on the same period of 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-net-exchange-ytd-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Net foreign exchange, January to October",
+   "value": 42187,
+   "unit": "GWh",
+   "period": "January to October 2026",
+   "note": "+7.7% on the same period of 2025.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it-peak-wind-solar-share-oct2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Wind and solar share of demand at the October peak",
+   "value": 40,
+   "unit": "%",
+   "period": "October 2026",
+   "note": "At the peak, thermal covered 50%, the foreign balance 4%, hydro and pumping 5% and geothermal 1%.",
+   "source_name": "Terna, Monthly Report on the Electricity System, October 2026 (Italian edition)",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+   "published": "2026-11",
    "checked": "2026-12-14"
   }
  ],
