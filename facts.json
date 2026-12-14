@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T11:35+02:00",
-    "pass_no": 25,
+    "updated": "2026-12-14T12:40+02:00",
+    "pass_no": 27,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 135
+    "count": 141
   },
   "facts": [
     {
@@ -1895,6 +1895,90 @@
       "source_name": "Terna-Snam, 2026 Development Scenario (DDS), in Terna's 9M 2026 results presentation",
       "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
       "published": "2026-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-nogarole-2026",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised: Nogarole Rocca, Verona",
+      "value": 200,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "Rcf 004 Srl, decree 372/2026. About 802 MWh, 40 PCS containers of 5 MW and 160 battery containers of 5.015 MWh each, 16 months of works.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-civitavecchia-2026",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised: Civitavecchia, Rome",
+      "value": 120,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "SF Storage Srl, decree 373/2026. Modular, 26 units of 4.6 MW, about 18 months of works.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-balzola-2026",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised: Balzola, Alessandria",
+      "value": 100,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "Rec 009 Srl, decree 374/2026. About 441 MWh, 22 PCS containers of 5 MW and 88 battery containers of 5.015 MWh each, about 21 months of works.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-gravina-2026",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised: Gravina in Puglia, Bari",
+      "value": 60,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "Gravina Storage Srl, decree 371/2026. The Bari heritage authority opposed it in the service conference and the procedure still closed with an authorisation. About 12 months of works.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-cancello-2026",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised: Cancello ed Arnone, Caserta",
+      "value": 50,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "BSD072024 Srl, decree 375/2026. About 199 MWh, one block of 15.33 MWh and six of 30.66 MWh, about 20 months of works.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-bess-auth-total-2026-12",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "Storage authorised across the five decrees of 11 December 2026",
+      "value": 530,
+      "unit": "MW",
+      "period": "decrees published 11 December 2026",
+      "note": "The total as the publisher states it across the five projects listed above.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE single-authorisation decrees",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "published": "2026-12-11",
       "checked": "2026-12-14"
     }
   ],
