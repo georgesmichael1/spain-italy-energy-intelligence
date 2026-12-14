@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T21:55+02:00",
-    "pass_no": 44,
+    "updated": "2026-12-14T22:55+02:00",
+    "pass_no": 46,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 190
+    "count": 191
   },
   "facts": [
     {
@@ -1008,8 +1008,8 @@
       "metric": "Malta - Italy interconnector capacity",
       "value": 200,
       "unit": "MW",
-      "period": "in operation",
-      "note": "Bidirectional, 230 kV, from Bahar ic-Caghaq in Malta to Marina di Ragusa in Sicily, over 98 km of submarine cable and almost 20 km of land cable. Malta is the importing end; the link is not in ARERA's border table.",
+      "period": "in service since 2015",
+      "note": "Bidirectional, 230 kV per Enemalta, from Bahar ic-Caghaq in Malta to Marina di Ragusa in Sicily, over 98 km of submarine cable and almost 20 km of land cable; first synchronisation March 2015. Malta is the importing end; the link is not in ARERA's border table. InterConnect Malta's IC3 page describes IC1 and IC2 as 220 kV, so the two owners state different voltages and both are kept.",
       "source_name": "Enemalta, Malta - Italy Interconnector",
       "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
       "published": "2017-11-16",
@@ -1023,7 +1023,7 @@
       "value": 200,
       "unit": "MW",
       "period": "announced April 2026",
-      "note": "HVDC at 320 kV connecting to Sicily's 380 kV backbone. At basic engineering stage; included in TYNDP 2026; planned as a candidate for the 2027 PCI list; tenders for basic design and financial engineering published in May 2026. No commissioning date published.",
+      "note": "HVDC at 320 kV connecting to Sicily's 380 kV backbone, Malta's first HVDC link. At basic engineering stage; included in TYNDP 2026; planned as a candidate for the 2027 PCI list; tenders for basic design and financial engineering published in May 2026. No commissioning date published.",
       "source_name": "InterConnect Malta, IC3 project page",
       "source_url": "https://icm.mt/ic3/",
       "published": "2026",
@@ -2665,6 +2665,20 @@
       "source_name": "pv magazine Espana, 9 December 2026, reporting Red Electrica data for November 2026",
       "source_url": "https://www.pv-magazine.es/2026/12/09/las-renovables-cubren-el-538-del-mix-en-espana-y-el-66-del-consumo-en-portugal-en-noviembre/",
       "published": "2026-12-09",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-malta-ic2-capacity",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Second Malta - Sicily cable capacity (IC2)",
+      "value": 225,
+      "unit": "MW",
+      "period": "under construction, not yet in service",
+      "note": "HVAC at 220 kV over about 122 km from Maghtab in Malta to Ragusa in Sicily, laid parallel to IC1 at a safe distance. All EPC contracts were in place by December 2025; the submarine cable left Nexans' Charleston plant on 14 December 2026 and is due in Malta by the end of that month.",
+      "source_name": "InterConnect Malta, projects page",
+      "source_url": "https://icm.mt/projects/",
+      "published": null,
       "checked": "2026-12-14"
     }
   ],
