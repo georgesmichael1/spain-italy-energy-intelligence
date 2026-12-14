@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-13T23:40+02:00",
-  "pass_no": 3,
+  "updated": "2026-12-14T03:55+02:00",
+  "pass_no": 10,
   "note": "MW figures only where a source publishes them. A blank capacity means we have not sourced it yet, not that it is zero."
  },
  "interconnectors": [
@@ -116,6 +116,20 @@
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
    "checked": "2026-12-13"
+  },
+  {
+   "id": "it-mt",
+   "route": "Italy - Malta",
+   "country": "IT",
+   "capacity_mw_now": 200,
+   "capacity_mw_planned": 200,
+   "status": "operating; third cable at basic engineering",
+   "project": "IC3, 200 MW HVDC at 320 kV into Sicily's 380 kV",
+   "online": "no date published",
+   "note": "Existing link is 230 kV, bidirectional, Bahar ic-Caghaq to Marina di Ragusa. IC3 is in TYNDP 2026 and is being proposed for the 2027 PCI list.",
+   "source_name": "Enemalta (existing link); InterConnect Malta (IC3)",
+   "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
+   "checked": "2026-12-14"
   }
  ]
 }
