@@ -4,7 +4,7 @@ Built for an IPP that works early to mid development in solar, batteries, or bot
 
 ## How it is organised
 
-- `facts.json`: one row per published figure. Metric, value, unit, period, the publisher, the URL, the date we checked it. No row is our own sum, estimate or projection. Where a number would need adding or dividing published figures, the inputs are kept and the number is not stated.
+- `facts.json`: one row per published figure. Metric, value, unit, period, the publisher, the URL, the date we checked it. Where the publisher states a phrase rather than a single number, the phrase sits in `value` and `unit` is left empty; those rows are marked so a reader can see at a glance which numbers are single figures. No row is our own sum, estimate or projection. Where a number would need adding or dividing published figures, the inputs are kept and the number is not stated.
 - `news.json`: what happened, in our words, with publisher, URL and check date, and one line on why it matters.
 - `interconnectors.json`: each border, capacity in MW where a source publishes it, what is being built, and when it is due. A blank capacity means not yet sourced, not zero.
 - `index.html`: the web dashboard. It reads the three files above, so it updates as the store grows.
@@ -66,6 +66,7 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 16, 14 December 2026, 06:50 Cairo.** Integrity check over the store: 100 facts, 23 news items, 9 borders, no duplicate ids, every row carrying a publisher, a URL and a check date. 28 fact rows carry a published phrase rather than a single number; the README now says so explicitly, so a reader can tell which rows are single figures and which are quotes.
 - **Pass 15, 14 December 2026, 06:25 Cairo.** The Spanish storage funnel measured: 323.9 MW of batteries in operation against more than 35,000 MW permitted and 14,700 MW queued (merca2, 11 December 2026, citing Red Eléctrica and ASEALEN), with bankability named as the binding constraint rather than permitting. 100 facts, 23 news items.
 - **Pass 14, 14 December 2026, 05:58 Cairo.** Terna's October 2026 monthly report (Italian edition) opened: PUN about 230.8 EUR/MWh, up 11% on September and 108% on the year, and the zonal picture reversed, with Sicily 15.7 EUR/MWh below the PUN after 18.4 above it in September, the South 18.8 below, Calabria 19.5 below and Sardinia 31.6 below. Peak hours traded 6.3 below off-peak on average; the differential with France was 69.5 and with Switzerland 13.2. 97 facts, 22 news items.
 - **Pass 12, 14 December 2026, 04:55 Cairo.** Re-read the capacity market order for the timetable: the single transitional provision provides for annual transitional auctions, possibly simultaneous, to cover firmness between entry into force and the main auction service period, and new investment in main auctions is limited to renewable, storage and demand technologies. No convocatoria for either is published; re-checked 14 December, with Cinco Días of 9 December reporting the utilities still pressing for it. 88 facts, 21 news items.
