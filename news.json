@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T11:35+02:00",
-    "pass_no": 25,
+    "updated": "2026-12-14T12:40+02:00",
+    "pass_no": 27,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -290,6 +290,17 @@
       "why": "The storage build is a long way from the target with four years to run, and the first projects are being pulled by capacity contracts rather than by merchant spreads. Note this 7 GWh is grid-scale batteries only, a narrower measure than the total storage capacity including pumped hydro already in the store.",
       "source_name": "Rinnovabili.it, 14 December 2026, citing Ember",
       "source_url": "https://rinnovabili-italia.it/batterie-italia-paradosso-accumulo-14-12-2026/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-11-it-bess-authorisations",
+      "date": "2026-12-11",
+      "country": "IT",
+      "theme": "storage",
+      "what": "Italy's environment ministry published five single authorisations for battery projects totalling 530 MW: Nogarole Rocca in Verona at 200 MW and about 802 MWh, Civitavecchia at 120 MW, Balzola in Alessandria at 100 MW and about 441 MWh, Gravina in Puglia at 60 MW and Cancello ed Arnone at 50 MW and about 199 MWh. Decrees 371 to 375 of 2026. The Bari heritage authority opposed the Gravina project in the service conference and the procedure still closed with an authorisation.",
+      "why": "Authorisations are moving at project level while the capacity mechanism sets the revenue. Two things to watch: the build times stated in the decrees (12 to 21 months) against the 2027 delivery year some of these will chase, and the fact that a heritage objection did not stop a project, which cuts both ways for a developer choosing sites.",
+      "source_name": "pv magazine Italia, 11 December 2026, reporting MASE decrees 371-375/2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
       "checked": "2026-12-14"
     }
   ]
