@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T04:25+02:00",
-  "pass_no": 11,
+  "updated": "2026-12-14T04:55+02:00",
+  "pass_no": 12,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 20
+  "count": 21
  },
  "news": [
   {
@@ -224,6 +224,17 @@
    "why": "Italy is adding renewables at roughly 0.6 GW a month and storing very little of it: 20.2 GWh of batteries against 89.7 GW of renewables. That ratio is the case for a storage developer, and it is Terna's own numbers, not ours.",
    "source_name": "Terna, electricity demand October 2026 (press release)",
    "source_url": "https://download.terna.it/terna/Terna_electricity_demand_October_2026_8df4966b5aafc7e.pdf",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-12-14-es-transitional-auctions",
+   "date": "2026-12-14",
+   "country": "ES",
+   "theme": "market",
+   "what": "Reading the capacity market order again turned up the piece that decides when money actually starts: its single transitional provision provides for annual transitional auctions, which may be held simultaneously, to cover firmness needs between the order coming into force and the start of the service period fixed by the main auction. The order also limits new investment in main auctions to renewable, storage and demand technologies. Neither the transitional auctions nor the main one has been convened: no resolution appears in the BOE, and on 9 December 2026 Cinco Dias reported the utilities still pressing the government to call the auctions.",
+   "why": "For a developer the first capacity revenue may come from an annual transitional auction rather than the main one, and the technology limit means solar, storage and demand are the eligible new build. That is a different timetable question from the one the trade press has been answering, and the answer is still not published.",
+   "source_name": "BOE, Orden TED/966/2026 consolidated text; Cinco Dias, 9 December 2026",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
    "checked": "2026-12-14"
   }
  ]
