@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T22:55+02:00",
-    "pass_no": 46,
+    "updated": "2026-12-14T23:20+02:00",
+    "pass_no": 47,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 191
+    "count": 194
   },
   "facts": [
     {
@@ -2679,6 +2679,48 @@
       "source_name": "InterConnect Malta, projects page",
       "source_url": "https://icm.mt/projects/",
       "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-terra-operating-2026-10",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Renewables and storage in operation, TE.R.R.A. national figure",
+      "value": 91762,
+      "unit": "MW",
+      "period": "at 31 October 2026",
+      "note": "Terna's own national indicator for the microzone report. Scope is renewable plants and storage together (FER e accumuli), so it is not the same measure as the renewables-only figure of 77.976 GW elsewhere in this store.",
+      "source_name": "Terna, TE.R.R.A. microzone report (portal states Ultimo aggiornamento 31/10/2026)",
+      "source_url": "https://dati.terna.it/connessioni/terra",
+      "published": "2026-10-31",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-terra-authorised-2026-10",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Connection requests for renewables and storage, authorised",
+      "value": 45158,
+      "unit": "MW",
+      "period": "at 31 October 2026",
+      "note": "National indicator in the same report: requests that hold an authorisation but are not yet in operation. This is the part of the queue that could be built.",
+      "source_name": "Terna, TE.R.R.A. microzone report (portal states Ultimo aggiornamento 31/10/2026)",
+      "source_url": "https://dati.terna.it/connessioni/terra",
+      "published": "2026-10-31",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-terra-unauthorised-2026-10",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Connection requests for renewables and storage, not yet authorised",
+      "value": 449255,
+      "unit": "MW",
+      "period": "at 31 October 2026",
+      "note": "National indicator in the same report. Terna states it as the requests still to be authorised; the same portal's separate Connessioni page gives 304.89 GW for renewables alone and 282.89 GW for storage alone, a different cut of the same queue, and the two are kept side by side rather than reconciled.",
+      "source_name": "Terna, TE.R.R.A. microzone report (portal states Ultimo aggiornamento 31/10/2026)",
+      "source_url": "https://dati.terna.it/connessioni/terra",
+      "published": "2026-10-31",
       "checked": "2026-12-14"
     }
   ],
