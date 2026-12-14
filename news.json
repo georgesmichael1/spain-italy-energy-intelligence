@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T12:40+02:00",
-    "pass_no": 27,
+    "updated": "2026-12-14T13:10+02:00",
+    "pass_no": 28,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -301,6 +301,17 @@
       "why": "Authorisations are moving at project level while the capacity mechanism sets the revenue. Two things to watch: the build times stated in the decrees (12 to 21 months) against the 2027 delivery year some of these will chase, and the fact that a heritage objection did not stop a project, which cuts both ways for a developer choosing sites.",
       "source_name": "pv magazine Italia, 11 December 2026, reporting MASE decrees 371-375/2026",
       "source_url": "https://www.pv-magazine.it/2026/12/11/il-mase-autorizza-cinque-sistemi-bess-per-530-mw-complessivi/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-10-capacity-market-battery-irr",
+      "date": "2026-12-10",
+      "country": "ES",
+      "theme": "market",
+      "what": "AleaSoft's simulations with AleaBattery put the lift to a 100 MW battery's internal rate of return from Spanish capacity payments at 0.5 to 4.4 percentage points, depending on the firmness coefficient and the award price. Neither is fixed until the convocatoria is published. For comparison, Italy's second MACSE auction on 24 November cleared 16 GWh at a price 12% below the first with close to three times the volume offered, and Germany's first long-duration capacity auction awarded 5,160 MW to gas plants because it required at least 80% of capacity for ten consecutive hours, which current batteries could not meet.",
+      "why": "The existence of the capacity market is not the variable; the parameters are. A firmness coefficient that treats a battery as a small fraction of firm capacity, or a duration requirement written for gas, would leave storage with little or nothing. Worth reading as the range of outcomes to plan against, not a forecast.",
+      "source_name": "El Periodico de la Energia, 10 December 2026, reporting AleaSoft Energy Forecasting",
+      "source_url": "https://elperiodicodelaenergia.com/el-diseno-del-mercado-de-capacidad-determinara-cuanto-mejora-la-rentabilidad-de-las-baterias-en-espana",
       "checked": "2026-12-14"
     }
   ]
