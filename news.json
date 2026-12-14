@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T03:25+02:00",
-  "pass_no": 9,
+  "updated": "2026-12-14T03:55+02:00",
+  "pass_no": 10,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 18
+  "count": 19
  },
  "news": [
   {
@@ -203,6 +203,17 @@
    "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
    "checked": "2026-12-14",
    "what": "Terna split the national transmission grid into microzones, regional or sub-regional, under the methodology approved by MASE in implementation of decree n. 291 of 8 September 2026. Every municipality sits in exactly one microzone, and the municipality-to-microzone table is in the Dati Terna download centre. The microzones become the territorial unit for managing connection requests and for setting the maximum additional capacity that can be integrated. The published map shows 97.76 GW of renewables and storage in operation, 45.15 GW authorised and 449.25 GW of requests nationally; Sicily has eight microzones and 87.75 GW of requests against 7.27 GW in operation, Lombardy one microzone with 16.15 GW against over 13 GW. Terna states that publishing the perimeters is not the same as publishing the capacity still connectable, which comes in later phases, and that a high volume of requests does not by itself prove a microzone is saturated."
+  },
+  {
+   "id": "n-2026-12-14-malta-ic3",
+   "date": "2026-12-14",
+   "country": "IT",
+   "theme": "grid",
+   "what": "Malta's existing link to Italy is 200 MW, bidirectional at 230 kV, running from Bahar ic-Caghaq to Marina di Ragusa in Sicily (Enemalta). A third Malta-Sicily cable, IC3, would add another 200 MW as HVDC at 320 kV into Sicily's 380 kV backbone. InterConnect Malta says IC3 is at basic engineering stage, is in TYNDP 2026, will be proposed for the 2027 PCI list, and had tenders for basic design and financial engineering published in May 2026. No commissioning date is published.",
+   "why": "Malta is a 200 MW valve into Sicily today and possibly 400 MW later. It is small against the island's 87.75 GW queue, but it is another route out of the zone with the highest prices, and it is not in ARERA's border table, so it is easy to miss.",
+   "source_name": "Enemalta; InterConnect Malta (IC3 project page)",
+   "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
+   "checked": "2026-12-14"
   }
  ]
 }
