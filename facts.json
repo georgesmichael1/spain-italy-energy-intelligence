@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-14T17:50+02:00",
-    "pass_no": 37,
+    "updated": "2026-12-14T19:35+02:00",
+    "pass_no": 40,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 171
+    "count": 176
   },
   "facts": [
     {
@@ -2399,6 +2399,76 @@
       "source_name": "Energia Magazine (energmagazine.it), 14 December 2026",
       "source_url": "https://energmagazine.it/2026121426183/accumulo/aziende-prodotti-accumulo/accumulo-frv-vende-i-progetti-bess-di-redipuglia-e-fano/",
       "published": "2026-12-14",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-centro-sud",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "MACSE 2029 marginal premium, Centro Sud area",
+      "value": 10716,
+      "unit": "EUR/MWh per year",
+      "period": "auction held 24 November 2026",
+      "note": "Weighted average premium in the area also 10,716. Capacity selected 2,800 MWh, energy 2,858.22 MWh, injection power 446.654 MW.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-sardegna",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "MACSE 2029 marginal premium, Sardegna area",
+      "value": 10925,
+      "unit": "EUR/MWh per year",
+      "period": "auction held 24 November 2026",
+      "note": "Weighted average premium in the area also 10,925. Capacity selected 531 MWh, energy 553.125 MWh, injection power 89.447 MW.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-sicilia",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "MACSE 2029 marginal premium, Sicilia area",
+      "value": 12145,
+      "unit": "EUR/MWh per year",
+      "period": "auction held 24 November 2026",
+      "note": "Weighted average premium in the area 11,467. Capacity selected 3,068 MWh, energy 3,130.88 MWh, injection power 481.92 MW.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-sud-calabria",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "MACSE 2029 marginal premium, Sud e Calabria area",
+      "value": 12792,
+      "unit": "EUR/MWh per year",
+      "period": "auction held 24 November 2026",
+      "note": "Weighted average premium in the area 11,575. Capacity selected 9,601 MWh, energy 9,866.983 MWh, injection power 1,516.014 MW. The largest block of the auction by capacity.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-macse-2029-totale",
+      "country": "IT",
+      "theme": "storage",
+      "metric": "MACSE 2029 capacity selected, all areas",
+      "value": 16000,
+      "unit": "MWh",
+      "period": "auction held 24 November 2026",
+      "note": "Terna's own total: 16,000 MWh of capacity, 16,409.208 MWh of energy, 2,534.035 MW of injection power. All selected systems are lithium-ion batteries.",
+      "source_name": "Terna, MACSE 2029 auction results report (Rendiconto degli esiti), definitive",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2029_definitivi_8df4bab78e49957.pdf",
+      "published": "2026-12-01",
       "checked": "2026-12-14"
     }
   ],
