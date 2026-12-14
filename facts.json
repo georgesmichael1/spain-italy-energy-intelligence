@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T00:50+02:00",
-    "pass_no": 49,
+    "updated": "2026-12-15T01:20+02:00",
+    "pass_no": 50,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 198
+    "count": 212
   },
   "facts": [
     {
@@ -2777,6 +2777,202 @@
       "source_name": "Red Electrica, Peninsula-Ceuta interconnection project page",
       "source_url": "https://www.ree.es/es/transporte-electricidad/proyectos-transporte/interconexion-peninsula-ceuta",
       "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-france",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from France, 2026",
+      "value": 4485,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-switzerland",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from Switzerland, 2026",
+      "value": 4572,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-austria",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from Austria, 2026",
+      "value": 685,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-slovenia",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from Slovenia, 2026",
+      "value": 753,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-north-total",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC, total northern border, 2026",
+      "value": 10495,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-greece",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from Greece, 2026",
+      "value": 500,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-import-montenegro",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Import NTC from Montenegro, 2026",
+      "value": 600,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-france",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to France, 2026",
+      "value": 1995,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-switzerland",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to Switzerland, 2026",
+      "value": 1810,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-austria",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to Austria, 2026",
+      "value": 220,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-slovenia",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to Slovenia, 2026",
+      "value": 660,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-north-total",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC, total northern border, 2026",
+      "value": 4685,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-greece",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to Greece, 2026",
+      "value": 500,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ntc2026-export-montenegro",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Export NTC to Montenegro, 2026",
+      "value": 600,
+      "unit": "MW",
+      "period": "2026, winter peak",
+      "note": "Terna's own caveat is kept on every row: these are indicative and not binding full-grid values, agreed between the TSOs and subject to recalculation on the different timeframes. Winter is October to April, summer May to September; peak is 07-23 Monday to Saturday.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": "2026-01-01",
       "checked": "2026-12-14"
     }
   ],
@@ -6014,6 +6210,129 @@
           "stage": "STMD/Contratti",
           "mw": 1.0,
           "applications": 1
+        }
+      ]
+    },
+    {
+      "id": "it-ntc-2026",
+      "title": "Italy: net transfer capacity by border, direction and period, 2026 (MW)",
+      "unit": "MW",
+      "note": "Monday to Saturday, all four periods as Terna publishes them. Sunday and holiday values are in the source table and are lower on the northern border. The Tarvisio-Greuth merchant line (132 kV) is included inside the Austrian values: 85 MW winter peak, 80 winter off-peak and holidays, 65 summer peak, 60 summer off-peak.",
+      "source_name": "Terna, NTC values on the Italian borders, year 2026 (nominal full-grid values)",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "border": "France",
+          "direction": "import",
+          "winter_peak": 4485,
+          "winter_offpeak": 4338,
+          "summer_peak": 4044,
+          "summer_offpeak": 3817
+        },
+        {
+          "border": "Switzerland",
+          "direction": "import",
+          "winter_peak": 4572,
+          "winter_offpeak": 4036,
+          "summer_peak": 3747,
+          "summer_offpeak": 3424
+        },
+        {
+          "border": "Austria",
+          "direction": "import",
+          "winter_peak": 685,
+          "winter_offpeak": 665,
+          "summer_peak": 640,
+          "summer_offpeak": 625
+        },
+        {
+          "border": "Slovenia",
+          "direction": "import",
+          "winter_peak": 753,
+          "winter_offpeak": 641,
+          "summer_peak": 534,
+          "summer_offpeak": 494
+        },
+        {
+          "border": "Total North",
+          "direction": "import",
+          "winter_peak": 10495,
+          "winter_offpeak": 9680,
+          "summer_peak": 8965,
+          "summer_offpeak": 8360
+        },
+        {
+          "border": "Greece",
+          "direction": "import",
+          "winter_peak": 500,
+          "winter_offpeak": 500,
+          "summer_peak": 500,
+          "summer_offpeak": 500
+        },
+        {
+          "border": "Montenegro",
+          "direction": "import",
+          "winter_peak": 600,
+          "winter_offpeak": 600,
+          "summer_peak": 600,
+          "summer_offpeak": 600
+        },
+        {
+          "border": "France",
+          "direction": "export",
+          "winter_peak": 1995,
+          "winter_offpeak": 2160,
+          "summer_peak": 1870,
+          "summer_offpeak": 2055
+        },
+        {
+          "border": "Switzerland",
+          "direction": "export",
+          "winter_peak": 1810,
+          "winter_offpeak": 1910,
+          "summer_peak": 1440,
+          "summer_offpeak": 1660
+        },
+        {
+          "border": "Austria",
+          "direction": "export",
+          "winter_peak": 220,
+          "winter_offpeak": 265,
+          "summer_peak": 200,
+          "summer_offpeak": 220
+        },
+        {
+          "border": "Slovenia",
+          "direction": "export",
+          "winter_peak": 660,
+          "winter_offpeak": 680,
+          "summer_peak": 620,
+          "summer_offpeak": 645
+        },
+        {
+          "border": "Total North",
+          "direction": "export",
+          "winter_peak": 4685,
+          "winter_offpeak": 5015,
+          "summer_peak": 4130,
+          "summer_offpeak": 4580
+        },
+        {
+          "border": "Greece",
+          "direction": "export",
+          "winter_peak": 500,
+          "winter_offpeak": 500,
+          "summer_peak": 500,
+          "summer_offpeak": 500
+        },
+        {
+          "border": "Montenegro",
+          "direction": "export",
+          "winter_peak": 600,
+          "winter_offpeak": 600,
+          "summer_peak": 600,
+          "summer_offpeak": 600
         }
       ]
     }
