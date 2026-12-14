@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-14T07:25+02:00",
-    "pass_no": 17,
+    "updated": "2026-12-14T11:35+02:00",
+    "pass_no": 25,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 24
   },
@@ -268,6 +268,28 @@
       "why": "The first capacity contract available to a Spanish project is likely a one-year transitional award, possibly with its own price cap, and it could be held before the main auction is ever called. For planning, that means watching for a resolution covering a single calendar year, not only for the headline auction.",
       "source_name": "BOE, Orden TED/966/2026, consolidated text",
       "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-12-es-rtb-storage-premium",
+      "date": "2026-12-12",
+      "country": "ES",
+      "theme": "storage",
+      "what": "A megawatt of ready-to-build storage in Spain now changes hands at up to EUR 120,000, more than double the price of two years ago. El Mundo puts the paper pipeline's market value at EUR 1.7bn to EUR 4.4bn and the investment needed to build it at more than EUR 20bn. The first projects to connect could recover their investment in about two years; the slowest might take up to twenty.",
+      "why": "This is where a developer's money is actually made in Spain: the permit and the grid connection are the tradable asset, not the finished plant. It also explains why the queue is crowded and why financiers pay for ready-to-build status rather than for megawatts.",
+      "source_name": "El Mundo, 12 December 2026",
+      "source_url": "https://www.elmundo.es/economia/empresas/2026/12/12/6b02c9b4e9cf4af9208b458c.html",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-it-battery-gap",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "storage",
+      "what": "Italy's grid-scale battery fleet is estimated by Ember at about 7 GWh, against a 38 GWh target for 2029. The Chignolo Po project in Pavia, 107 MW and 515 MWh, already holds a capacity market contract for the 2027 delivery year.",
+      "why": "The storage build is a long way from the target with four years to run, and the first projects are being pulled by capacity contracts rather than by merchant spreads. Note this 7 GWh is grid-scale batteries only, a narrower measure than the total storage capacity including pumped hydro already in the store.",
+      "source_name": "Rinnovabili.it, 14 December 2026, citing Ember",
+      "source_url": "https://rinnovabili-italia.it/batterie-italia-paradosso-accumulo-14-12-2026/",
       "checked": "2026-12-14"
     }
   ]
