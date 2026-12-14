@@ -104,18 +104,18 @@
    "checked": "2026-12-13"
   },
   {
-   "id": "it-si-at-me-mt",
-   "route": "Italy - Slovenia, Austria, Montenegro, Malta",
+   "id": "it-si-at-me",
+   "route": "Italy - Slovenia, Austria, Montenegro",
    "country": "IT",
    "capacity_mw_now": null,
    "capacity_mw_planned": null,
    "status": "operating",
    "project": "",
    "online": "",
-   "note": "Slovenia 753 MW import and 660 MW export, Austria 325 and 100, Montenegro 600 and 600, winter peak 2023 (ARERA). Malta is not in ARERA's table. Shares of Italian trade not yet sourced by border.",
+   "note": "Slovenia 753 MW import and 660 MW export, Austria 325 and 100, Montenegro 600 and 600, winter peak 2023 (ARERA). Malta has its own row now. Border-level shares of Italian trade are in the September 2026 monthly report and in the news log, not in this table.",
    "source_name": "Terna monthly report, September 2026",
    "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "it-mt",
