@@ -1,274 +1,274 @@
 {
- "meta": {
-  "updated": "2026-12-14T07:25+02:00",
-  "pass_no": 17,
-  "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 24
- },
- "news": [
-  {
-   "id": "n-2026-12-02-ma-third-link-study",
-   "date": "2026-12-02",
-   "country": "ES",
-   "theme": "grid",
-   "what": "The third Spain-Morocco link is still at study stage with no date to start works; entry into service has slipped from before 2026 to around 2030.",
-   "why": "Spain's second export valve stays shut for the rest of this decade. The 2,800 MW French link is the only large one.",
-   "source_name": "El Confidencial Digital, reported 2 December 2026",
-   "source_url": "https://www.beloud.com/news/150314868",
-   "checked": "2026-12-13"
+  "meta": {
+    "updated": "2026-12-14T07:25+02:00",
+    "pass_no": 17,
+    "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
+    "count": 24
   },
-  {
-   "id": "n-2026-11-19-ma-cost",
-   "date": "2026-11-19",
-   "country": "ES",
-   "theme": "policy",
-   "what": "The third Morocco link's cost estimate rose to EUR 434.6m, about 85% above the EUR 234.7m in the 2021-2026 plan, for a 700 MW cable that takes total capacity from 1,400 to 2,100 MW. CNMC asked for justification and for the cost-sharing with Morocco.",
-   "why": "A 700 MW valve priced at EUR 434.6m is the regulator's own read on what extra export capacity costs.",
-   "source_name": "The North Africa Post, 19 November 2026",
-   "source_url": "https://northafricapost.com/101712-third-morocco-spain-power-link-cost-revised-to-e434-6-mln.html",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-11-24-macse-2",
-   "date": "2026-11-24",
-   "country": "IT",
-   "theme": "market",
-   "what": "Second MACSE auction awarded 16 GWh at a weighted average EUR 11,382/MWh-year against a EUR 27,000 reserve, 15-year contracts, operation in 2029. 67 GWh qualified, 43 GWh offered.",
-   "why": "The award price landed well under the reserve, and more capacity qualified than was offered or bought. The unsold permitted projects are the acquisition supply.",
-   "source_name": "Terna, 24 November 2026",
-   "source_url": "https://www.terna.it/en/media/press-releases/detail/completed-second-macse-auction",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-11-04-elmed",
-   "date": "2026-11-04",
-   "country": "IT",
-   "theme": "grid",
-   "what": "ELMED's converter stations and submarine cable contracts were awarded in June 2026 (Hitachi about EUR 770m, Prysmian about EUR 460m); total about EUR 1.42bn; commissioning announced for 2028-2030.",
-   "why": "Sicily becomes a bridge to North Africa. A 600 MW link is a market for Sicilian generation, and a competitor to it.",
-   "source_name": "AIUS, 4 November 2026",
-   "source_url": "https://aius.tn/elmed-gathers-pace-tunisia-italy-interconnector/",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-10-terna-sep",
-   "date": "2026-10-31",
-   "country": "IT",
-   "theme": "grid",
-   "what": "January-September 2026: imports 41,582 GWh (+6.9%), exports 2,935 GWh (-19.3%), demand 245,775 GWh (+5.2%), photovoltaic 44,472 GWh (+20.5%), hydro 27,113 GWh (-20.2%).",
-   "why": "Italy is importing more and exporting less while solar grows. The country is short of firm energy, not of electrons at midday.",
-   "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
-   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-06-04-es-capmarket",
-   "date": "2026-06-04",
-   "country": "ES",
-   "theme": "market",
-   "what": "The European Commission approved Spain's capacity market with a total scheme value of EUR 9,000m. The first auction is expected early 2027, January at the earliest and possibly end-March; a ministerial order and a per-auction resolution are still needed. Design is sealed-bid pay-as-bid.",
-   "why": "This is the timing that decides whether a 2026 purchase of Spanish positions can bid as new investment.",
-   "source_name": "Energía Estratégica, 4 June 2026",
-   "source_url": "https://www.energiaestrategica.com/es/notes/subasta",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-01-ree-2025",
-   "date": "2026-01-15",
-   "country": "ES",
-   "theme": "grid",
-   "what": "2025 closed with 26,206 GWh scheduled for export and 13,202 GWh for import, a net export balance of 13,004 GWh, the fourth consecutive net-export year and 50 straight months since November 2021.",
-   "why": "Spain is a structural exporter into a 2,800 MW French valve and a 1,400 MW Moroccan one. That is the ceiling on any export-led thesis.",
-   "source_name": "Red Eléctrica, provisional data as of January 2026",
-   "source_url": "https://www.sistemaelectrico-ree.es/en/spanish-electricity-system/exchanges/scheduled-cross-border-electricity-exchanges",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-10-29-curtailment",
-   "date": "2026-10-29",
-   "country": "ES",
-   "theme": "grid",
-   "what": "Spanish curtailment reached 2.5 TWh in H1 2026, three times H1 2025 and 50% above all of 2024; standalone solar P25 PPA fell to EUR 30.93/MWh while hybrid solar-plus-storage is quoted at EUR 48.00/MWh.",
-   "why": "Curtailment and the hybrid premium are the same fact seen twice: the system pays for firmness, not for midday electrons.",
-   "source_name": "pv magazine, 29 October 2026",
-   "source_url": "https://www.pv-magazine.com/2026/10/29/spain-solar-ppa-prices-fall-to-e30-93-mwh-as-bess-gains-ground/",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-12-02-ree-october",
-   "date": "2026-12-02",
-   "country": "ES",
-   "theme": "grid",
-   "what": "October 2026 closed with 911.09 GWh imported and 2,752.18 GWh exported, a net export balance of 1,841.09 GWh. Spain was a net importer from France that month (+504.32) and a heavy net exporter to Portugal (-1,777.78) and Morocco (-545.46).",
-   "why": "The Portuguese border is now the biggest export valve, bigger than France, and it is the one that just got bigger.",
-   "source_name": "Red Eléctrica, Boletín mensual octubre 2026",
-   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-07-02-es-pt-link",
-   "date": "2026-07-02",
-   "country": "ES",
-   "theme": "grid",
-   "what": "Spain and Portugal inaugurated the 400 kV Pontevedra-Viana do Castelo link, adding about 1,000 MW: capacity is now 4,200 MW Spain to Portugal and 3,500 MW Portugal to Spain.",
-   "why": "Iberia's internal border is now larger than Spain's border with France. For a Spanish generator, Portugal is the nearest liquid export.",
-   "source_name": "Red Eléctrica press release, 2 July 2026",
-   "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "n-2026-12-02-es-prices",
-   "date": "2026-12-02",
-   "country": "ES",
-   "theme": "market",
-   "what": "The Spanish day-ahead market averaged 166.59 EUR/MWh in October 2026, against 75.73 EUR/MWh in October 2025, on the same table. The monthly maximum was 324.72 EUR/MWh and the minimum -1.46 EUR/MWh.",
-   "why": "Spanish prices are no longer a floor story. The hourly shape still collapses at midday, which is what a battery sells into.",
-   "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Mercados (XLSX), day-ahead monthly table",
-   "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/06-mercados-octubre-2026.xlsx",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-10-terna-pun",
-   "date": "2026-10-31",
-   "country": "IT",
-   "theme": "market",
-   "what": "The Italian PUN averaged about 207.5 EUR/MWh in September 2026, up about 15% on the year. Zonal prices were close to the PUN except Sicily, at +18.4 EUR/MWh, and the North at -2.9.",
-   "why": "Sicily carries the only real zonal premium, and it is where ELMED lands. A battery in Sicily is paid for a local problem, not a national one.",
-   "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
-   "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-12-01-gme-bands",
-   "date": "2026-12-01",
-   "country": "IT",
-   "theme": "market",
-   "what": "Italy's average purchase price in November 2026 was 274.27 EUR/MWh in peak hours, 259.16 mid-level and 225.05 off-peak. The same series shows 107.17 EUR/MWh peak in May 2026.",
-   "why": "The Italian curve moved the same way as the Spanish one, from a cheap spring to an expensive autumn. Off-peak at 225 EUR/MWh is still a price a battery can work with.",
-   "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
-   "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-09-17-order",
-   "date": "2026-09-17",
-   "country": "ES",
-   "theme": "market",
-   "what": "The capacity market framework order was published on 17 September 2026. It sets the auction models, the service periods (12 months for existing plant, up to 15 years for new investment, set by technology at half of useful life) and the lead time (5 years, or up to 9 years under an exceptional quota). It does not set the date of the first auction.",
-   "why": "Correction to what we had: the order is not pending, it is in force. What remains is the convocatoria, which is where the price cap, the firmness coefficients and the technology quota for new investment will be fixed. The window is still open, but narrower than we said.",
-   "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
-   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-11-30-es-queue",
-   "date": "2026-11-30",
-   "country": "ES",
-   "theme": "grid",
-   "what": "At 31 October 2026 Spain had 76.8 GW of wind, solar and hybrid generation in service and 71.3 GW more holding an access permit but not built, plus 28.8 GW of requests in progress without a permit. Solar PV alone: 22.5 GW in service, 39.8 GW permitted, 13.1 GW requested.",
-   "why": "The permit, not the module, is the scarce good. It is also why the permit-speculation decrees matter and why a bought position has value.",
-   "source_name": "Red Eléctrica, Estado del acceso y conexión de la generación, data to 31 October 2026",
-   "source_url": "https://www.ree.es/es/operacion/desarrollo-sistema/acceso-conexion-red",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-11-12-it-queue",
-   "date": "2026-11-12",
-   "country": "IT",
-   "theme": "grid",
-   "what": "Terna held 108 GW of connection requests at September 2026, against about 2 GW ready to build. It also puts 16 GW of FER-X capacity still to be awarded by 2027 and up to 16 GWh through MACSE.",
-   "why": "Italy's queue is far larger than its ready-to-build pipeline. Any Italian entry has to start from a position already inside that queue, not from a fresh application.",
-   "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
-   "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-11-30-econnextion",
-   "date": "2026-11-30",
-   "country": "IT",
-   "theme": "grid",
-   "what": "Terna's own connection portal shows, at 31 October 2026, 304.89 GW of renewable requests, 282.89 GW of storage requests and 120.50 GW of consumption requests. Solar PV alone is 3,447 requests for 138.36 GW, and 234 PV projects for 10.78 GW are ready to build.",
-   "why": "The Italian queue is bigger than Terna's results presentation suggests, and the definition gap matters: 108 GW against 304.89 GW is not a revision, it is two different measures. Until we know which, treat the Italian queue size as a range.",
-   "source_name": "Terna, Econnextion connection dashboard, dati.terna.it/connessioni",
-   "source_url": "https://dati.terna.it/connessioni",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-11-19-microzones",
-   "date": "2026-11-19",
-   "country": "IT",
-   "theme": "grid",
-   "why": "Grid access in Italy is now allocated against a map of microzones rather than a single national queue, and open seasons are to run at least quarterly. For a developer the queue position is only worth what the microzone it sits in can still take, and that figure is not published yet.",
-   "source_name": "pv magazine Italia, 20 November 2026, reading Terna's published microzone map; mcTER News, 23 November 2026",
-   "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
-   "checked": "2026-12-14",
-   "what": "Terna split the national transmission grid into microzones, regional or sub-regional, under the methodology approved by MASE in implementation of decree n. 291 of 8 September 2026. Every municipality sits in exactly one microzone, and the municipality-to-microzone table is in the Dati Terna download centre. The microzones become the territorial unit for managing connection requests and for setting the maximum additional capacity that can be integrated. The published map shows 97.76 GW of renewables and storage in operation, 45.15 GW authorised and 449.25 GW of requests nationally; Sicily has eight microzones and 87.75 GW of requests against 7.27 GW in operation, Lombardy one microzone with 16.15 GW against over 13 GW. Terna states that publishing the perimeters is not the same as publishing the capacity still connectable, which comes in later phases, and that a high volume of requests does not by itself prove a microzone is saturated."
-  },
-  {
-   "id": "n-2026-12-14-malta-ic3",
-   "date": "2026-12-14",
-   "country": "IT",
-   "theme": "grid",
-   "what": "Malta's existing link to Italy is 200 MW, bidirectional at 230 kV, running from Bahar ic-Caghaq to Marina di Ragusa in Sicily (Enemalta). A third Malta-Sicily cable, IC3, would add another 200 MW as HVDC at 320 kV into Sicily's 380 kV backbone. InterConnect Malta says IC3 is at basic engineering stage, is in TYNDP 2026, will be proposed for the 2027 PCI list, and had tenders for basic design and financial engineering published in May 2026. No commissioning date is published.",
-   "why": "Malta is a 200 MW valve into Sicily today and possibly 400 MW later. It is small against the island's 87.75 GW queue, but it is another route out of the zone with the highest prices, and it is not in ARERA's border table, so it is easy to miss.",
-   "source_name": "Enemalta; InterConnect Malta (IC3 project page)",
-   "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-11-23-it-october",
-   "date": "2026-11-23",
-   "country": "IT",
-   "theme": "system",
-   "what": "Terna's October 2026 figures: demand 25,784 GWh, up 0.4% on the year and up 4.7% over January to October at 271,559 GWh. Renewables produced 9,728 GWh and covered 37.7% of demand; solar was up 18.8% while wind fell 20% and hydro 22.2%. Net imports met 13.7% of demand, with imports down 6.2% and exports up 27.5%. About 1 GW of renewables was installed in October, taking installed renewable capacity to 89.7 GW, of which 49.2 GW solar and 14.1 GW wind. Electrochemical storage reached 20.2 GWh and 8.6 GW, with utility-scale systems at 7.4 GWh. Year to date 6.2 GW of new renewables has been installed, leaving 480 MW to the 2026 DM Aree Idonee target as Terna states it.",
-   "why": "Italy is adding renewables at roughly 0.6 GW a month and storing very little of it: 20.2 GWh of batteries against 89.7 GW of renewables. That ratio is the case for a storage developer, and it is Terna's own numbers, not ours.",
-   "source_name": "Terna, electricity demand October 2026 (press release)",
-   "source_url": "https://download.terna.it/terna/Terna_electricity_demand_October_2026_8df4966b5aafc7e.pdf",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-12-14-es-transitional-auctions",
-   "date": "2026-12-14",
-   "country": "ES",
-   "theme": "market",
-   "what": "Reading the capacity market order again turned up the piece that decides when money actually starts: its single transitional provision provides for annual transitional auctions, which may be held simultaneously, to cover firmness needs between the order coming into force and the start of the service period fixed by the main auction. The order also limits new investment in main auctions to renewable, storage and demand technologies. Neither the transitional auctions nor the main one has been convened: no resolution appears in the BOE, and on 9 December 2026 Cinco Dias reported the utilities still pressing the government to call the auctions.",
-   "why": "For a developer the first capacity revenue may come from an annual transitional auction rather than the main one, and the technology limit means solar, storage and demand are the eligible new build. That is a different timetable question from the one the trade press has been answering, and the answer is still not published.",
-   "source_name": "BOE, Orden TED/966/2026 consolidated text; Cinco Dias, 9 December 2026",
-   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-12-14-it-october-prices",
-   "date": "2026-12-14",
-   "country": "IT",
-   "theme": "price",
-   "what": "Terna's October 2026 report puts the PUN average at about 230.8 EUR/MWh, up 11% on September and 108% on October 2025. The zonal picture flipped: Sicily traded 15.7 EUR/MWh below the PUN, after trading 18.4 above it in September. The South was 18.8 below, Calabria 19.5 below and Sardinia 31.6 below, with an average zonal differential of -10.9 EUR/MWh. Peak hours traded 6.3 EUR/MWh below off-peak on average, with the North and Centre-North the only zones positive at 3.8. The price differential with France was 69.5 EUR/MWh and with Switzerland 13.2.",
-   "why": "A zone premium that reverses within a month is the clearest evidence yet that the zonal-spread route stays a hypothesis. Sicily was the reason to look south in September and the reason to be careful in October; nothing here supports a revenue case, and the store now holds both months side by side.",
-   "source_name": "Terna, Monthly Report on the Electricity System, October 2026",
-   "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-12-11-es-storage-funnel",
-   "date": "2026-12-11",
-   "country": "ES",
-   "theme": "storage",
-   "what": "Spain operates 323.9 MW of battery storage, against more than 35,000 MW holding access and connection permits in November 2026 and another 14,700 MW in the authorisation queue, on Red Eléctrica's December count as reported by merca2. The article quotes ASEALEN's director distinguishing requested capacity, permitted capacity and projects actually buildable, and names bankability rather than permitting as the binding constraint: arbitrage and ancillary revenues are variable, so system need does not turn into financeable income.",
-   "why": "This is the other half of the Spanish case. The queue is not the asset if nothing behind it can be financed, and the capacity market is the only instrument on the table that would give a battery a fixed payment. It also means a buyer of a permitted position is buying an option on that payment, not a project.",
-   "source_name": "merca2, 11 December 2026, citing Red Eléctrica and ASEALEN",
-   "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": "n-2026-12-14-es-transitional-detail",
-   "date": "2026-12-14",
-   "country": "ES",
-   "theme": "market",
-   "what": "The order's transitional provision, read in full: from entry into force until the first service period from the main auction begins, transitional capacity auctions are to be held to cover demand. They carry the same characteristics as the main auctions except that one is held for each calendar year in that window, each covers an annual service period, they may be held simultaneously, and their firm power curve may carry a maximum price different from the main auctions.",
-   "why": "The first capacity contract available to a Spanish project is likely a one-year transitional award, possibly with its own price cap, and it could be held before the main auction is ever called. For planning, that means watching for a resolution covering a single calendar year, not only for the headline auction.",
-   "source_name": "BOE, Orden TED/966/2026, consolidated text",
-   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
-   "checked": "2026-12-14"
-  }
- ]
+  "news": [
+    {
+      "id": "n-2026-12-02-ma-third-link-study",
+      "date": "2026-12-02",
+      "country": "ES",
+      "theme": "grid",
+      "what": "The third Spain-Morocco link is still at study stage with no date to start works; entry into service has slipped from before 2026 to around 2030.",
+      "why": "Spain's second export valve stays shut for the rest of this decade. The 2,800 MW French link is the only large one.",
+      "source_name": "The North Africa Post, 19 November 2026 (the 2 December El Confidencial Digital link we first used no longer resolves)",
+      "source_url": "https://northafricapost.com/101712-third-morocco-spain-power-link-cost-revised-to-e434-6-mln.html",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-19-ma-cost",
+      "date": "2026-11-19",
+      "country": "ES",
+      "theme": "policy",
+      "what": "The third Morocco link's cost estimate rose to EUR 434.6m, about 85% above the EUR 234.7m in the 2021-2026 plan, for a 700 MW cable that takes total capacity from 1,400 to 2,100 MW. CNMC asked for justification and for the cost-sharing with Morocco.",
+      "why": "A 700 MW valve priced at EUR 434.6m is the regulator's own read on what extra export capacity costs.",
+      "source_name": "The North Africa Post, 19 November 2026",
+      "source_url": "https://northafricapost.com/101712-third-morocco-spain-power-link-cost-revised-to-e434-6-mln.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-11-24-macse-2",
+      "date": "2026-11-24",
+      "country": "IT",
+      "theme": "market",
+      "what": "Second MACSE auction awarded 16 GWh at a weighted average EUR 11,382/MWh-year against a EUR 27,000 reserve, 15-year contracts, operation in 2029. 67 GWh qualified, 43 GWh offered.",
+      "why": "The award price landed well under the reserve, and more capacity qualified than was offered or bought. The unsold permitted projects are the acquisition supply.",
+      "source_name": "Terna, 24 November 2026",
+      "source_url": "https://www.terna.it/en/media/press-releases/detail/completed-second-macse-auction",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-11-04-elmed",
+      "date": "2026-11-04",
+      "country": "IT",
+      "theme": "grid",
+      "what": "ELMED's converter stations and submarine cable contracts were awarded in June 2026 (Hitachi about EUR 770m, Prysmian about EUR 460m); total about EUR 1.42bn; commissioning announced for 2028-2030.",
+      "why": "Sicily becomes a bridge to North Africa. A 600 MW link is a market for Sicilian generation, and a competitor to it.",
+      "source_name": "AIUS, 4 November 2026",
+      "source_url": "https://aius.tn/elmed-gathers-pace-tunisia-italy-interconnector/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-10-terna-sep",
+      "date": "2026-10-31",
+      "country": "IT",
+      "theme": "grid",
+      "what": "January-September 2026: imports 41,582 GWh (+6.9%), exports 2,935 GWh (-19.3%), demand 245,775 GWh (+5.2%), photovoltaic 44,472 GWh (+20.5%), hydro 27,113 GWh (-20.2%).",
+      "why": "Italy is importing more and exporting less while solar grows. The country is short of firm energy, not of electrons at midday.",
+      "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
+      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-06-04-es-capmarket",
+      "date": "2026-06-04",
+      "country": "ES",
+      "theme": "market",
+      "what": "The European Commission approved Spain's capacity market with a total scheme value of EUR 9,000m. The first auction is expected early 2027, January at the earliest and possibly end-March; a ministerial order and a per-auction resolution are still needed. Design is sealed-bid pay-as-bid.",
+      "why": "This is the timing that decides whether a 2026 purchase of Spanish positions can bid as new investment.",
+      "source_name": "Energía Estratégica, 4 June 2026",
+      "source_url": "https://www.energiaestrategica.com/es/notes/subasta",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-01-ree-2025",
+      "date": "2026-01-15",
+      "country": "ES",
+      "theme": "grid",
+      "what": "2025 closed with 26,206 GWh scheduled for export and 13,202 GWh for import, a net export balance of 13,004 GWh, the fourth consecutive net-export year and 50 straight months since November 2021.",
+      "why": "Spain is a structural exporter into a 2,800 MW French valve and a 1,400 MW Moroccan one. That is the ceiling on any export-led thesis.",
+      "source_name": "Red Eléctrica, provisional data as of January 2026",
+      "source_url": "https://www.sistemaelectrico-ree.es/en/spanish-electricity-system/exchanges/scheduled-cross-border-electricity-exchanges",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-10-29-curtailment",
+      "date": "2026-10-29",
+      "country": "ES",
+      "theme": "grid",
+      "what": "Spanish curtailment reached 2.5 TWh in H1 2026, three times H1 2025 and 50% above all of 2024; standalone solar P25 PPA fell to EUR 30.93/MWh while hybrid solar-plus-storage is quoted at EUR 48.00/MWh.",
+      "why": "Curtailment and the hybrid premium are the same fact seen twice: the system pays for firmness, not for midday electrons.",
+      "source_name": "pv magazine, 29 October 2026",
+      "source_url": "https://www.pv-magazine.com/2026/10/29/spain-solar-ppa-prices-fall-to-e30-93-mwh-as-bess-gains-ground/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-12-02-ree-october",
+      "date": "2026-12-02",
+      "country": "ES",
+      "theme": "grid",
+      "what": "October 2026 closed with 911.09 GWh imported and 2,752.18 GWh exported, a net export balance of 1,841.09 GWh. Spain was a net importer from France that month (+504.32) and a heavy net exporter to Portugal (-1,777.78) and Morocco (-545.46).",
+      "why": "The Portuguese border is now the biggest export valve, bigger than France, and it is the one that just got bigger.",
+      "source_name": "Red Eléctrica, Boletín mensual octubre 2026",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-07-02-es-pt-link",
+      "date": "2026-07-02",
+      "country": "ES",
+      "theme": "grid",
+      "what": "Spain and Portugal inaugurated the 400 kV Pontevedra-Viana do Castelo link, adding about 1,000 MW: capacity is now 4,200 MW Spain to Portugal and 3,500 MW Portugal to Spain.",
+      "why": "Iberia's internal border is now larger than Spain's border with France. For a Spanish generator, Portugal is the nearest liquid export.",
+      "source_name": "Red Eléctrica press release, 2 July 2026",
+      "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "n-2026-12-02-es-prices",
+      "date": "2026-12-02",
+      "country": "ES",
+      "theme": "market",
+      "what": "The Spanish day-ahead market averaged 166.59 EUR/MWh in October 2026, against 75.73 EUR/MWh in October 2025, on the same table. The monthly maximum was 324.72 EUR/MWh and the minimum -1.46 EUR/MWh.",
+      "why": "Spanish prices are no longer a floor story. The hourly shape still collapses at midday, which is what a battery sells into.",
+      "source_name": "Red Eléctrica, Boletín mensual octubre 2026, Mercados (XLSX), day-ahead monthly table",
+      "source_url": "https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/06-mercados-octubre-2026.xlsx",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-10-terna-pun",
+      "date": "2026-10-31",
+      "country": "IT",
+      "theme": "market",
+      "what": "The Italian PUN averaged about 207.5 EUR/MWh in September 2026, up about 15% on the year. Zonal prices were close to the PUN except Sicily, at +18.4 EUR/MWh, and the North at -2.9.",
+      "why": "Sicily carries the only real zonal premium, and it is where ELMED lands. A battery in Sicily is paid for a local problem, not a national one.",
+      "source_name": "Terna, Monthly Report on the Electricity System, September 2026",
+      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-01-gme-bands",
+      "date": "2026-12-01",
+      "country": "IT",
+      "theme": "market",
+      "what": "Italy's average purchase price in November 2026 was 274.27 EUR/MWh in peak hours, 259.16 mid-level and 225.05 off-peak. The same series shows 107.17 EUR/MWh peak in May 2026.",
+      "why": "The Italian curve moved the same way as the Spanish one, from a cheap spring to an expensive autumn. Off-peak at 225 EUR/MWh is still a price a battery can work with.",
+      "source_name": "GME, Prezzo medio di acquisto per fasce orarie, monthly PDFs",
+      "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-09-17-order",
+      "date": "2026-09-17",
+      "country": "ES",
+      "theme": "market",
+      "what": "The capacity market framework order was published on 17 September 2026. It sets the auction models, the service periods (12 months for existing plant, up to 15 years for new investment, set by technology at half of useful life) and the lead time (5 years, or up to 9 years under an exceptional quota). It does not set the date of the first auction.",
+      "why": "Correction to what we had: the order is not pending, it is in force. What remains is the convocatoria, which is where the price cap, the firmness coefficients and the technology quota for new investment will be fixed. The window is still open, but narrower than we said.",
+      "source_name": "BOE, Orden TED/966/2026, de 15 de septiembre (BOE núm. 230, 17 September 2026)",
+      "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-30-es-queue",
+      "date": "2026-11-30",
+      "country": "ES",
+      "theme": "grid",
+      "what": "At 31 October 2026 Spain had 76.8 GW of wind, solar and hybrid generation in service and 71.3 GW more holding an access permit but not built, plus 28.8 GW of requests in progress without a permit. Solar PV alone: 22.5 GW in service, 39.8 GW permitted, 13.1 GW requested.",
+      "why": "The permit, not the module, is the scarce good. It is also why the permit-speculation decrees matter and why a bought position has value.",
+      "source_name": "Red Eléctrica, Estado del acceso y conexión de la generación, data to 31 October 2026",
+      "source_url": "https://www.ree.es/es/operacion/desarrollo-sistema/acceso-conexion-red",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-12-it-queue",
+      "date": "2026-11-12",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna held 108 GW of connection requests at September 2026, against about 2 GW ready to build. It also puts 16 GW of FER-X capacity still to be awarded by 2027 and up to 16 GWh through MACSE.",
+      "why": "Italy's queue is far larger than its ready-to-build pipeline. Any Italian entry has to start from a position already inside that queue, not from a fresh application.",
+      "source_name": "Terna, 9M 2026 Consolidated Results Presentation, 12 November 2026",
+      "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-30-econnextion",
+      "date": "2026-11-30",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna's own connection portal shows, at 31 October 2026, 304.89 GW of renewable requests, 282.89 GW of storage requests and 120.50 GW of consumption requests. Solar PV alone is 3,447 requests for 138.36 GW, and 234 PV projects for 10.78 GW are ready to build.",
+      "why": "The Italian queue is bigger than Terna's results presentation suggests, and the definition gap matters: 108 GW against 304.89 GW is not a revision, it is two different measures. Until we know which, treat the Italian queue size as a range.",
+      "source_name": "Terna, Econnextion connection dashboard, dati.terna.it/connessioni",
+      "source_url": "https://dati.terna.it/connessioni",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-19-microzones",
+      "date": "2026-11-19",
+      "country": "IT",
+      "theme": "grid",
+      "why": "Grid access in Italy is now allocated against a map of microzones rather than a single national queue, and open seasons are to run at least quarterly. For a developer the queue position is only worth what the microzone it sits in can still take, and that figure is not published yet.",
+      "source_name": "pv magazine Italia, 20 November 2026, reading Terna's published microzone map; mcTER News, 23 November 2026",
+      "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+      "checked": "2026-12-14",
+      "what": "Terna split the national transmission grid into microzones, regional or sub-regional, under the methodology approved by MASE in implementation of decree n. 291 of 8 September 2026. Every municipality sits in exactly one microzone, and the municipality-to-microzone table is in the Dati Terna download centre. The microzones become the territorial unit for managing connection requests and for setting the maximum additional capacity that can be integrated. The published map shows 97.76 GW of renewables and storage in operation, 45.15 GW authorised and 449.25 GW of requests nationally; Sicily has eight microzones and 87.75 GW of requests against 7.27 GW in operation, Lombardy one microzone with 16.15 GW against over 13 GW. Terna states that publishing the perimeters is not the same as publishing the capacity still connectable, which comes in later phases, and that a high volume of requests does not by itself prove a microzone is saturated."
+    },
+    {
+      "id": "n-2026-12-14-malta-ic3",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Malta's existing link to Italy is 200 MW, bidirectional at 230 kV, running from Bahar ic-Caghaq to Marina di Ragusa in Sicily (Enemalta). A third Malta-Sicily cable, IC3, would add another 200 MW as HVDC at 320 kV into Sicily's 380 kV backbone. InterConnect Malta says IC3 is at basic engineering stage, is in TYNDP 2026, will be proposed for the 2027 PCI list, and had tenders for basic design and financial engineering published in May 2026. No commissioning date is published.",
+      "why": "Malta is a 200 MW valve into Sicily today and possibly 400 MW later. It is small against the island's 87.75 GW queue, but it is another route out of the zone with the highest prices, and it is not in ARERA's border table, so it is easy to miss.",
+      "source_name": "Enemalta; InterConnect Malta (IC3 project page)",
+      "source_url": "https://enemalta.com.mt/2017/11/16/malta-italy-interconnector/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-23-it-october",
+      "date": "2026-11-23",
+      "country": "IT",
+      "theme": "system",
+      "what": "Terna's October 2026 figures: demand 25,784 GWh, up 0.4% on the year and up 4.7% over January to October at 271,559 GWh. Renewables produced 9,728 GWh and covered 37.7% of demand; solar was up 18.8% while wind fell 20% and hydro 22.2%. Net imports met 13.7% of demand, with imports down 6.2% and exports up 27.5%. About 1 GW of renewables was installed in October, taking installed renewable capacity to 89.7 GW, of which 49.2 GW solar and 14.1 GW wind. Electrochemical storage reached 20.2 GWh and 8.6 GW, with utility-scale systems at 7.4 GWh. Year to date 6.2 GW of new renewables has been installed, leaving 480 MW to the 2026 DM Aree Idonee target as Terna states it.",
+      "why": "Italy is adding renewables at roughly 0.6 GW a month and storing very little of it: 20.2 GWh of batteries against 89.7 GW of renewables. That ratio is the case for a storage developer, and it is Terna's own numbers, not ours.",
+      "source_name": "Terna, electricity demand October 2026 (press release)",
+      "source_url": "https://download.terna.it/terna/Terna_electricity_demand_October_2026_8df4966b5aafc7e.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-es-transitional-auctions",
+      "date": "2026-12-14",
+      "country": "ES",
+      "theme": "market",
+      "what": "Reading the capacity market order again turned up the piece that decides when money actually starts: its single transitional provision provides for annual transitional auctions, which may be held simultaneously, to cover firmness needs between the order coming into force and the start of the service period fixed by the main auction. The order also limits new investment in main auctions to renewable, storage and demand technologies. Neither the transitional auctions nor the main one has been convened: no resolution appears in the BOE, and on 9 December 2026 Cinco Dias reported the utilities still pressing the government to call the auctions.",
+      "why": "For a developer the first capacity revenue may come from an annual transitional auction rather than the main one, and the technology limit means solar, storage and demand are the eligible new build. That is a different timetable question from the one the trade press has been answering, and the answer is still not published.",
+      "source_name": "BOE, Orden TED/966/2026 consolidated text; Cinco Dias, 9 December 2026",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-it-october-prices",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "price",
+      "what": "Terna's October 2026 report puts the PUN average at about 230.8 EUR/MWh, up 11% on September and 108% on October 2025. The zonal picture flipped: Sicily traded 15.7 EUR/MWh below the PUN, after trading 18.4 above it in September. The South was 18.8 below, Calabria 19.5 below and Sardinia 31.6 below, with an average zonal differential of -10.9 EUR/MWh. Peak hours traded 6.3 EUR/MWh below off-peak on average, with the North and Centre-North the only zones positive at 3.8. The price differential with France was 69.5 EUR/MWh and with Switzerland 13.2.",
+      "why": "A zone premium that reverses within a month is the clearest evidence yet that the zonal-spread route stays a hypothesis. Sicily was the reason to look south in September and the reason to be careful in October; nothing here supports a revenue case, and the store now holds both months side by side.",
+      "source_name": "Terna, Monthly Report on the Electricity System, October 2026",
+      "source_url": "https://download.terna.it/terna/Rapporto_mensile_ottobre_26_8df49736387ffd0.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-11-es-storage-funnel",
+      "date": "2026-12-11",
+      "country": "ES",
+      "theme": "storage",
+      "what": "Spain operates 323.9 MW of battery storage, against more than 35,000 MW holding access and connection permits in November 2026 and another 14,700 MW in the authorisation queue, on Red Eléctrica's December count as reported by merca2. The article quotes ASEALEN's director distinguishing requested capacity, permitted capacity and projects actually buildable, and names bankability rather than permitting as the binding constraint: arbitrage and ancillary revenues are variable, so system need does not turn into financeable income.",
+      "why": "This is the other half of the Spanish case. The queue is not the asset if nothing behind it can be financed, and the capacity market is the only instrument on the table that would give a battery a fixed payment. It also means a buyer of a permitted position is buying an option on that payment, not a project.",
+      "source_name": "merca2, 11 December 2026, citing Red Eléctrica and ASEALEN",
+      "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-es-transitional-detail",
+      "date": "2026-12-14",
+      "country": "ES",
+      "theme": "market",
+      "what": "The order's transitional provision, read in full: from entry into force until the first service period from the main auction begins, transitional capacity auctions are to be held to cover demand. They carry the same characteristics as the main auctions except that one is held for each calendar year in that window, each covers an annual service period, they may be held simultaneously, and their firm power curve may carry a maximum price different from the main auctions.",
+      "why": "The first capacity contract available to a Spanish project is likely a one-year transitional award, possibly with its own price cap, and it could be held before the main auction is ever called. For planning, that means watching for a resolution covering a single calendar year, not only for the headline auction.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "checked": "2026-12-14"
+    }
+  ]
 }
