@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-14T06:25+02:00",
-  "pass_no": 15,
+  "updated": "2026-12-14T07:25+02:00",
+  "pass_no": 17,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 100
+  "count": 101
  },
  "facts": [
   {
@@ -1405,6 +1405,20 @@
    "source_name": "merca2, citing Red Eléctrica's December 2026 count and ASEALEN",
    "source_url": "https://www.merca2.es/2026/12/11/almacenamiento-baterias-espana-323-mw-2573499/",
    "published": "2026-12-11",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "es-capmarket-transitional-period",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Service period of each transitional capacity auction",
+   "value": 12,
+   "unit": "months",
+   "period": "from the order",
+   "note": "One transitional auction is to be held for each calendar year between the order entering into force and the start of the first service period from the main auction; they may be held simultaneously, and their firm power curve may carry a maximum price different from the main auctions.",
+   "source_name": "BOE, Orden TED/966/2026, consolidated text (disposición transitoria única)",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+   "published": "2026-09-17",
    "checked": "2026-12-14"
   }
  ],
