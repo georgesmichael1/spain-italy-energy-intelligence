@@ -42,6 +42,12 @@ Working answer, to be tested as the store grows:
 - **Italy, the permitted projects that won nothing.** MACSE's second auction on 24 November 2026 awarded 16 GWh at EUR 11,382/MWh-year against a EUR 27,000 reserve, with 67 GWh qualified and 43 GWh offered (Terna). Projects holding authorisations, a connection and no contract, facing a 2029 deadline, are the cheapest entry.
 - **The risk that decides Spain.** Two decrees against permit speculation are in preparation (El País, 16 September 2025). If they land, a bought queue position loses value.
 
+## How to read this, and what is not settled
+
+- **The Spanish capacity market is in force, but no first-auction call is published.** Orden TED/966/2026 of 17 September 2026 created the mechanism; the convocatoria for the first auction is the missing piece. "Early 2027" is an expectation repeated in the trade press, not a date. No bid is open, and nothing here is an invitation or a timetable.
+- **The Italian GME numbers are purchase-price averages across the three ARERA time bands.** A difference between the F1 and F3 averages in a month is a descriptive difference between two published averages. It is not a tradable spread, not a battery's net revenue, and not a zonal price.
+- **The answer to the third question is a set of hypotheses, not a conclusion.** Before any of them is a route, four things have to be tested: hourly zonal spreads rather than monthly averages; round-trip efficiency and cycling cost against those spreads; whether the grid access a position carries can actually be used; and whether capacity, energy and ancillary revenues can be stacked under the rules that apply.
+
 ## What is not verified yet
 
 - Italian border capacities are sourced but old: ARERA's table stops at 2023, so Italy's 11,235 MW of import capacity and 5,665 MW of export capacity are 2023 winter peaks, not today's. A current Terna figure is needed.
@@ -53,6 +59,7 @@ Working answer, to be tested as the store grows:
 
 ## Log
 
+- **Pass 7b, 14 December 2026, 02:35 Cairo.** Added the "how to read this" cautions above: no Spanish convocatoria published, the Italian band differences are descriptive not tradable, and the third answer stays a set of hypotheses with the four tests named.
 - **Pass 7, 14 December 2026, 02:20 Cairo.** The queue measured in both countries: Spain 76.8 GW in service, 71.3 GW permitted and unbuilt, 28.8 GW requested without a permit (Red Eléctrica, 31 October 2026); Italy 108 GW of connection requests against about 2 GW ready to build (Terna 9M 2026). New panel on the Overview page and a news item each. 57 facts, 16 news items.
 - **Pass 6, 14 December 2026, 01:50 Cairo.** Read the capacity market order itself. Correction to what the store said: the framework order is published and in force since 17 September 2026; what is still missing is the convocatoria for each auction. Added from the order: service periods (12 months existing, up to 15 years new, 1 to 10 years demand), the lead time (5 years, or 9 under the exceptional quota), how firm power is counted, and the three auction models. 53 facts, 14 news items.
 - **Pass 5, 14 December 2026, 01:20 Cairo.** Italian prices month by month from GME's own monthly PDFs: eleven months of 2026 by band, peak from 107.17 in May to 274.27 in November, off-peak from 105.30 in February to 225.05 in November. Charted on the Italy page and the Italy sheet. Borders sheet row heights fixed so the notes read. 48 facts, 13 news items.
