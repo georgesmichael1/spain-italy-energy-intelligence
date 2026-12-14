@@ -1,8 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-14T02:55+02:00",
-  "pass_no": 8,
-  "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it."
+  "updated": "2026-12-14T03:25+02:00",
+  "pass_no": 9,
+  "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
+  "count": 18
  },
  "news": [
   {
@@ -190,6 +191,19 @@
    "why": "The Italian queue is bigger than Terna's results presentation suggests, and the definition gap matters: 108 GW against 304.89 GW is not a revision, it is two different measures. Until we know which, treat the Italian queue size as a range.",
    "source_name": "Terna, Econnextion connection dashboard, dati.terna.it/connessioni",
    "source_url": "https://dati.terna.it/connessioni",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "n-2026-11-19-microzones",
+   "date": "2026-11-19",
+   "country": "IT",
+   "theme": "grid",
+   "title": "Terna publishes the first microzone map of the Italian transmission grid",
+   "summary": "Terna split the national transmission grid into microzones, regional or sub-regional, under the methodology approved by MASE in implementation of decree n. 291 of 8 September 2026. Every municipality sits in exactly one microzone, and the municipality-to-microzone table is in the Dati Terna download centre. The microzones become the territorial unit for managing connection requests and for setting the maximum additional capacity that can be integrated. The published map shows 97.76 GW of renewables and storage in operation, 45.15 GW authorised and 449.25 GW of requests nationally; Sicily has eight microzones and 87.75 GW of requests against 7.27 GW in operation, Lombardy one microzone with 16.15 GW against over 13 GW. Terna states that publishing the perimeters is not the same as publishing the capacity still connectable, which comes in later phases, and that a high volume of requests does not by itself prove a microzone is saturated.",
+   "why": "Grid access in Italy is now allocated against a map of microzones rather than a single national queue, and open seasons are to run at least quarterly. For a developer the queue position is only worth what the microzone it sits in can still take, and that figure is not published yet.",
+   "source_name": "pv magazine Italia, 20 November 2026; mcTER News, 23 November 2026; Terna, Programmazione territoriale efficiente (TE.R.R.A.)",
+   "source_url": "https://www.pv-magazine.it/2026/11/20/connessioni-alla-rete-terna-pubblica-la-mappa-delle-microzone/",
+   "secondary_url": "https://www.mcter.com/rinnovabili-e-accumuli-terna-pubblica-le-microzone-per-le-richieste-di-connessione",
    "checked": "2026-12-14"
   }
  ]
