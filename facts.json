@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T02:50+02:00",
-    "pass_no": 53,
+    "updated": "2026-12-15T03:20+02:00",
+    "pass_no": 54,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 238
+    "count": 243
   },
   "facts": [
     {
@@ -3336,6 +3336,76 @@
       "note": "Auction held on 30 September 2025 for delivery year 2028. Terna states the figures are provisional while assignees may still decline capacity in cases of partial acceptance.",
       "source_name": "Terna, Rendiconto degli esiti, Asta MACSE 2028",
       "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_8de010138e5b27e.pdf",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-dm-date",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Decree establishing FER X Definitivo",
+      "value": "2026-06-18",
+      "unit": "date",
+      "period": "DM of 18 June 2026",
+      "note": "The support scheme's own start under the definitive decree. The transitory scheme it follows was the DM of 30 December 2024, whose structure it partly inherits.",
+      "source_name": "GSE, FER X Definitivo service page",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-support-end",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Last day the FER X Definitivo support applies",
+      "value": "2030-12-31",
+      "unit": "date",
+      "period": "scheme term",
+      "note": "GSE states the mechanism ceases to apply on 31 December 2030.",
+      "source_name": "GSE, FER X Definitivo service page",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-direct-threshold",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Capacity up to which plants enter FER X without a competitive procedure",
+      "value": 1,
+      "unit": "MW",
+      "period": "current scheme",
+      "note": "Plants up to 1 MW can access the support directly after entering service; plants above 1 MW must go through a competitive procedure, having obtained the preliminary qualification and submitted an expression of interest.",
+      "source_name": "GSE, FER X Definitivo service page",
+      "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-first-bid-deadline",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Deadline for the first FER X competitive procedure",
+      "value": "2026-12-17",
+      "unit": "date",
+      "period": "bids close at 12:00",
+      "note": "Requests to participate, with the offer, could be submitted from 7 December 2026 at 12:00 and no later than 17 December 2026 at 12:00 through the FER-X Definitivo portal. A request submitted can be cancelled only inside that window; after the deadline it is binding and cannot be withdrawn until the ranking is published.",
+      "source_name": "GSE, FER-X Definitivo: publication of the first competitive procedure and the outcome of the expressions of interest, 2 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te/news/fer-x-definitivo-pubblicati-i-bandi-delle-1e-procedure-competitive-e-gli-esiti-delle-mdi",
+      "published": null,
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-bond-forfeit",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Share of the provisional bond forfeited if a qualified bid is not submitted",
+      "value": 30,
+      "unit": "%",
+      "period": "first procedure",
+      "note": "GSE states that, for expressions of interest found eligible where the competitive procedure was opened, failing to send the participation request and offer leads to forfeiture of 30% of the provisional bond. Bonds for expressions of interest not sent, cancelled, found ineligible or withdrawn are returned by 29 January 2027.",
+      "source_name": "GSE, FER-X Definitivo: publication of the first competitive procedure and the outcome of the expressions of interest, 2 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te/news/fer-x-definitivo-pubblicati-i-bandi-delle-1e-procedure-competitive-e-gli-esiti-delle-mdi",
       "published": null,
       "checked": "2026-12-14"
     }
