@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T19:20+02:00",
+    "updated": "2026-12-15T21:25+02:00",
     "pass_no": 75,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50
@@ -587,6 +587,39 @@
       "why": "This is the first November read on the Italian side and it corroborates the PUN figure the store already carries from Acquirente Unico. The interesting part for the export question is that Italy's exports rose while its imports collapsed, with gas generation behind the exports: that is a market signal about where gas sits in the merit order, not yet a structural claim, and it is a second-hand read of Terna data that is still paywalled and unpublished in Terna's own monthly report.",
       "source_name": "Staffetta Quotidiana, 15 December 2026, reading Terna's November 2026 data (article behind paywall; figures taken from the published summary)",
       "source_url": "https://www.staffettaonline.com/articolo.aspx?id=409903",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-it-hergo-financing",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "market",
+      "what": "Hergo Renewables, the joint venture between Plenitude (65%) and Infrastrutture (35%), closed about 70 million EUR of financing with Intesa Sanpaolo's IMI CIB and Credit Agricole Italia for nine photovoltaic and agrivoltaic plants in Lazio, Abruzzo and Puglia: 93 MW installed and an estimated 165 GWh a year, with agrivoltaics making up 86% of the portfolio, mostly a 66 MW project at Foggia. Some plants are already operating, the rest are at various stages of construction.",
+      "why": "This is what bankable looks like at the size an early-to-mid developer plays in: nine small and mid-sized plants, a sponsor with a utility balance sheet behind it, and lenders willing to fund construction and refinance. It also shows where the Italian money currently goes: agrivoltaics, not plain ground-mounted solar, because that is what clears the permitting and land rules. The counterpart is that a developer without a Plenitude-scale sponsor would not get this package on these terms.",
+      "source_name": "pv magazine Italia, 15 December 2026, reporting an Eni press release",
+      "source_url": "https://www.pv-magazine.it/2026/12/15/hergo-renewables-ottiene-finanziamento-da-70-milioni-per-93-mw-di-progetti-fotovoltaici-in-italia/",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-eu-solar-market-outlook",
+      "date": "2026-12-15",
+      "country": "EU",
+      "theme": "market",
+      "what": "SolarPower Europe's EU Solar Market Outlook 2026-2030, published on 15 December, has the EU setting a record 69.2 GWp of new solar in 2026 and then contracting from 2027, reaching 716 GWp of cumulative capacity in 2030, which is 34 GWp short of the bloc's 750 GWp target.",
+      "why": "A contracting installation market from 2027 changes the build-cost case in the other direction from what the last three years taught: module and EPC pricing pressure eases when demand falls, which is good for anyone building, and the shortfall against target is the argument Brussels will use to keep pushing auctions and permitting. It is a forecast, not an observation, and it is stored as one.",
+      "source_name": "pv magazine Espana, 15 December 2026, on SolarPower Europe's EU Solar Market Outlook 2026-2030",
+      "source_url": "https://www.pv-magazine.es/2026/12/15/solarpower-europe-preve-una-contraccion-del-mercado-fotovoltaico-europeo-a-partir-de-2027/",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-it-marche-aree-idonee",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "policy",
+      "what": "The Marche region's legislative process on additional suitable areas for renewables was due to conclude on 15 December 2026, on regional bill 73 presented to the assembly on 20 October. The analysis published by pv magazine Italia describes the approach as conservative, particularly on agricultural land, and notes that although the bill names agrivoltaics among its policy aims, it creates no specific eligibility category for it.",
+      "why": "Italy's suitable-areas regime is where a project's location is decided before any grid question, and regions are implementing it very differently. A region that is tight on agricultural land and gives agrivoltaics no category of its own is effectively pushing solar onto marginal land, which raises cost and shrinks the addressable pipeline. That is the opposite of what the Foggia agrivoltaic financing suggests works.",
+      "source_name": "pv magazine Italia, 15 December 2026, on Marche regional bill 73",
+      "source_url": "https://www.pv-magazine.it/2026/12/15/le-aree-idonee-per-le-energie-rinnovabili-nelle-marche-un-approccio-conservativo-soprattutto-sul-suolo-agricolo/",
       "checked": "2026-12-15"
     }
   ]
