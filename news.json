@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T17:50+02:00",
+    "updated": "2026-12-15T19:20+02:00",
     "pass_no": 75,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50
@@ -576,6 +576,17 @@
       "why": "Italy is building the plumbing for an actual PPA market, which is the offtake route a merchant-averse IPP would want. The 45 million EUR a year guarantee fund and the 0.1 MW floor decide who can use it, and the credit-rating and market-operator requirements decide whether a small developer can.",
       "source_name": "pv magazine Italia, 15 December 2026, on MASE direttorial decree 154/2026",
       "source_url": "https://www.pv-magazine.it/2026/12/15/mercato-ppa-approvate-le-regole-operative/",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-it-november-imports-collapse",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "market",
+      "what": "Staffetta Quotidiana's read of Terna's November 2026 data: national electricity consumption barely moved, up 0.5% on a month with one more working day, while energy-intensive industry (Imcei) rose 4.4% in the month and 3.1% over the first eleven months, led by Lombard steel. The PUN averaged 248.85 EUR/MWh, up 7.8% on October. Foreign exchange covered 9% of consumption and gas supplied 48%. The headline is that imports collapsed and exports rose, with gas-fired output doing the exporting.",
+      "why": "This is the first November read on the Italian side and it corroborates the PUN figure the store already carries from Acquirente Unico. The interesting part for the export question is that Italy's exports rose while its imports collapsed, with gas generation behind the exports: that is a market signal about where gas sits in the merit order, not yet a structural claim, and it is a second-hand read of Terna data that is still paywalled and unpublished in Terna's own monthly report.",
+      "source_name": "Staffetta Quotidiana, 15 December 2026, reading Terna's November 2026 data (article behind paywall; figures taken from the published summary)",
+      "source_url": "https://www.staffettaonline.com/articolo.aspx?id=409903",
       "checked": "2026-12-15"
     }
   ]
