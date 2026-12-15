@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T08:20+02:00",
-    "pass_no": 64,
+    "updated": "2026-12-15T10:20+02:00",
+    "pass_no": 68,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 43
+    "count": 44
   },
   "news": [
     {
@@ -477,6 +477,17 @@
       "why": "The bandi fix the volume and the price ceiling; these rules fix what a bid is worth and how it is paid. For a development case in Italy the two facts that change the arithmetic are that the awarded price is bid-specific, so the bid has to be built from the project's own cost, and that the settlement is two-way against the zonal price, so a zone with low prices is a zone where the contract pays more and a zone with high prices is one where it can claw money back.",
       "source_name": "MASE, Decreto Direttoriale 11 novembre 2026, and GSE, Regole operative del DM FER X Definitivo, Parte A",
       "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Regole%20operative%20DM%20FERX%20Definitivo%20-%20Parte%20A.pdf",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-11-es-interconn-auction-2027",
+      "date": "2026-12-11",
+      "country": "ES",
+      "theme": "grid",
+      "what": "The annual capacity auctions for 2027 leave the Spanish system 92.9 million euros, 11% more than the 2025 auctions produced for 2026. The France auctions raised 174.7 million, split equally, so 87.3 million for Spain, with 660 MW allocated France to Spain for 84% of the year's hours and 610 MW Spain to France for 85%. The Portugal auction raised 11.2 million, up 47% and a record, attributed to the new Fontefria-Ponte de Lima line in service since June, with 540 MW allocated Portugal to Spain and 800 MW Spain to Portugal for every hour of the year.",
+      "why": "This prices the export valve. The whole Spanish system earns 92.9 million euros a year from selling the right to use its borders, against a wholesale market measured in tens of billions, which is the clearest number yet for the second answer: the cables are worth owning and using, but they are not where an IPP's revenue comes from. The asymmetry also shows where the congestion is: 660 MW into Spain from France is what buyers pay for, and the Portuguese border now clears at a record because the new line added capacity.",
+      "source_name": "Red Electrica, press note, 11 December 2026, on the annual interconnection capacity auctions for 2027",
+      "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/12/el-sistema-electrico-espanol-ingresara-929",
       "checked": "2026-12-15"
     }
   ]
