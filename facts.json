@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T06:50+02:00",
-    "pass_no": 61,
+    "updated": "2026-12-15T07:40+02:00",
+    "pass_no": 63,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 275
+    "count": 292
   },
   "facts": [
     {
@@ -3856,6 +3856,244 @@
       "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/332-2026-R-eel.pdf",
       "published": "2026-09-24",
       "checked": "2026-12-14"
+    },
+    {
+      "id": "it-ferx-pc-ftv-quota-min",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV: minimum quota on the demand curve",
+      "value": 210,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTV_2026_01",
+      "note": "One of the three points the bando states for the demand curve, fixed by the director's decree of 2 October 2026 n. 93 and paragraph B.2.1 of the Regole Operative. The bando draws the curve from these three values; the curve itself is a chart in the PDF and is not transcribed here.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftv-quota-obj",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV: objective quota on the demand curve",
+      "value": 350,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTV_2026_01",
+      "note": "The objective volume of the solar PV demand curve for the first procedure. Stated as 350,000 MW in the bando's comma-decimal notation.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftv-quota-max",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV: maximum quota on the demand curve",
+      "value": 3500,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTV_2026_01",
+      "note": "The top of the solar PV demand curve. It is the curve's upper bound, not capacity offered for award, and it sits ten times the objective.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftvnzia-quota-min",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV NZIA: minimum quota on the demand curve",
+      "value": 90,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTVNZIA_2026_01",
+      "note": "The NZIA procedure is a separate code (PC_FTVNZIA_2026_01) with its own smaller curve. Same decree and same paragraph of the Regole Operative.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici NZIA, codice PC_FTVNZIA_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTVNZIA_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftvnzia-quota-obj",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV NZIA: objective quota on the demand curve",
+      "value": 150,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTVNZIA_2026_01",
+      "note": "Objective volume for the NZIA solar procedure.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici NZIA, codice PC_FTVNZIA_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTVNZIA_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftvnzia-quota-max",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, solar PV NZIA: maximum quota on the demand curve",
+      "value": 252.412,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_FTVNZIA_2026_01",
+      "note": "The top of the NZIA solar curve, stated as 252,412 MW in the bando. Unlike the ordinary solar curve, the maximum is under twice the objective.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici NZIA, codice PC_FTVNZIA_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTVNZIA_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-quota-min",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, wind: minimum quota on the demand curve",
+      "value": 100,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_EOL_2026_01",
+      "note": "Wind procedure PC_EOL_2026_01, minimum of its demand curve.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-quota-obj",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, wind: objective quota on the demand curve",
+      "value": 1400.399,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_EOL_2026_01",
+      "note": "The wind curve's objective and maximum are the same number in the bando, so there is no headroom above the objective as there is for solar.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-quota-max",
+      "country": "IT",
+      "theme": "market",
+      "metric": "FER X first procedure, wind: maximum quota on the demand curve",
+      "value": 1400.399,
+      "unit": "MW",
+      "period": "first competitive procedure, PC_EOL_2026_01",
+      "note": "Stated as 1,400,399 MW in the bando, the same figure as the objective.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftv-price-lower",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, solar PV: lower exercise price",
+      "value": 68.47,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "The bando restates all three prices from Annex 1 of the decree, updated on the national index of industrial producer prices for the inflation between August 2026, when the decree took effect, and September 2026. Against the Annex 1 values already in the store (65 lower, 80 exercise, 95 upper) all three move by the same proportion, so this is indexation and not a change of policy. The discount offered in the procedure applies to the upper price.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftv-price",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, solar PV: exercise price",
+      "value": 84.271,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "The exercise price for the first procedure after indexation, from 80 EUR/MWh in Annex 1. Stated as 84,271 in the bando's comma-decimal notation.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ftv-price-upper",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, solar PV: upper exercise price",
+      "value": 100.071,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "The price the percentage discount is applied to. From 95 EUR/MWh in Annex 1.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-price-lower",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, wind: lower exercise price",
+      "value": 73.737,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "Wind, indexated on the same basis as solar, from 70 EUR/MWh in Annex 1.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-price",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, wind: exercise price",
+      "value": 89.538,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "Wind exercise price for the first procedure, from 85 EUR/MWh in Annex 1.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-eol-price-upper",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "FER X first procedure, wind: upper exercise price",
+      "value": 100.071,
+      "unit": "EUR/MWh",
+      "period": "first competitive procedure, prices updated for inflation to September 2026",
+      "note": "Wind upper price, from 95 EUR/MWh in Annex 1. It coincides with the solar upper price in this procedure.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti eolici, codice PC_EOL_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_EOL_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-ranking-days",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Days GSE has to publish the ranking after a FER X procedure closes",
+      "value": 10,
+      "unit": "working days",
+      "period": "first competitive procedure",
+      "note": "The bando states that, once the window for participation requests has passed, GSE will define the ranking within 10 working days and publish it on its own site.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ferx-pc-dd93",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Director's decree that fixes the FER X first-procedure quotas",
+      "value": 93,
+      "unit": "decree number",
+      "period": "Decreto Direttoriale of 2 October 2026",
+      "note": "The three bandi state that the power contingents are set by the Decreto Direttoriale of the Ministry of Environment and Energy Security of 2 October 2026 n. 93, as detailed in paragraph B.2.1 of the Regole Operative. The decree itself is not in the store.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "published": "2026-10-02",
+      "checked": "2026-12-15"
     }
   ],
   "series": [
@@ -11425,6 +11663,98 @@
           "node": "VALDECARRETAS 400",
           "community": "Castilla y León",
           "reserved_mw": 0.0
+        }
+      ]
+    },
+    {
+      "id": "it-ferx-pc-ftv-zonal",
+      "title": "FER X first procedure, solar PV: distance from the 2030 burden-sharing target and the quota set for each market zone",
+      "unit": "MW",
+      "note": "Delta C is the gap to the zone's 2030 burden-sharing target as the bando updates it from the PNIEC monitoring platform; every zone is short, so every value is negative. Q is the quota of the contingent the bando attributes to that zone. Where delta C is negative, offers inside Q take a locational coefficient of zero and offers beyond the first one that passes Q take the coefficient in Table 1 of the director's decree. The coefficients themselves are set per zone and depend on the offers submitted, so they are not published in the bando.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "checked": "2026-12-15",
+      "points": [
+        {
+          "zone": "NORD",
+          "delta_c_mw": -16.427,
+          "q_z_mw": 1177.072
+        },
+        {
+          "zone": "CENTRO NORD",
+          "delta_c_mw": -4.758,
+          "q_z_mw": 340.909
+        },
+        {
+          "zone": "CENTRO SUD",
+          "delta_c_mw": -6.557,
+          "q_z_mw": 469.845
+        },
+        {
+          "zone": "SUD",
+          "delta_c_mw": -6.788,
+          "q_z_mw": 486.425
+        },
+        {
+          "zone": "CALABRIA",
+          "delta_c_mw": -2.454,
+          "q_z_mw": 175.845
+        },
+        {
+          "zone": "SICILIA",
+          "delta_c_mw": -6.948,
+          "q_z_mw": 497.841
+        },
+        {
+          "zone": "SARDEGNA",
+          "delta_c_mw": -4.913,
+          "q_z_mw": 352.062
+        }
+      ]
+    },
+    {
+      "id": "it-ferx-pc-ftvnzia-zonal",
+      "title": "FER X first procedure, solar PV NZIA: distance from the 2030 burden-sharing target and the quota set for each market zone",
+      "unit": "MW",
+      "note": "Same delta C per zone as the ordinary solar procedure, since the target is the same; the quotas are smaller because the NZIA curve is smaller.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici NZIA, codice PC_FTVNZIA_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTVNZIA_2026_01.pdf",
+      "checked": "2026-12-15",
+      "points": [
+        {
+          "zone": "NORD",
+          "delta_c_mw": -16.427,
+          "q_z_mw": 84.888
+        },
+        {
+          "zone": "CENTRO NORD",
+          "delta_c_mw": -4.758,
+          "q_z_mw": 24.586
+        },
+        {
+          "zone": "CENTRO SUD",
+          "delta_c_mw": -6.557,
+          "q_z_mw": 33.884
+        },
+        {
+          "zone": "SUD",
+          "delta_c_mw": -6.788,
+          "q_z_mw": 35.08
+        },
+        {
+          "zone": "CALABRIA",
+          "delta_c_mw": -2.454,
+          "q_z_mw": 12.682
+        },
+        {
+          "zone": "SICILIA",
+          "delta_c_mw": -6.948,
+          "q_z_mw": 35.903
+        },
+        {
+          "zone": "SARDEGNA",
+          "delta_c_mw": -4.913,
+          "q_z_mw": 25.39
         }
       ]
     }
