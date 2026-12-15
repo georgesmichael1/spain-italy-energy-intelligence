@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T15:20+02:00",
-    "pass_no": 78,
+    "updated": "2026-12-15T15:50+02:00",
+    "pass_no": 79,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 392
+    "count": 400
   },
   "facts": [
     {
@@ -5492,6 +5492,118 @@
       "note": "Third largest, and unchanged from the end of 2024 in the same file.",
       "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
       "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-net-international-balance-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Net international exchange balance, year to date, as published (negative means Spain exported more than it imported)",
+      "value": -16888318.179,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica publishes the balance with the sign convention stated on its own page: a positive value is an import balance and a negative value an export balance. The figure is the publisher's aggregate for the period, not a sum of monthly rows; the monthly series below is kept separately for that reason.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-renewable-generation-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Renewable generation, year to date",
+      "value": 151680286.46,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's own renewable total for the period, covering hydro, wind, solar PV, solar thermal, hydro-wind, biofuels, other renewables and renewable waste. Shown beside total generation rather than divided into it.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-total-generation-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Total generation, year to date",
+      "value": 272622534.463,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's own total. Kept as a separate published figure: any share of renewables is a calculation and is not stored as a fact.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-demand-bc-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Demand at busbar, year to date",
+      "value": 252171166.992,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica, balance electrico, demand at busbar.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-storage-balance-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Net storage balance, year to date (pumped hydro plus batteries, as published)",
+      "value": -3562820.719,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's own net storage row. Negative means the storage fleet consumed more than it delivered over the period.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-battery-delivery-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Electricity delivered by grid batteries, year to date",
+      "value": 53710.601,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's battery delivery row. Small next to pumped hydro, which is the point: Spanish storage is still pumped-storage dominated in volume.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-battery-charge-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Electricity consumed charging grid batteries, year to date",
+      "value": -74043.478,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's battery charging row, published negative. Delivery and charging are stored side by side; no round-trip efficiency is computed from them here.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-nov2026-net-international-balance",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Net international exchange balance in November 2026",
+      "value": -1893000.0,
+      "unit": "MWh",
+      "period": "November 2026, provisional",
+      "note": "Red Electrica monthly series, November 2026, negative for an export balance. The monthly API row is published in MWh; the figure here is that row as returned for the month.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
       "published": null,
       "checked": "2026-12-15"
     }
@@ -13381,6 +13493,65 @@
           "mw_2024": 448.18,
           "mw_2025": 511.98,
           "mw_2026": 511.98
+        }
+      ]
+    },
+    {
+      "id": "es-2026-net-exchange-monthly",
+      "title": "Spain: net international exchange, month by month 2026 (GWh, negative means net export)",
+      "unit": "GWh",
+      "note": "Red Electrica's balance API, monthly rows for 2026, values converted from MWh to GWh only. December is the first fifteen days of the month, not the whole month. The year-to-date figure is stored separately as Red Electrica's own aggregate.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "checked": "2026-12-15",
+      "points": [
+        {
+          "period": "2026-01",
+          "v": -1067.0
+        },
+        {
+          "period": "2026-02",
+          "v": -723.1
+        },
+        {
+          "period": "2026-03",
+          "v": -1310.7
+        },
+        {
+          "period": "2026-04",
+          "v": -1077.1
+        },
+        {
+          "period": "2026-05",
+          "v": -1391.9
+        },
+        {
+          "period": "2026-06",
+          "v": -1623.4
+        },
+        {
+          "period": "2026-07",
+          "v": -1615.0
+        },
+        {
+          "period": "2026-08",
+          "v": -1701.4
+        },
+        {
+          "period": "2026-09",
+          "v": -1702.7
+        },
+        {
+          "period": "2026-10",
+          "v": -1841.1
+        },
+        {
+          "period": "2026-11",
+          "v": -1893.0
+        },
+        {
+          "period": "2026-12",
+          "v": -908.4
         }
       ]
     }
