@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T18:20+02:00",
-    "pass_no": 85,
+    "updated": "2026-12-15T18:50+02:00",
+    "pass_no": 86,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 412
+    "count": 417
   },
   "facts": [
     {
@@ -5772,6 +5772,76 @@
       "note": "Terna's own northern-border export aggregate at summer peak, against 4,685 MW at winter peak.",
       "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
       "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2025-total-generation",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Total generation in 2025",
+      "value": 273195002.438,
+      "unit": "MWh",
+      "period": "Full year 2025",
+      "note": "Red Electrica's own annual total, taken from the same endpoint that serves the daily and monthly structure. Checked against the sum of technologies and against the 2025 balance, which agrees.",
+      "source_name": "Red Electrica de Espana, estructura de generacion (apidatos estructura-generacion endpoint), national system",
+      "source_url": "https://www.ree.es/es/datos/generacion/estructura-generacion",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2025-wind-generation",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Wind generation in 2025",
+      "value": 59124994.567,
+      "unit": "MWh",
+      "period": "Full year 2025",
+      "note": "Red Electrica's own annual wind row. The largest single technology of the year.",
+      "source_name": "Red Electrica de Espana, estructura de generacion (apidatos estructura-generacion endpoint), national system",
+      "source_url": "https://www.ree.es/es/datos/generacion/estructura-generacion",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2025-pv-generation",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Solar PV generation in 2025",
+      "value": 50726736.961,
+      "unit": "MWh",
+      "period": "Full year 2025",
+      "note": "Red Electrica's own annual solar PV row.",
+      "source_name": "Red Electrica de Espana, estructura de generacion (apidatos estructura-generacion endpoint), national system",
+      "source_url": "https://www.ree.es/es/datos/generacion/estructura-generacion",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2025-nuclear-generation",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Nuclear generation in 2025",
+      "value": 51846903.119,
+      "unit": "MWh",
+      "period": "Full year 2025",
+      "note": "Red Electrica's own annual nuclear row.",
+      "source_name": "Red Electrica de Espana, estructura de generacion (apidatos estructura-generacion endpoint), national system",
+      "source_url": "https://www.ree.es/es/datos/generacion/estructura-generacion",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2025-ccgt-generation",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Combined-cycle gas generation in 2025",
+      "value": 45734121.735,
+      "unit": "MWh",
+      "period": "Full year 2025",
+      "note": "Red Electrica's own annual combined-cycle row. The 2026 year-to-date gas figure is already above this pace, which is the comparison worth watching rather than any share.",
+      "source_name": "Red Electrica de Espana, estructura de generacion (apidatos estructura-generacion endpoint), national system",
+      "source_url": "https://www.ree.es/es/datos/generacion/estructura-generacion",
       "published": null,
       "checked": "2026-12-15"
     }
