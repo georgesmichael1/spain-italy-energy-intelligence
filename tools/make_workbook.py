@@ -361,6 +361,23 @@ for p in ser4.get("es-demand-auction-nodes", {}).get("points", []):
 sd.freeze_panes(6, 0)
 page(sd)
 
+# ---------------- Spain auctions ----------------
+ser5 = {s["id"]: s for s in facts.get("series", [])}
+sq = wb.add_worksheet("Spain auctions"); sq.hide_gridlines(2)
+sq.write("A1", "Spain: capacity reserved for auction at each node", f_title)
+sq.write("A2", "MW reserved for an access auction by a State Energy Secretariat resolution, Red Electrica annex, base data 27 October 2026, before the Horizonte 2030 reset.", f_sub)
+qhead2 = ["Node", "Autonomous community", "MW reserved"]
+for c, hh in enumerate(qhead2): sq.write(4, c, hh, f_h)
+sq.set_column(0, 0, 30); sq.set_column(1, 1, 26); sq.set_column(2, 2, 16)
+rr = 5
+for p in ser5.get("es-access-reserved-nodes", {}).get("points", []):
+    sq.write(rr, 0, p["node"], f_txt); sq.write(rr, 1, p["community"], f_txt)
+    if p["reserved_mw"] is None: sq.write_string(rr, 2, "-", f_txt)
+    else: sq.write_number(rr, 2, p["reserved_mw"], f_num)
+    rr += 1
+sq.freeze_panes(5, 0)
+page(sq)
+
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
