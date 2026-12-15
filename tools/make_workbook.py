@@ -306,6 +306,23 @@ for key, lab in (("it-econnextion-fer", "Renewables"), ("it-econnextion-accumuli
 iq.freeze_panes(5, 0)
 page(iq)
 
+# ---------------- Italy auctions ----------------
+ser2 = {s["id"]: s for s in facts.get("series", [])}
+au = wb.add_worksheet("Italy auctions"); au.hide_gridlines(2)
+au.write("A1", "MACSE 2028: storage systems selected", f_title)
+au.write("A2", "Every system in Terna's results report, in its own order. Provisional while assignees may decline capacity.", f_sub)
+ahead = ["Assignee", "Area", "Capacity (MWh)", "Min power (MW)", "Max power (MW)"]
+awid = [34, 18, 15, 15, 15]
+for c, hh in enumerate(ahead): au.write(4, c, hh, f_h)
+for i, w in enumerate(awid): au.set_column(i, i, w)
+rr = 5
+for p in ser2.get("it-macse-2028-systems", {}).get("points", []):
+    au.write(rr, 0, p["assignee"], f_txt); au.write(rr, 1, p["area"], f_txt)
+    au.write_number(rr, 2, p["mwh"], f_num); au.write_number(rr, 3, p["mw_min"], f_num)
+    au.write_number(rr, 4, p["mw_max"], f_num); rr += 1
+au.freeze_panes(5, 0)
+page(au)
+
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
