@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T16:20+02:00",
-    "pass_no": 80,
+    "updated": "2026-12-15T17:20+02:00",
+    "pass_no": 82,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 406
+    "count": 408
   },
   "facts": [
     {
@@ -5686,6 +5686,34 @@
       "unit": "MWh",
       "period": "1 January to 15 December 2026, provisional",
       "note": "Red Electrica's own coal row: a rounding error next to gas and nuclear, which is the point worth keeping.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-pumped-generation-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Pumped-storage generation, year to date",
+      "value": 6295419.373,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's own turbinacion de bombeo row. This is the bulk of Spanish storage output; grid batteries delivered 53,710.601 MWh over the same period.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-2026-pumped-consumption-ytd",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Pumped-storage pumping consumption, year to date (published negative)",
+      "value": -9837907.215,
+      "unit": "MWh",
+      "period": "1 January to 15 December 2026, provisional",
+      "note": "Red Electrica's own consumo de bombeo row, published negative. Stored beside the generation row as published; no cycle efficiency is computed from the two.",
       "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
       "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
       "published": null,
@@ -13636,6 +13664,125 @@
         {
           "period": "2026-12",
           "v": -908.4
+        }
+      ]
+    },
+    {
+      "id": "es-2026-monthly-generation",
+      "title": "Spain: monthly generation by technology, 2026 (GWh)",
+      "unit": "GWh",
+      "note": "Red Electrica's own monthly rows for wind, solar PV, hydro, nuclear, combined-cycle gas and coal, converted from MWh to GWh only. December is the first fifteen days of the month. Each technology is a separate published row; no total or share is computed.",
+      "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
+      "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "checked": "2026-12-15",
+      "points": [
+        {
+          "period": "2026-01",
+          "wind": 8330.3,
+          "pv": 2323.8,
+          "hydro": 3212.6,
+          "nuclear": 5238.9,
+          "ccgt": 4115.6,
+          "coal": 20.2
+        },
+        {
+          "period": "2026-02",
+          "wind": 6394.0,
+          "pv": 2603.4,
+          "hydro": 4437.4,
+          "nuclear": 4031.6,
+          "ccgt": 2760.5,
+          "coal": 0.0
+        },
+        {
+          "period": "2026-03",
+          "wind": 5301.0,
+          "pv": 4340.6,
+          "hydro": 4325.2,
+          "nuclear": 3921.1,
+          "ccgt": 3330.7,
+          "coal": 13.3
+        },
+        {
+          "period": "2026-04",
+          "wind": 3901.5,
+          "pv": 5121.0,
+          "hydro": 2466.6,
+          "nuclear": 3891.8,
+          "ccgt": 2820.9,
+          "coal": 0.0
+        },
+        {
+          "period": "2026-05",
+          "wind": 3393.7,
+          "pv": 6291.0,
+          "hydro": 2614.3,
+          "nuclear": 3758.6,
+          "ccgt": 3100.6,
+          "coal": 81.3
+        },
+        {
+          "period": "2026-06",
+          "wind": 3902.6,
+          "pv": 7207.4,
+          "hydro": 2108.1,
+          "nuclear": 4457.6,
+          "ccgt": 3797.6,
+          "coal": 13.1
+        },
+        {
+          "period": "2026-07",
+          "wind": 3967.4,
+          "pv": 7761.1,
+          "hydro": 2019.2,
+          "nuclear": 4966.7,
+          "ccgt": 5481.1,
+          "coal": 44.5
+        },
+        {
+          "period": "2026-08",
+          "wind": 3529.5,
+          "pv": 7371.1,
+          "hydro": 1573.1,
+          "nuclear": 4772.1,
+          "ccgt": 5355.3,
+          "coal": 14.6
+        },
+        {
+          "period": "2026-09",
+          "wind": 3488.3,
+          "pv": 6319.2,
+          "hydro": 1663.7,
+          "nuclear": 4904.9,
+          "ccgt": 5016.1,
+          "coal": 60.2
+        },
+        {
+          "period": "2026-10",
+          "wind": 4010.5,
+          "pv": 4815.9,
+          "hydro": 1657.2,
+          "nuclear": 4933.5,
+          "ccgt": 4904.0,
+          "coal": 81.5
+        },
+        {
+          "period": "2026-11",
+          "wind": 6772.2,
+          "pv": 3039.6,
+          "hydro": 2238.3,
+          "nuclear": 4323.7,
+          "ccgt": 4610.0,
+          "coal": 58.0
+        },
+        {
+          "period": "2026-12",
+          "wind": 1585.2,
+          "pv": 1620.8,
+          "hydro": 1283.7,
+          "nuclear": 2049.1,
+          "ccgt": 3743.1,
+          "coal": 55.3
         }
       ]
     }
