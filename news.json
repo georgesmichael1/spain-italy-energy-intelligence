@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T05:50+02:00",
-    "pass_no": 59,
+    "updated": "2026-12-15T07:40+02:00",
+    "pass_no": 63,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 41
+    "count": 42
   },
   "news": [
     {
@@ -456,6 +456,17 @@
       "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
       "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
       "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-15-ferx-pc-quotas",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "market",
+      "what": "GSE's participation bandi for FER X Definitivo's first competitive procedure fix the capacity each technology can win: solar PV a curve from 210 MW minimum to a 350 MW objective and 3,500 MW maximum, solar PV under the NZIA heading 90, 150 and 252.412 MW, wind 100 and then 1,400.399 MW for both objective and maximum. The same bandi restate the exercise prices for the procedure, indexated to September 2026: solar PV 68.470, 84.271 and 100.071 EUR/MWh against 65, 80 and 95 in the decree's Annex 1, wind 73.737, 89.538 and 100.071 against 70, 85 and 95. Bids close on 17 December 2026 at 12:00 and the ranking is due within 10 working days.",
+      "why": "This is the volume and the price ceiling of the Italian revenue contract a solar project can win in the next five years, and it is the number a development case in Italy has to be built on. The objective for solar, 350 MW, is small against a queue of 449,255 MW waiting for authorisation, so the contract is scarce and the competition for it is on price; the maximum of 3,500 MW shows how far the curve can stretch if bids come in cheap. The quotas also differ by zone, which is where the choice of region starts to have a price.",
+      "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "checked": "2026-12-15"
     }
   ]
 }
