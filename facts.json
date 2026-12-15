@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T03:20+02:00",
-    "pass_no": 54,
+    "updated": "2026-12-15T03:50+02:00",
+    "pass_no": 55,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
     "count": 243
   },
@@ -6767,6 +6767,122 @@
           "winter_offpeak": 600,
           "summer_peak": 600,
           "summer_offpeak": 600
+        }
+      ]
+    },
+    {
+      "id": "it-macse-2028-systems",
+      "title": "MACSE 2028: storage systems selected, by assignee and area",
+      "unit": "MWh",
+      "note": "All 15 systems Terna lists for the 2028 auction, in the report's own order, with the capacity and the minimum and maximum power selected. Terna states the selected technology is lithium-ion batteries and that the figures are provisional while assignees may decline capacity after partial acceptance. The minimum power is the charging direction as Terna signs it, so it is negative.",
+      "source_name": "Terna, Rendiconto degli esiti, Asta MACSE 2028",
+      "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_8de010138e5b27e.pdf",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "assignee": "ACL SPV 2 S.R.L.",
+          "area": "SUD E CALABRIA",
+          "mwh": 32,
+          "mw_min": -4.881,
+          "mw_max": 5.055
+        },
+        {
+          "assignee": "ACL SPV 4 SRL",
+          "area": "SUD E CALABRIA",
+          "mwh": 1425,
+          "mw_min": -219.647,
+          "mw_max": 227.273
+        },
+        {
+          "assignee": "ACL SPV 7",
+          "area": "SUD E CALABRIA",
+          "mwh": 706,
+          "mw_min": -95.55,
+          "mw_max": 95.55
+        },
+        {
+          "assignee": "ENEL PRODUZIONE S.P.A.",
+          "area": "CENTRO SUD",
+          "mwh": 595,
+          "mw_min": -89.885,
+          "mw_max": 89.879
+        },
+        {
+          "assignee": "ENEL PRODUZIONE S.P.A.",
+          "area": "CENTRO SUD",
+          "mwh": 298,
+          "mw_min": -44.863,
+          "mw_max": 44.88
+        },
+        {
+          "assignee": "ENEL PRODUZIONE S.P.A.",
+          "area": "SUD E CALABRIA",
+          "mwh": 447,
+          "mw_min": -70.803,
+          "mw_max": 70.84
+        },
+        {
+          "assignee": "ENEL PRODUZIONE S.P.A.",
+          "area": "SUD E CALABRIA",
+          "mwh": 255,
+          "mw_min": -37.491,
+          "mw_max": 37.5
+        },
+        {
+          "assignee": "ENEL PRODUZIONE S.P.A.",
+          "area": "SUD E CALABRIA",
+          "mwh": 3636,
+          "mw_min": -574.342,
+          "mw_max": 574.408
+        },
+        {
+          "assignee": "ENI PLENITUDE STORAGE ITALY S.R.L.",
+          "area": "SARDEGNA",
+          "mwh": 205,
+          "mw_min": -34,
+          "mw_max": 34
+        },
+        {
+          "assignee": "ENI PLENITUDE STORAGE ITALY S.R.L.",
+          "area": "SICILIA",
+          "mwh": 250,
+          "mw_min": -42,
+          "mw_max": 42
+        },
+        {
+          "assignee": "SCARA ENERGIA SRL",
+          "area": "SICILIA",
+          "mwh": 250,
+          "mw_min": -35.432,
+          "mw_max": 35.411
+        },
+        {
+          "assignee": "SOLAR CHALLENGE 4 S.R.L.",
+          "area": "CENTRO SUD",
+          "mwh": 832,
+          "mw_min": -98.5,
+          "mw_max": 98.5
+        },
+        {
+          "assignee": "V-RIDIUM SOLAR SICILIA 3 S.R.L.",
+          "area": "SUD E CALABRIA",
+          "mwh": 499,
+          "mw_min": -70.88,
+          "mw_max": 62.375
+        },
+        {
+          "assignee": "W BISACCIA",
+          "area": "CENTRO SUD",
+          "mwh": 275,
+          "mw_min": -37.104,
+          "mw_max": 38.142
+        },
+        {
+          "assignee": "W SELARGIUS",
+          "area": "SARDEGNA",
+          "mwh": 295,
+          "mw_min": -39.663,
+          "mw_max": 40.634
         }
       ]
     }
