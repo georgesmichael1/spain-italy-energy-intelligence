@@ -9404,9 +9404,354 @@
       "checked": "2026-12-14",
       "points": [
         {
+          "node": "MANCHEGA 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 2414.7384
+        },
+        {
+          "node": "VIANA 400",
+          "community": "Galicia",
+          "reserved_mw": 2174.387
+        },
+        {
+          "node": "BALBOA 400",
+          "community": "Extremadura",
+          "reserved_mw": 2096.533
+        },
+        {
+          "node": "SANTA LLOGAIA 400",
+          "community": "Cataluña",
+          "reserved_mw": 1759.88026
+        },
+        {
+          "node": "GATICA 400",
+          "community": "País Vasco",
+          "reserved_mw": 1609.01
+        },
+        {
+          "node": "SANTA ENGRACIA 400",
+          "community": "La Rioja",
+          "reserved_mw": 1480.9
+        },
+        {
+          "node": "BOIMENTE 400",
+          "community": "Galicia",
+          "reserved_mw": 1456.556
+        },
+        {
+          "node": "ZIERBENA 400",
+          "community": "País Vasco",
+          "reserved_mw": 1437.101
+        },
+        {
+          "node": "AMOREBIETA 400",
+          "community": "País Vasco",
+          "reserved_mw": 1384.58
+        },
+        {
+          "node": "ALMENDRALES 400",
+          "community": "Aragón",
+          "reserved_mw": 1368.4668
+        },
+        {
+          "node": "GARRAF 400",
+          "community": "Cataluña",
+          "reserved_mw": 1352.625
+        },
+        {
+          "node": "PESOZ 400",
+          "community": "Principado de Asturias",
+          "reserved_mw": 1320.9974
+        },
+        {
+          "node": "MONTALBANEJO 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 1290.5395
+        },
+        {
+          "node": "BARATARIA 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 1261.7607
+        },
+        {
+          "node": "JORDANA 220",
+          "community": "Andalucía",
+          "reserved_mw": 1124.5118
+        },
+        {
+          "node": "NARAIO 400",
+          "community": "Galicia",
+          "reserved_mw": 1106.09
+        },
+        {
+          "node": "DON ALVARO 400",
+          "community": "Extremadura",
+          "reserved_mw": 1094.9734
+        },
+        {
+          "node": "FUENTEBUREBA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 1055.0548
+        },
+        {
+          "node": "ZUZONES 400",
+          "community": "Castilla y León",
+          "reserved_mw": 1051.2
+        },
+        {
+          "node": "LUDRIO 400",
+          "community": "Galicia",
+          "reserved_mw": 1049.379
+        },
+        {
+          "node": "COTORROS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 1042.4776
+        },
+        {
+          "node": "VITORIA 400",
+          "community": "País Vasco",
+          "reserved_mw": 1020.0611
+        },
+        {
+          "node": "CAPARACENA 220",
+          "community": "Andalucía",
+          "reserved_mw": 1004.4817
+        },
+        {
+          "node": "FARGUE 220",
+          "community": "Andalucía",
+          "reserved_mw": 992.479
+        },
+        {
+          "node": "MURUARTE 400",
+          "community": "Comunidad Foral de Navarra",
+          "reserved_mw": 985.9572
+        },
+        {
+          "node": "HERNANI 220",
+          "community": "País Vasco",
+          "reserved_mw": 981.689718
+        },
+        {
+          "node": "LLERENA 400",
+          "community": "Extremadura",
+          "reserved_mw": 976.5
+        },
+        {
+          "node": "TIERRA DE CAMPOS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 973.3766
+        },
+        {
+          "node": "JORDANA 400",
+          "community": "Andalucía",
+          "reserved_mw": 968.0936
+        },
+        {
+          "node": "RUEDA DE JALON 400",
+          "community": "Aragón",
+          "reserved_mw": 961.8326
+        },
+        {
+          "node": "DON RODRIGO 220",
+          "community": "Andalucía",
+          "reserved_mw": 951.5364
+        },
+        {
+          "node": "MACIÑEIRA 400",
+          "community": "Galicia",
+          "reserved_mw": 944.5564
+        },
+        {
+          "node": "GATICA 220",
+          "community": "País Vasco",
+          "reserved_mw": 942.7989
+        },
+        {
+          "node": "CARTAMA 220",
+          "community": "Andalucía",
+          "reserved_mw": 938.6559
+        },
+        {
+          "node": "FUENTES DE LA ALCARRIA 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 932.0785
+        },
+        {
+          "node": "AZPEITIA 400",
+          "community": "País Vasco",
+          "reserved_mw": 931.4585
+        },
+        {
+          "node": "PICON 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 925.743
+        },
+        {
+          "node": "TABIELLA 220",
+          "community": "Principado de Asturias",
+          "reserved_mw": 922.8191
+        },
+        {
+          "node": "ARBILLERA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 908.7534
+        },
+        {
+          "node": "VIRTUS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 906.25
+        },
+        {
           "node": "ABADES 400",
           "community": "Castilla y León",
           "reserved_mw": 906.1371
+        },
+        {
+          "node": "QUINTANA DE LA SERENA 400",
+          "community": "Extremadura",
+          "reserved_mw": 903.136871
+        },
+        {
+          "node": "ALI 220",
+          "community": "País Vasco",
+          "reserved_mw": 898.7
+        },
+        {
+          "node": "CASTEJON 400",
+          "community": "Comunidad Foral de Navarra",
+          "reserved_mw": 894.4888
+        },
+        {
+          "node": "TABARA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 885.168
+        },
+        {
+          "node": "RONDA 400",
+          "community": "Andalucía",
+          "reserved_mw": 868.1584
+        },
+        {
+          "node": "PUENTELARRA 220",
+          "community": "País Vasco",
+          "reserved_mw": 867.267682
+        },
+        {
+          "node": "VILLANUEVA DEL REY 400",
+          "community": "Andalucía",
+          "reserved_mw": 867.23518
+        },
+        {
+          "node": "SOLORZANO 400",
+          "community": "Cantabria",
+          "reserved_mw": 865.0578
+        },
+        {
+          "node": "TORREARENILLAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 844.796255
+        },
+        {
+          "node": "GUEÑES 220",
+          "community": "País Vasco",
+          "reserved_mw": 842.582
+        },
+        {
+          "node": "ARKALE 220",
+          "community": "País Vasco",
+          "reserved_mw": 840.710441
+        },
+        {
+          "node": "BUDIA (YELAMOS) 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 834.353
+        },
+        {
+          "node": "CACICEDO 220",
+          "community": "Cantabria",
+          "reserved_mw": 828.567007
+        },
+        {
+          "node": "PALENCIA 220",
+          "community": "Castilla y León",
+          "reserved_mw": 827.326247
+        },
+        {
+          "node": "LOMBA 220",
+          "community": "Castilla y León",
+          "reserved_mw": 826.4406
+        },
+        {
+          "node": "VERNEDA 220",
+          "community": "Cataluña",
+          "reserved_mw": 820.341
+        },
+        {
+          "node": "J.M.ORIOL 220",
+          "community": "Extremadura",
+          "reserved_mw": 814.06
+        },
+        {
+          "node": "SAGUNTUM 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 806.9386
+        },
+        {
+          "node": "BESCANO 400",
+          "community": "Cataluña",
+          "reserved_mw": 805.511
+        },
+        {
+          "node": "GODELLETA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 803.2493
+        },
+        {
+          "node": "TERRER 400",
+          "community": "Aragón",
+          "reserved_mw": 794.7552
+        },
+        {
+          "node": "FOIX 220",
+          "community": "Cataluña",
+          "reserved_mw": 793.8
+        },
+        {
+          "node": "SANT FOST 220",
+          "community": "Cataluña",
+          "reserved_mw": 793.314
+        },
+        {
+          "node": "RIERA DE CALDES 220",
+          "community": "Cataluña",
+          "reserved_mw": 793.0866
+        },
+        {
+          "node": "FUENTE DE CANTOS 400",
+          "community": "Extremadura",
+          "reserved_mw": 792.7454
+        },
+        {
+          "node": "SANT CELONI 220",
+          "community": "Cataluña",
+          "reserved_mw": 788.492
+        },
+        {
+          "node": "ASTILLERO 220",
+          "community": "Cantabria",
+          "reserved_mw": 787.4309
+        },
+        {
+          "node": "VITORIA 220",
+          "community": "País Vasco",
+          "reserved_mw": 785.2703
+        },
+        {
+          "node": "BALBOA 220",
+          "community": "Extremadura",
+          "reserved_mw": 780.8218
         },
         {
           "node": "ABADIANO 220",
@@ -9414,9 +9759,279 @@
           "reserved_mw": 780.205991
         },
         {
-          "node": "ABANILLA 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 270.0
+          "node": "CARTAMA 400",
+          "community": "Andalucía",
+          "reserved_mw": 770.8662
+        },
+        {
+          "node": "MONTBLANC 220",
+          "community": "Cataluña",
+          "reserved_mw": 769.916
+        },
+        {
+          "node": "LOS BARRIOS 220",
+          "community": "Andalucía",
+          "reserved_mw": 768.339939
+        },
+        {
+          "node": "RODA DE ANDALUCIA 400",
+          "community": "Andalucía",
+          "reserved_mw": 767.6565
+        },
+        {
+          "node": "GRAMANET 220",
+          "community": "Cataluña",
+          "reserved_mw": 764.4006
+        },
+        {
+          "node": "ALCOBENDAS 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 763.1821
+        },
+        {
+          "node": "RIUDARENES 220",
+          "community": "Cataluña",
+          "reserved_mw": 759.371
+        },
+        {
+          "node": "MORVEDRE B 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 757.58784
+        },
+        {
+          "node": "SERNA 220",
+          "community": "Comunidad Foral de Navarra",
+          "reserved_mw": 757.535094
+        },
+        {
+          "node": "PIELAGOS 220",
+          "community": "Cantabria",
+          "reserved_mw": 754.5
+        },
+        {
+          "node": "ALMAZAN 400",
+          "community": "Castilla y León",
+          "reserved_mw": 751.7818
+        },
+        {
+          "node": "VILADECANS 220",
+          "community": "Cataluña",
+          "reserved_mw": 746.952647
+        },
+        {
+          "node": "ALGETE 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 746.765129
+        },
+        {
+          "node": "LA SELVA 220",
+          "community": "Cataluña",
+          "reserved_mw": 745.309
+        },
+        {
+          "node": "CASTELLBISBAL 220",
+          "community": "Cataluña",
+          "reserved_mw": 743.493362
+        },
+        {
+          "node": "MANZANARES 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 742.0068
+        },
+        {
+          "node": "ELDA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 741.702588
+        },
+        {
+          "node": "PALAU 220",
+          "community": "Cataluña",
+          "reserved_mw": 735.7116
+        },
+        {
+          "node": "SERNA 400",
+          "community": "Comunidad Foral de Navarra",
+          "reserved_mw": 732.9258
+        },
+        {
+          "node": "TRUJILLO 220",
+          "community": "Extremadura",
+          "reserved_mw": 731.357
+        },
+        {
+          "node": "ELS AUBALS 220",
+          "community": "Cataluña",
+          "reserved_mw": 730.621119
+        },
+        {
+          "node": "CASTELLET 220",
+          "community": "Cataluña",
+          "reserved_mw": 729.743001
+        },
+        {
+          "node": "ORMAIZTEGUI 220",
+          "community": "País Vasco",
+          "reserved_mw": 726.482307
+        },
+        {
+          "node": "PUERTO REAL 220",
+          "community": "Andalucía",
+          "reserved_mw": 722.83785
+        },
+        {
+          "node": "SANTA MARIA DE GRADO 400",
+          "community": "Principado de Asturias",
+          "reserved_mw": 714.7988
+        },
+        {
+          "node": "EL PALO 400",
+          "community": "Principado de Asturias",
+          "reserved_mw": 712.571922
+        },
+        {
+          "node": "CONSTANTI 220",
+          "community": "Cataluña",
+          "reserved_mw": 711.5624
+        },
+        {
+          "node": "MAJADAHONDA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 700.454745
+        },
+        {
+          "node": "GUADAME 220",
+          "community": "Andalucía",
+          "reserved_mw": 695.1422
+        },
+        {
+          "node": "VENTAS DEL BATAN 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 694.5467
+        },
+        {
+          "node": "XOVE 400",
+          "community": "Galicia",
+          "reserved_mw": 694.045
+        },
+        {
+          "node": "HERNANI 400",
+          "community": "País Vasco",
+          "reserved_mw": 692.685612
+        },
+        {
+          "node": "PIEROLA 400",
+          "community": "Cataluña",
+          "reserved_mw": 692.612
+        },
+        {
+          "node": "MEDINACELI 400",
+          "community": "Castilla y León",
+          "reserved_mw": 691.1
+        },
+        {
+          "node": "ROJALES 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 682.944512
+        },
+        {
+          "node": "MESON D.V. 400",
+          "community": "Galicia",
+          "reserved_mw": 681.4916
+        },
+        {
+          "node": "MORERUELA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 676.2478
+        },
+        {
+          "node": "SANTIAGO DE COMPOSTELA 220",
+          "community": "Galicia",
+          "reserved_mw": 675.799221
+        },
+        {
+          "node": "HORTALEZA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 675.6969
+        },
+        {
+          "node": "SILLEDA 400",
+          "community": "Galicia",
+          "reserved_mw": 672.9134
+        },
+        {
+          "node": "VILLAMECA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 670.573
+        },
+        {
+          "node": "CAN JARDI 220",
+          "community": "Cataluña",
+          "reserved_mw": 669.5
+        },
+        {
+          "node": "COSTASOL 220",
+          "community": "Andalucía",
+          "reserved_mw": 667.826434
+        },
+        {
+          "node": "EL PALMERAL 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 666.926859
+        },
+        {
+          "node": "LANZAS AGUDAS 220",
+          "community": "Aragón",
+          "reserved_mw": 653.5
+        },
+        {
+          "node": "TABERNAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 652.9601
+        },
+        {
+          "node": "PUENTE S.MIGUEL 220",
+          "community": "Cantabria",
+          "reserved_mw": 647.258
+        },
+        {
+          "node": "SS.REYES 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 637.4
+        },
+        {
+          "node": "BUNIEL 400",
+          "community": "Castilla y León",
+          "reserved_mw": 635.1195
+        },
+        {
+          "node": "APARECIDA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 633.8355
+        },
+        {
+          "node": "BRAZATORTAS 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 633.1542
+        },
+        {
+          "node": "RUBI 220",
+          "community": "Cataluña",
+          "reserved_mw": 629.8574
+        },
+        {
+          "node": "TORRELLANO 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 629.0455
+        },
+        {
+          "node": "CASTELLAR DE LA FRONTERA 400",
+          "community": "Andalucía",
+          "reserved_mw": 628.2544
+        },
+        {
+          "node": "FONTEFRIA 220",
+          "community": "Galicia",
+          "reserved_mw": 625.090887
         },
         {
           "node": "ABANTO 400",
@@ -9424,19 +10039,359 @@
           "reserved_mw": 624.7222
         },
         {
+          "node": "PUENTE BIBEY 220",
+          "community": "Galicia",
+          "reserved_mw": 624.6058
+        },
+        {
+          "node": "BAZA 400",
+          "community": "Andalucía",
+          "reserved_mw": 623.2748
+        },
+        {
+          "node": "ARBILLERA 220",
+          "community": "Castilla y León",
+          "reserved_mw": 620.12
+        },
+        {
+          "node": "ILLORA 220",
+          "community": "Andalucía",
+          "reserved_mw": 616.681709
+        },
+        {
+          "node": "PLAZA II (MONCASI) 220",
+          "community": "Aragón",
+          "reserved_mw": 613.031566
+        },
+        {
+          "node": "LA ESPLUGA 220",
+          "community": "Cataluña",
+          "reserved_mw": 611.2581
+        },
+        {
+          "node": "HOYA MORENA 220",
+          "community": "Región de Murcia",
+          "reserved_mw": 607.509824
+        },
+        {
+          "node": "PAZOS DE BORBEN 220",
+          "community": "Galicia",
+          "reserved_mw": 606.8487
+        },
+        {
+          "node": "ELIANA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 604.0
+        },
+        {
+          "node": "CASTALLA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 602.1
+        },
+        {
+          "node": "LASTRAS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 598.389722
+        },
+        {
+          "node": "CERVELLO 220",
+          "community": "Cataluña",
+          "reserved_mw": 592.534023
+        },
+        {
+          "node": "VILECHA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 590.0451
+        },
+        {
+          "node": "GALAPAGAR 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 589.8
+        },
+        {
+          "node": "VENTILLA 220",
+          "community": "Andalucía",
+          "reserved_mw": 585.580897
+        },
+        {
+          "node": "SANT BOI 220",
+          "community": "Cataluña",
+          "reserved_mw": 582.149
+        },
+        {
+          "node": "FUENTE DEL MAESTRE 400",
+          "community": "Extremadura",
+          "reserved_mw": 580.8694
+        },
+        {
+          "node": "RETAMAR 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 573.095804
+        },
+        {
+          "node": "VALPARAISO 220",
+          "community": "Castilla y León",
+          "reserved_mw": 571.9
+        },
+        {
+          "node": "TARRAGONA 220",
+          "community": "Cataluña",
+          "reserved_mw": 566.1492
+        },
+        {
+          "node": "GAMARRA 220",
+          "community": "País Vasco",
+          "reserved_mw": 565.551517
+        },
+        {
+          "node": "PINTO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 564.306
+        },
+        {
+          "node": "CIUDAD RODRIGO 400",
+          "community": "Castilla y León",
+          "reserved_mw": 563.75
+        },
+        {
+          "node": "PIEROLA 220",
+          "community": "Cataluña",
+          "reserved_mw": 557.6
+        },
+        {
+          "node": "LA ROCA 220",
+          "community": "Cataluña",
+          "reserved_mw": 557.539746
+        },
+        {
+          "node": "VIC 220",
+          "community": "Cataluña",
+          "reserved_mw": 555.8224
+        },
+        {
+          "node": "BENAHAVIS 220",
+          "community": "Andalucía",
+          "reserved_mw": 537.068386
+        },
+        {
+          "node": "PRADILLOS 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 536.862
+        },
+        {
+          "node": "MIRASIERRA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 536.144027
+        },
+        {
+          "node": "GUADAIRA 220",
+          "community": "Andalucía",
+          "reserved_mw": 534.935638
+        },
+        {
+          "node": "RUBI 400",
+          "community": "Cataluña",
+          "reserved_mw": 531.4355
+        },
+        {
+          "node": "BEGUES 220",
+          "community": "Cataluña",
+          "reserved_mw": 528.9
+        },
+        {
           "node": "ABEGONDO 220",
           "community": "Galicia",
           "reserved_mw": 525.0
         },
         {
-          "node": "ABRERA 220",
+          "node": "PERAFORT 220",
           "community": "Cataluña",
-          "reserved_mw": 15.104
+          "reserved_mw": 522.522799
         },
         {
-          "node": "AENA 220",
+          "node": "MASDENVERGE 400",
+          "community": "Cataluña",
+          "reserved_mw": 521.8352
+        },
+        {
+          "node": "TUDELA 220",
+          "community": "Comunidad Foral de Navarra",
+          "reserved_mw": 518.855461
+        },
+        {
+          "node": "ARROYO DE LA VEGA 220",
           "community": "Comunidad de Madrid",
-          "reserved_mw": 219.8
+          "reserved_mw": 511.6029
+        },
+        {
+          "node": "SALERES 220",
+          "community": "Andalucía",
+          "reserved_mw": 511.309051
+        },
+        {
+          "node": "OLIVARES 220",
+          "community": "Andalucía",
+          "reserved_mw": 509.518
+        },
+        {
+          "node": "VILLAMAYOR 220",
+          "community": "Castilla y León",
+          "reserved_mw": 509.2971
+        },
+        {
+          "node": "GAUSSA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 508.6863
+        },
+        {
+          "node": "ORTUELLA 220",
+          "community": "País Vasco",
+          "reserved_mw": 501.8498
+        },
+        {
+          "node": "SAN PEDRO DEL PINATAR 220",
+          "community": "Región de Murcia",
+          "reserved_mw": 497.246459
+        },
+        {
+          "node": "ARCHIDONA 400",
+          "community": "Andalucía",
+          "reserved_mw": 486.9066
+        },
+        {
+          "node": "FUENTE SAN LUIS 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 485.9271
+        },
+        {
+          "node": "PALOS 400",
+          "community": "Andalucía",
+          "reserved_mw": 481.0
+        },
+        {
+          "node": "VIMIANZO 220",
+          "community": "Galicia",
+          "reserved_mw": 475.355
+        },
+        {
+          "node": "LOGROÑO 220",
+          "community": "La Rioja",
+          "reserved_mw": 474.772612
+        },
+        {
+          "node": "ALJARAFE 220",
+          "community": "Andalucía",
+          "reserved_mw": 474.036687
+        },
+        {
+          "node": "J.M.ORIOL 400",
+          "community": "Extremadura",
+          "reserved_mw": 473.6012
+        },
+        {
+          "node": "MAS FIGUERES 220",
+          "community": "Cataluña",
+          "reserved_mw": 466.062236
+        },
+        {
+          "node": "TRES CANTOS GIS 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 464.676
+        },
+        {
+          "node": "MERCEDES BENZ 220",
+          "community": "País Vasco",
+          "reserved_mw": 463.935
+        },
+        {
+          "node": "NOVELDA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 462.0279
+        },
+        {
+          "node": "OLMEDILLA 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 458.255
+        },
+        {
+          "node": "LUENGOS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 456.2251
+        },
+        {
+          "node": "SAN PEDRO 220",
+          "community": "Galicia",
+          "reserved_mw": 455.01
+        },
+        {
+          "node": "SOBRADELO 220",
+          "community": "Galicia",
+          "reserved_mw": 454.835303
+        },
+        {
+          "node": "PUERTO DE SANTA MARIA 220",
+          "community": "Andalucía",
+          "reserved_mw": 454.725022
+        },
+        {
+          "node": "PALOS 220",
+          "community": "Andalucía",
+          "reserved_mw": 454.1914
+        },
+        {
+          "node": "CAMINO FREGACEDOS 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 451.738503
+        },
+        {
+          "node": "CARMONA 220",
+          "community": "Andalucía",
+          "reserved_mw": 451.0354
+        },
+        {
+          "node": "TORREVIEJA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 451.0
+        },
+        {
+          "node": "SAN MIGUEL DE SALINAS 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 450.7013
+        },
+        {
+          "node": "PTE.SAN FERNANDO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 448.141713
+        },
+        {
+          "node": "BALSICAS 220",
+          "community": "Región de Murcia",
+          "reserved_mw": 445.1532
+        },
+        {
+          "node": "EL SEQUERO 220",
+          "community": "La Rioja",
+          "reserved_mw": 443.279821
+        },
+        {
+          "node": "SANTA ENGRACIA 220",
+          "community": "La Rioja",
+          "reserved_mw": 443.279821
+        },
+        {
+          "node": "PORTODEMOUROS 220",
+          "community": "Galicia",
+          "reserved_mw": 441.745
+        },
+        {
+          "node": "ZUMARRAGA 220",
+          "community": "País Vasco",
+          "reserved_mw": 441.6
+        },
+        {
+          "node": "ZAMUDIO 220",
+          "community": "País Vasco",
+          "reserved_mw": 440.62245
         },
         {
           "node": "AGUAYO 400",
@@ -9449,144 +10404,64 @@
           "reserved_mw": 440.23214
         },
         {
-          "node": "ALARCOS 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 158.1401
-        },
-        {
-          "node": "ALBAL 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 245.646137
-        },
-        {
-          "node": "ALBATARREC 220",
-          "community": "Cataluña",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "ALCIRA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 225.7789
-        },
-        {
-          "node": "ALCOBENDAS 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 763.1821
-        },
-        {
-          "node": "ALDAIA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 332.256
-        },
-        {
-          "node": "ALGECIRAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 209.901398
-        },
-        {
-          "node": "ALGETE 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 746.765129
-        },
-        {
-          "node": "ALHAURIN 220",
-          "community": "Andalucía",
-          "reserved_mw": 190.998547
-        },
-        {
-          "node": "ALI 220",
-          "community": "País Vasco",
-          "reserved_mw": 898.7
-        },
-        {
-          "node": "ALJARAFE 220",
-          "community": "Andalucía",
-          "reserved_mw": 474.036687
-        },
-        {
-          "node": "ALMAZAN 400",
-          "community": "Castilla y León",
-          "reserved_mw": 751.7818
-        },
-        {
-          "node": "ALMENDRALES 400",
-          "community": "Aragón",
-          "reserved_mw": 1368.4668
-        },
-        {
-          "node": "AYALA (ALONSOTEGUI) 220",
-          "community": "País Vasco",
-          "reserved_mw": 227.04082
-        },
-        {
-          "node": "AMOREBIETA 400",
-          "community": "País Vasco",
-          "reserved_mw": 1384.58
-        },
-        {
-          "node": "ANCHUELO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 0.0
-        },
-        {
           "node": "ANDUJAR 220",
           "community": "Andalucía",
           "reserved_mw": 439.912932
         },
         {
-          "node": "ANOIA 220",
+          "node": "POLIGONO 220",
+          "community": "Andalucía",
+          "reserved_mw": 439.675897
+        },
+        {
+          "node": "VILLALCAMPO 220",
+          "community": "Castilla y León",
+          "reserved_mw": 435.121
+        },
+        {
+          "node": "VILLANUEVA DEL REY 220",
+          "community": "Andalucía",
+          "reserved_mw": 431.23518
+        },
+        {
+          "node": "CAÑAVERAL 400",
+          "community": "Extremadura",
+          "reserved_mw": 428.131
+        },
+        {
+          "node": "JALON 220",
+          "community": "Aragón",
+          "reserved_mw": 426.930327
+        },
+        {
+          "node": "POBLA 220",
           "community": "Cataluña",
-          "reserved_mw": 135.297123
+          "reserved_mw": 424.5
         },
         {
-          "node": "ANTAS 400",
-          "community": "Andalucía",
-          "reserved_mw": 110.3006
-        },
-        {
-          "node": "APARECIDA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 633.8355
-        },
-        {
-          "node": "ARBILLERA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 908.7534
-        },
-        {
-          "node": "ARBILLERA 220",
-          "community": "Castilla y León",
-          "reserved_mw": 620.12
-        },
-        {
-          "node": "ARCHIDONA 400",
-          "community": "Andalucía",
-          "reserved_mw": 486.9066
-        },
-        {
-          "node": "ARCOS DE LA FRONTERA 400",
-          "community": "Andalucía",
-          "reserved_mw": 171.9443
-        },
-        {
-          "node": "ARDOZ 220",
+          "node": "TORREJON DE VELASCO 400",
           "community": "Comunidad de Madrid",
-          "reserved_mw": 326.105461
+          "reserved_mw": 424.4722
         },
         {
-          "node": "ARKALE 220",
-          "community": "País Vasco",
-          "reserved_mw": 840.710441
+          "node": "SAN ESTEBAN 220",
+          "community": "Galicia",
+          "reserved_mw": 421.59
         },
         {
-          "node": "ARROYO DE LA VEGA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 511.6029
+          "node": "MANGRANERS 220",
+          "community": "Cataluña",
+          "reserved_mw": 419.377173
         },
         {
-          "node": "ASTILLERO 220",
-          "community": "Cantabria",
-          "reserved_mw": 787.4309
+          "node": "PLATEA 400",
+          "community": "Aragón",
+          "reserved_mw": 418.401
+        },
+        {
+          "node": "VELLE 220",
+          "community": "Galicia",
+          "reserved_mw": 407.36346
         },
         {
           "node": "ATARFE 220",
@@ -9594,34 +10469,104 @@
           "reserved_mw": 405.920651
         },
         {
-          "node": "AYORA 400",
+          "node": "FUENDETODOS 220",
+          "community": "Aragón",
+          "reserved_mw": 405.680699
+        },
+        {
+          "node": "SAN VICENTE 220",
           "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
+          "reserved_mw": 403.253515
         },
         {
-          "node": "AZPEITIA 400",
-          "community": "País Vasco",
-          "reserved_mw": 931.4585
+          "node": "BOADILLA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 402.551264
         },
         {
-          "node": "BALBOA 400",
-          "community": "Extremadura",
-          "reserved_mw": 2096.533
+          "node": "OLMEDO 400",
+          "community": "Castilla y León",
+          "reserved_mw": 399.4089
         },
         {
-          "node": "BALBOA 220",
-          "community": "Extremadura",
-          "reserved_mw": 780.8218
+          "node": "SAN CAYETANO 220",
+          "community": "Galicia",
+          "reserved_mw": 398.882091
         },
         {
-          "node": "BALSICAS 220",
+          "node": "PINTO AYUDEN 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 394.7
+        },
+        {
+          "node": "FAUSITA 400",
           "community": "Región de Murcia",
-          "reserved_mw": 445.1532
+          "reserved_mw": 390.1842
         },
         {
-          "node": "BARATARIA 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 1261.7607
+          "node": "LA ESPLUGA 400",
+          "community": "Cataluña",
+          "reserved_mw": 388.3406
+        },
+        {
+          "node": "ELCHE 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 384.249514
+        },
+        {
+          "node": "SEGOVIA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 383.4642
+        },
+        {
+          "node": "SALAS 400",
+          "community": "Principado de Asturias",
+          "reserved_mw": 382.098
+        },
+        {
+          "node": "PARQUE EOLICO DO SIL 220",
+          "community": "Galicia",
+          "reserved_mw": 378.65
+        },
+        {
+          "node": "NUEVA CASARES 220",
+          "community": "Andalucía",
+          "reserved_mw": 376.888124
+        },
+        {
+          "node": "DOS HERMANAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 371.940805
+        },
+        {
+          "node": "TOTANA 400",
+          "community": "Región de Murcia",
+          "reserved_mw": 371.202
+        },
+        {
+          "node": "MERIDA 220",
+          "community": "Extremadura",
+          "reserved_mw": 369.41375
+        },
+        {
+          "node": "SIDENOR 220",
+          "community": "País Vasco",
+          "reserved_mw": 361.3
+        },
+        {
+          "node": "JUNDIZ 220",
+          "community": "País Vasco",
+          "reserved_mw": 355.435
+        },
+        {
+          "node": "ORTIGUERO 220",
+          "community": "Principado de Asturias",
+          "reserved_mw": 353.355334
+        },
+        {
+          "node": "SANT JUST 220",
+          "community": "Cataluña",
+          "reserved_mw": 352.666821
         },
         {
           "node": "BASAURI 220",
@@ -9629,19 +10574,44 @@
           "reserved_mw": 340.193444
         },
         {
-          "node": "BAZA 400",
-          "community": "Andalucía",
-          "reserved_mw": 623.2748
-        },
-        {
-          "node": "BEARIZ 400",
-          "community": "Galicia",
-          "reserved_mw": 205.2679
-        },
-        {
-          "node": "BECHI 220",
+          "node": "ALDAIA 220",
           "community": "Comunidad Valenciana",
-          "reserved_mw": 73.845358
+          "reserved_mw": 332.256
+        },
+        {
+          "node": "QUART DE POBLET 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 332.256
+        },
+        {
+          "node": "RENEDO 220",
+          "community": "Castilla y León",
+          "reserved_mw": 332.01593
+        },
+        {
+          "node": "VILLATORO 220",
+          "community": "Castilla y León",
+          "reserved_mw": 329.885702
+        },
+        {
+          "node": "ARDOZ 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 326.105461
+        },
+        {
+          "node": "FUENLABRADA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 325.991627
+        },
+        {
+          "node": "TORRENTE 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 325.4427
+        },
+        {
+          "node": "MAIALS 400",
+          "community": "Cataluña",
+          "reserved_mw": 318.114
         },
         {
           "node": "BEGOÑA 220",
@@ -9649,9 +10619,159 @@
           "reserved_mw": 316.7713
         },
         {
-          "node": "BEGUES 220",
-          "community": "Cataluña",
-          "reserved_mw": 528.9
+          "node": "CIUDAD DEPORTIVA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 316.7713
+        },
+        {
+          "node": "EL PILAR 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 316.7713
+        },
+        {
+          "node": "SANCHINARRO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 316.7713
+        },
+        {
+          "node": "PARLA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 314.4
+        },
+        {
+          "node": "SANTIPONCE 220",
+          "community": "Andalucía",
+          "reserved_mw": 313.203904
+        },
+        {
+          "node": "CABRA 400",
+          "community": "Andalucía",
+          "reserved_mw": 312.3691
+        },
+        {
+          "node": "SAN FERNANDO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 307.58
+        },
+        {
+          "node": "LUCERO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 306.530584
+        },
+        {
+          "node": "LAGUARDIA 220",
+          "community": "País Vasco",
+          "reserved_mw": 301.3
+        },
+        {
+          "node": "MORATA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 300.78
+        },
+        {
+          "node": "TRIVES 220",
+          "community": "Galicia",
+          "reserved_mw": 298.4921
+        },
+        {
+          "node": "MUDARRA 220",
+          "community": "Castilla y León",
+          "reserved_mw": 297.241147
+        },
+        {
+          "node": "CARMONA 400",
+          "community": "Andalucía",
+          "reserved_mw": 296.1928
+        },
+        {
+          "node": "VILLANUEVA DE LOS ESCUDEROS 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 295.6565
+        },
+        {
+          "node": "SALTERAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 289.34946
+        },
+        {
+          "node": "CHUCENA 220",
+          "community": "Andalucía",
+          "reserved_mw": 282.526
+        },
+        {
+          "node": "ROCIO 220",
+          "community": "Andalucía",
+          "reserved_mw": 282.526
+        },
+        {
+          "node": "TALAVERA 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 279.37031
+        },
+        {
+          "node": "EBORA 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 274.375
+        },
+        {
+          "node": "QUEL 220",
+          "community": "La Rioja",
+          "reserved_mw": 271.542938
+        },
+        {
+          "node": "CASTRELO 220",
+          "community": "Galicia",
+          "reserved_mw": 270.429362
+        },
+        {
+          "node": "ABANILLA 400",
+          "community": "Región de Murcia",
+          "reserved_mw": 270.0
+        },
+        {
+          "node": "SESUE 220",
+          "community": "Aragón",
+          "reserved_mw": 265.2
+        },
+        {
+          "node": "MIRABAL 220",
+          "community": "Andalucía",
+          "reserved_mw": 259.473077
+        },
+        {
+          "node": "GABIAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 258.631177
+        },
+        {
+          "node": "TOMEZA 220",
+          "community": "Galicia",
+          "reserved_mw": 256.926776
+        },
+        {
+          "node": "CARIÑENA 400",
+          "community": "Aragón",
+          "reserved_mw": 253.9762
+        },
+        {
+          "node": "SAN SERVAN 220",
+          "community": "Extremadura",
+          "reserved_mw": 250.01
+        },
+        {
+          "node": "LOURIZAN 220",
+          "community": "Galicia",
+          "reserved_mw": 246.146314
+        },
+        {
+          "node": "ALBAL 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 245.646137
+        },
+        {
+          "node": "MONCAYO 220",
+          "community": "Castilla y León",
+          "reserved_mw": 242.995997
         },
         {
           "node": "BELGIDA 220",
@@ -9659,19 +10779,34 @@
           "reserved_mw": 240.334106
         },
         {
-          "node": "BENADRESA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
+          "node": "MANZANARES 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 238.222
         },
         {
-          "node": "BENAHAVIS 220",
+          "node": "JUNEDA 220",
+          "community": "Cataluña",
+          "reserved_mw": 237.35361
+        },
+        {
+          "node": "TORRIJOS 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 237.135
+        },
+        {
+          "node": "LOS MONTES 220",
           "community": "Andalucía",
-          "reserved_mw": 537.068386
+          "reserved_mw": 235.814054
         },
         {
-          "node": "BENEJAMA 220",
+          "node": "AYALA (ALONSOTEGUI) 220",
+          "community": "País Vasco",
+          "reserved_mw": 227.04082
+        },
+        {
+          "node": "ALCIRA 220",
           "community": "Comunidad Valenciana",
-          "reserved_mw": 173.2257
+          "reserved_mw": 225.7789
         },
         {
           "node": "BENICULL 220",
@@ -9684,1424 +10819,14 @@
           "reserved_mw": 225.7789
         },
         {
-          "node": "BESCANO 400",
-          "community": "Cataluña",
-          "reserved_mw": 805.511
-        },
-        {
-          "node": "BIENVENIDA 400",
-          "community": "Extremadura",
-          "reserved_mw": 206.6758
-        },
-        {
-          "node": "BOADILLA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 402.551264
-        },
-        {
-          "node": "BOIMENTE 400",
-          "community": "Galicia",
-          "reserved_mw": 1456.556
-        },
-        {
-          "node": "BRAZATORTAS 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 633.1542
-        },
-        {
-          "node": "BRAZATORTAS 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 79.3
-        },
-        {
-          "node": "BUDIA (YELAMOS) 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 834.353
-        },
-        {
-          "node": "BUENAVISTA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 171.593836
-        },
-        {
-          "node": "BUNIEL 400",
-          "community": "Castilla y León",
-          "reserved_mw": 635.1195
-        },
-        {
-          "node": "CABRA 400",
-          "community": "Andalucía",
-          "reserved_mw": 312.3691
-        },
-        {
-          "node": "CACERES 220",
-          "community": "Extremadura",
-          "reserved_mw": 121.195
-        },
-        {
-          "node": "CACICEDO 220",
-          "community": "Cantabria",
-          "reserved_mw": 828.567007
-        },
-        {
-          "node": "CAMINO FREGACEDOS 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 451.738503
-        },
-        {
-          "node": "CAMPOS 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "CAN JARDI 220",
-          "community": "Cataluña",
-          "reserved_mw": 669.5
-        },
-        {
-          "node": "CAÑAVERAL 400",
-          "community": "Extremadura",
-          "reserved_mw": 428.131
-        },
-        {
-          "node": "CAPARACENA 400",
-          "community": "Andalucía",
-          "reserved_mw": 26.6706
-        },
-        {
-          "node": "CAPARACENA 220",
-          "community": "Andalucía",
-          "reserved_mw": 1004.4817
-        },
-        {
-          "node": "CARIÑENA 400",
-          "community": "Aragón",
-          "reserved_mw": 253.9762
-        },
-        {
-          "node": "CARMONA 400",
-          "community": "Andalucía",
-          "reserved_mw": 296.1928
-        },
-        {
-          "node": "CARMONA 220",
-          "community": "Andalucía",
-          "reserved_mw": 451.0354
-        },
-        {
-          "node": "CARRIL 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 216.2091
-        },
-        {
-          "node": "CARROYUELAS 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 96.0304
-        },
-        {
-          "node": "CARTAMA 400",
-          "community": "Andalucía",
-          "reserved_mw": 770.8662
-        },
-        {
-          "node": "CARTAMA 220",
-          "community": "Andalucía",
-          "reserved_mw": 938.6559
-        },
-        {
-          "node": "CASAQUEMADA 220",
-          "community": "Andalucía",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "CASTALLA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 602.1
-        },
-        {
-          "node": "CASTEJON 400",
-          "community": "Comunidad Foral de Navarra",
-          "reserved_mw": 894.4888
-        },
-        {
-          "node": "CASTELLAR DE LA FRONTERA 400",
-          "community": "Andalucía",
-          "reserved_mw": 628.2544
-        },
-        {
-          "node": "CASTELLBISBAL 220",
-          "community": "Cataluña",
-          "reserved_mw": 743.493362
-        },
-        {
-          "node": "CASTELLET 220",
-          "community": "Cataluña",
-          "reserved_mw": 729.743001
-        },
-        {
-          "node": "CASTRELO 220",
-          "community": "Galicia",
-          "reserved_mw": 270.429362
-        },
-        {
-          "node": "CERVELLO 220",
-          "community": "Cataluña",
-          "reserved_mw": 592.534023
-        },
-        {
-          "node": "CHUCENA 220",
-          "community": "Andalucía",
-          "reserved_mw": 282.526
-        },
-        {
-          "node": "CILLAMAYOR 220",
-          "community": "Castilla y León",
-          "reserved_mw": 104.116
-        },
-        {
-          "node": "CINCA 220",
-          "community": "Aragón",
-          "reserved_mw": 208.004
-        },
-        {
-          "node": "CISNEROS 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "CIUDAD DEPORTIVA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 316.7713
-        },
-        {
-          "node": "CIUDAD RODRIGO 400",
-          "community": "Castilla y León",
-          "reserved_mw": 563.75
-        },
-        {
-          "node": "COMPLUTUM 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "CONSTANTI 220",
-          "community": "Cataluña",
-          "reserved_mw": 711.5624
-        },
-        {
-          "node": "COSLADA (COSLADA B) 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 114.82
-        },
-        {
-          "node": "COSTASOL 220",
-          "community": "Andalucía",
-          "reserved_mw": 667.826434
-        },
-        {
-          "node": "COTORROS 400",
-          "community": "Castilla y León",
-          "reserved_mw": 1042.4776
-        },
-        {
-          "node": "CRISTOBAL COLON 220",
-          "community": "Andalucía",
-          "reserved_mw": 179.08
-        },
-        {
-          "node": "DON ALVARO 400",
-          "community": "Extremadura",
-          "reserved_mw": 1094.9734
-        },
-        {
-          "node": "DON RODRIGO 220",
-          "community": "Andalucía",
-          "reserved_mw": 951.5364
-        },
-        {
-          "node": "DOS HERMANAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 371.940805
-        },
-        {
-          "node": "EBORA 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 274.375
-        },
-        {
-          "node": "EL PALMERAL 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 666.926859
-        },
-        {
-          "node": "EL PALO 400",
-          "community": "Principado de Asturias",
-          "reserved_mw": 712.571922
-        },
-        {
-          "node": "EL SEQUERO 220",
-          "community": "La Rioja",
-          "reserved_mw": 443.279821
-        },
-        {
-          "node": "EL ZUMAJO 220",
-          "community": "Andalucía",
-          "reserved_mw": 197.821299
-        },
-        {
-          "node": "ELCHE 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 384.249514
-        },
-        {
-          "node": "ELDA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 741.702588
-        },
-        {
-          "node": "ELIANA 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "ELIANA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 604.0
-        },
-        {
-          "node": "ELS AUBALS 220",
-          "community": "Cataluña",
-          "reserved_mw": 730.621119
-        },
-        {
-          "node": "ERISTE 220",
-          "community": "Aragón",
-          "reserved_mw": 111.351825
-        },
-        {
-          "node": "ESPINARDO 220",
-          "community": "Región de Murcia",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "ESQUEDAS 220",
-          "community": "Aragón",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "FARGUE 220",
-          "community": "Andalucía",
-          "reserved_mw": 992.479
-        },
-        {
-          "node": "FAUSITA 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 390.1842
-        },
-        {
-          "node": "FAUSITA 220",
-          "community": "Región de Murcia",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "FOIX 220",
-          "community": "Cataluña",
-          "reserved_mw": 793.8
-        },
-        {
-          "node": "FONTEFRIA 220",
-          "community": "Galicia",
-          "reserved_mw": 625.090887
-        },
-        {
-          "node": "FORTUNA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 80.56944
-        },
-        {
-          "node": "FRIEIRA 220",
-          "community": "Galicia",
-          "reserved_mw": 57.6667
-        },
-        {
-          "node": "FUENDETODOS 400",
-          "community": "Aragón",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "FUENDETODOS 220",
-          "community": "Aragón",
-          "reserved_mw": 405.680699
-        },
-        {
-          "node": "FUENLABRADA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 325.991627
-        },
-        {
-          "node": "FUENTE DE CANTOS 400",
-          "community": "Extremadura",
-          "reserved_mw": 792.7454
-        },
-        {
-          "node": "FUENTE DEL MAESTRE 400",
-          "community": "Extremadura",
-          "reserved_mw": 580.8694
-        },
-        {
-          "node": "FUENTE SAN LUIS 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 485.9271
-        },
-        {
-          "node": "FUENTEBUREBA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 1055.0548
-        },
-        {
-          "node": "FUENTES DE LA ALCARRIA 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 932.0785
-        },
-        {
-          "node": "GABIAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 258.631177
-        },
-        {
-          "node": "GALAPAGAR 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 589.8
-        },
-        {
-          "node": "GAMARRA 220",
-          "community": "País Vasco",
-          "reserved_mw": 565.551517
-        },
-        {
           "node": "GANDIA 220",
           "community": "Comunidad Valenciana",
           "reserved_mw": 225.7789
         },
         {
-          "node": "GARRAF 400",
-          "community": "Cataluña",
-          "reserved_mw": 1352.625
-        },
-        {
-          "node": "GATICA 400",
-          "community": "País Vasco",
-          "reserved_mw": 1609.01
-        },
-        {
-          "node": "GATICA 220",
-          "community": "País Vasco",
-          "reserved_mw": 942.7989
-        },
-        {
-          "node": "GAUSSA 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 508.6863
-        },
-        {
-          "node": "GODELLETA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 803.2493
-        },
-        {
-          "node": "GRAMANET 220",
-          "community": "Cataluña",
-          "reserved_mw": 764.4006
-        },
-        {
-          "node": "GUADAIRA 220",
-          "community": "Andalucía",
-          "reserved_mw": 534.935638
-        },
-        {
-          "node": "GUADAME 400",
-          "community": "Andalucía",
-          "reserved_mw": 213.4427
-        },
-        {
-          "node": "GUADAME 220",
-          "community": "Andalucía",
-          "reserved_mw": 695.1422
-        },
-        {
-          "node": "GUEÑES 220",
-          "community": "País Vasco",
-          "reserved_mw": 842.582
-        },
-        {
-          "node": "HERNANI 400",
-          "community": "País Vasco",
-          "reserved_mw": 692.685612
-        },
-        {
-          "node": "HERNANI 220",
-          "community": "País Vasco",
-          "reserved_mw": 981.689718
-        },
-        {
-          "node": "HERRERA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "HORTALEZA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 675.6969
-        },
-        {
-          "node": "HOYA MORENA 220",
-          "community": "Región de Murcia",
-          "reserved_mw": 607.509824
-        },
-        {
-          "node": "ILLORA 220",
-          "community": "Andalucía",
-          "reserved_mw": 616.681709
-        },
-        {
-          "node": "INCA 66",
-          "community": "Islas Baleares",
-          "reserved_mw": 96.8388
-        },
-        {
-          "node": "ISONA 220",
-          "community": "Cataluña",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "J.M.ORIOL 400",
-          "community": "Extremadura",
-          "reserved_mw": 473.6012
-        },
-        {
-          "node": "J.M.ORIOL 220",
-          "community": "Extremadura",
-          "reserved_mw": 814.06
-        },
-        {
-          "node": "JALON 220",
-          "community": "Aragón",
-          "reserved_mw": 426.930327
-        },
-        {
-          "node": "JORDANA 400",
-          "community": "Andalucía",
-          "reserved_mw": 968.0936
-        },
-        {
-          "node": "JORDANA 220",
-          "community": "Andalucía",
-          "reserved_mw": 1124.5118
-        },
-        {
-          "node": "JUIA 220",
-          "community": "Cataluña",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "JUNDIZ 220",
-          "community": "País Vasco",
-          "reserved_mw": 355.435
-        },
-        {
-          "node": "JUNEDA 220",
-          "community": "Cataluña",
-          "reserved_mw": 237.35361
-        },
-        {
-          "node": "LA ESPLUGA 400",
-          "community": "Cataluña",
-          "reserved_mw": 388.3406
-        },
-        {
-          "node": "LA ESPLUGA 220",
-          "community": "Cataluña",
-          "reserved_mw": 611.2581
-        },
-        {
-          "node": "LA PINILLA 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "LA PLANA 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "LA ROCA 220",
-          "community": "Cataluña",
-          "reserved_mw": 557.539746
-        },
-        {
-          "node": "LA SELVA 220",
-          "community": "Cataluña",
-          "reserved_mw": 745.309
-        },
-        {
-          "node": "LAGUARDIA 220",
-          "community": "País Vasco",
-          "reserved_mw": 301.3
-        },
-        {
-          "node": "LANZAS AGUDAS 220",
-          "community": "Aragón",
-          "reserved_mw": 653.5
-        },
-        {
-          "node": "LAS ARROYADAS 220",
-          "community": "Castilla y León",
-          "reserved_mw": 146.283884
-        },
-        {
-          "node": "LASTRAS 400",
-          "community": "Castilla y León",
-          "reserved_mw": 598.389722
-        },
-        {
-          "node": "LEGANES 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 205.7
-        },
-        {
-          "node": "LOGROÑO 220",
-          "community": "La Rioja",
-          "reserved_mw": 474.772612
-        },
-        {
-          "node": "LOMBA 220",
-          "community": "Castilla y León",
-          "reserved_mw": 826.4406
-        },
-        {
-          "node": "LOS ARENALES 220",
-          "community": "Extremadura",
-          "reserved_mw": 121.195
-        },
-        {
-          "node": "LOS BARRIOS 220",
-          "community": "Andalucía",
-          "reserved_mw": 768.339939
-        },
-        {
-          "node": "LOS MONTES 220",
-          "community": "Andalucía",
-          "reserved_mw": 235.814054
-        },
-        {
-          "node": "LOURIZAN 220",
-          "community": "Galicia",
-          "reserved_mw": 246.146314
-        },
-        {
-          "node": "LUCERO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 306.530584
-        },
-        {
-          "node": "LUDRIO 400",
-          "community": "Galicia",
-          "reserved_mw": 1049.379
-        },
-        {
-          "node": "LUENGOS 400",
-          "community": "Castilla y León",
-          "reserved_mw": 456.2251
-        },
-        {
-          "node": "MACIÑEIRA 400",
-          "community": "Galicia",
-          "reserved_mw": 944.5564
-        },
-        {
-          "node": "MAGALLON 400",
-          "community": "Aragón",
-          "reserved_mw": 156.9468
-        },
-        {
-          "node": "LLERENA 400",
-          "community": "Extremadura",
-          "reserved_mw": 976.5
-        },
-        {
-          "node": "MAIALS 400",
-          "community": "Cataluña",
-          "reserved_mw": 318.114
-        },
-        {
-          "node": "MAJADAHONDA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 700.454745
-        },
-        {
-          "node": "MANCHEGA 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 2414.7384
-        },
-        {
-          "node": "MANGRANERS 220",
-          "community": "Cataluña",
-          "reserved_mw": 419.377173
-        },
-        {
-          "node": "MANZANARES 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 742.0068
-        },
-        {
-          "node": "MANZANARES 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 238.222
-        },
-        {
-          "node": "MAS FIGUERES 220",
-          "community": "Cataluña",
-          "reserved_mw": 466.062236
-        },
-        {
-          "node": "MASDENVERGE 400",
-          "community": "Cataluña",
-          "reserved_mw": 521.8352
-        },
-        {
-          "node": "MEDIANO 220",
-          "community": "Aragón",
-          "reserved_mw": 203.14
-        },
-        {
-          "node": "MEDINACELI 400",
-          "community": "Castilla y León",
-          "reserved_mw": 691.1
-        },
-        {
-          "node": "MEQUINENZA 220",
-          "community": "Aragón",
-          "reserved_mw": 153.301208
-        },
-        {
-          "node": "MERCEDES BENZ 220",
-          "community": "País Vasco",
-          "reserved_mw": 463.935
-        },
-        {
-          "node": "MERIDA 220",
-          "community": "Extremadura",
-          "reserved_mw": 369.41375
-        },
-        {
-          "node": "MESON D.V. 400",
-          "community": "Galicia",
-          "reserved_mw": 681.4916
-        },
-        {
-          "node": "MEZQUITA 400",
-          "community": "Aragón",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "MIRABAL 220",
-          "community": "Andalucía",
-          "reserved_mw": 259.473077
-        },
-        {
-          "node": "MIRASIERRA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 536.144027
-        },
-        {
-          "node": "MONCAYO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 242.995997
-        },
-        {
-          "node": "MONTALBANEJO 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 1290.5395
-        },
-        {
-          "node": "MONTBLANC 220",
-          "community": "Cataluña",
-          "reserved_mw": 769.916
-        },
-        {
-          "node": "MONTESA 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 83.9341
-        },
-        {
-          "node": "MONZON 220",
-          "community": "Aragón",
-          "reserved_mw": 154.375
-        },
-        {
-          "node": "MORALEJA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 134.535
-        },
-        {
-          "node": "MORATA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 300.78
-        },
-        {
-          "node": "MORERUELA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 676.2478
-        },
-        {
-          "node": "MORVEDRE B 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 757.58784
-        },
-        {
-          "node": "MUDARRA 220",
-          "community": "Castilla y León",
-          "reserved_mw": 297.241147
-        },
-        {
-          "node": "MURTERAR 220",
-          "community": "Islas Baleares",
-          "reserved_mw": 100.2234
-        },
-        {
-          "node": "MURUARTE 400",
-          "community": "Comunidad Foral de Navarra",
-          "reserved_mw": 985.9572
-        },
-        {
-          "node": "NARAIO 400",
-          "community": "Galicia",
-          "reserved_mw": 1106.09
-        },
-        {
-          "node": "NOVELDA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 462.0279
-        },
-        {
-          "node": "NUEVA CASARES 220",
-          "community": "Andalucía",
-          "reserved_mw": 376.888124
-        },
-        {
-          "node": "OLIVARES 220",
-          "community": "Andalucía",
-          "reserved_mw": 509.518
-        },
-        {
-          "node": "OLMEDILLA 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 458.255
-        },
-        {
-          "node": "OLMEDO 400",
-          "community": "Castilla y León",
-          "reserved_mw": 399.4089
-        },
-        {
-          "node": "ORMAIZTEGUI 220",
-          "community": "País Vasco",
-          "reserved_mw": 726.482307
-        },
-        {
-          "node": "ORTIGUERO 220",
-          "community": "Principado de Asturias",
-          "reserved_mw": 353.355334
-        },
-        {
-          "node": "ORTUELLA 220",
-          "community": "País Vasco",
-          "reserved_mw": 501.8498
-        },
-        {
-          "node": "PALAU 220",
-          "community": "Cataluña",
-          "reserved_mw": 735.7116
-        },
-        {
-          "node": "PALENCIA 220",
-          "community": "Castilla y León",
-          "reserved_mw": 827.326247
-        },
-        {
-          "node": "PALOS 400",
-          "community": "Andalucía",
-          "reserved_mw": 481.0
-        },
-        {
-          "node": "PALOS 220",
-          "community": "Andalucía",
-          "reserved_mw": 454.1914
-        },
-        {
-          "node": "PARLA 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 314.4
-        },
-        {
-          "node": "PARQUE EOLICO DO SIL 220",
-          "community": "Galicia",
-          "reserved_mw": 378.65
-        },
-        {
-          "node": "PAZOS DE BORBEN 220",
-          "community": "Galicia",
-          "reserved_mw": 606.8487
-        },
-        {
-          "node": "PEÑAFLOR 400",
-          "community": "Aragón",
-          "reserved_mw": 80.0
-        },
-        {
-          "node": "PEÑAFLOR 220",
-          "community": "Aragón",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "PEÑARRUBIA 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "PERAFORT 220",
-          "community": "Cataluña",
-          "reserved_mw": 522.522799
-        },
-        {
-          "node": "PESOZ 400",
-          "community": "Principado de Asturias",
-          "reserved_mw": 1320.9974
-        },
-        {
-          "node": "PICON 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 925.743
-        },
-        {
-          "node": "PIELAGOS 220",
-          "community": "Cantabria",
-          "reserved_mw": 754.5
-        },
-        {
-          "node": "PIEROLA 400",
-          "community": "Cataluña",
-          "reserved_mw": 692.612
-        },
-        {
-          "node": "PIEROLA 220",
-          "community": "Cataluña",
-          "reserved_mw": 557.6
-        },
-        {
-          "node": "EL PILAR 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 316.7713
-        },
-        {
-          "node": "PINTO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 564.306
-        },
-        {
-          "node": "PINTO AYUDEN 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 394.7
-        },
-        {
-          "node": "PLATEA 400",
-          "community": "Aragón",
-          "reserved_mw": 418.401
-        },
-        {
-          "node": "PLAZA II (MONCASI) 220",
-          "community": "Aragón",
-          "reserved_mw": 613.031566
-        },
-        {
-          "node": "POBLA 220",
-          "community": "Cataluña",
-          "reserved_mw": 424.5
-        },
-        {
-          "node": "POLIGONO 220",
-          "community": "Andalucía",
-          "reserved_mw": 439.675897
-        },
-        {
-          "node": "PORTODEMOUROS 220",
-          "community": "Galicia",
-          "reserved_mw": 441.745
-        },
-        {
-          "node": "PRADILLOS 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 536.862
-        },
-        {
-          "node": "PRADO SANTO DOMINGO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 205.548994
-        },
-        {
-          "node": "PTE.SAN FERNANDO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 448.141713
-        },
-        {
-          "node": "PUENTE BIBEY 220",
-          "community": "Galicia",
-          "reserved_mw": 624.6058
-        },
-        {
-          "node": "PUENTE S.MIGUEL 220",
-          "community": "Cantabria",
-          "reserved_mw": 647.258
-        },
-        {
-          "node": "PUENTELARRA 220",
-          "community": "País Vasco",
-          "reserved_mw": 867.267682
-        },
-        {
-          "node": "PUERTO DE SANTA MARIA 220",
-          "community": "Andalucía",
-          "reserved_mw": 454.725022
-        },
-        {
-          "node": "PUERTO REAL 220",
-          "community": "Andalucía",
-          "reserved_mw": 722.83785
-        },
-        {
-          "node": "QUART DE POBLET 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 332.256
-        },
-        {
-          "node": "QUEL 220",
-          "community": "La Rioja",
-          "reserved_mw": 271.542938
-        },
-        {
-          "node": "QUINTANA DE LA SERENA 400",
-          "community": "Extremadura",
-          "reserved_mw": 903.136871
-        },
-        {
-          "node": "RENEDO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 332.01593
-        },
-        {
-          "node": "REQUENA 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "RETAMAR 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 573.095804
-        },
-        {
-          "node": "RICOBAYO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 52.961376
-        },
-        {
-          "node": "RIERA DE CALDES 220",
-          "community": "Cataluña",
-          "reserved_mw": 793.0866
-        },
-        {
-          "node": "RIUDARENES 220",
-          "community": "Cataluña",
-          "reserved_mw": 759.371
-        },
-        {
-          "node": "ROCIO 220",
-          "community": "Andalucía",
-          "reserved_mw": 282.526
-        },
-        {
-          "node": "RODA DE ANDALUCIA 400",
-          "community": "Andalucía",
-          "reserved_mw": 767.6565
-        },
-        {
-          "node": "ROJALES 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 682.944512
-        },
-        {
-          "node": "ROMICA 400",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "RONDA 400",
-          "community": "Andalucía",
-          "reserved_mw": 868.1584
-        },
-        {
-          "node": "RUBI 400",
-          "community": "Cataluña",
-          "reserved_mw": 531.4355
-        },
-        {
-          "node": "RUBI 220",
-          "community": "Cataluña",
-          "reserved_mw": 629.8574
-        },
-        {
-          "node": "RUEDA DE JALON 400",
-          "community": "Aragón",
-          "reserved_mw": 961.8326
-        },
-        {
-          "node": "SABON 220",
-          "community": "Galicia",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "SAGUNTO 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 73.845358
-        },
-        {
-          "node": "SAGUNTUM 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 806.9386
-        },
-        {
-          "node": "SALAS 400",
-          "community": "Principado de Asturias",
-          "reserved_mw": 382.098
-        },
-        {
-          "node": "SALERES 220",
-          "community": "Andalucía",
-          "reserved_mw": 511.309051
-        },
-        {
-          "node": "SALLENTE 400",
-          "community": "Cataluña",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "SALTERAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 289.34946
-        },
-        {
-          "node": "SAN CAYETANO 220",
-          "community": "Galicia",
-          "reserved_mw": 398.882091
-        },
-        {
-          "node": "SAN ESTEBAN 220",
-          "community": "Galicia",
-          "reserved_mw": 421.59
-        },
-        {
-          "node": "SAN FERNANDO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 307.58
-        },
-        {
-          "node": "SAN MIGUEL DE SALINAS 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 450.7013
-        },
-        {
-          "node": "SAN PEDRO 220",
-          "community": "Galicia",
-          "reserved_mw": 455.01
-        },
-        {
-          "node": "SAN PEDRO DEL PINATAR 220",
-          "community": "Región de Murcia",
-          "reserved_mw": 497.246459
-        },
-        {
-          "node": "SAN SERVAN 220",
-          "community": "Extremadura",
-          "reserved_mw": 250.01
-        },
-        {
-          "node": "SAN VICENTE 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 403.253515
-        },
-        {
-          "node": "SANCHINARRO 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 316.7713
-        },
-        {
           "node": "SANCHO LLOP 220",
           "community": "Comunidad Valenciana",
           "reserved_mw": 225.7789
-        },
-        {
-          "node": "SANT BOI 220",
-          "community": "Cataluña",
-          "reserved_mw": 582.149
-        },
-        {
-          "node": "SANT CELONI 220",
-          "community": "Cataluña",
-          "reserved_mw": 788.492
-        },
-        {
-          "node": "SANT FOST 220",
-          "community": "Cataluña",
-          "reserved_mw": 793.314
-        },
-        {
-          "node": "SANT JUST 220",
-          "community": "Cataluña",
-          "reserved_mw": 352.666821
-        },
-        {
-          "node": "SANTA ELVIRA 220",
-          "community": "Andalucía",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "SANTA ENGRACIA 400",
-          "community": "La Rioja",
-          "reserved_mw": 1480.9
-        },
-        {
-          "node": "SANTA ENGRACIA 220",
-          "community": "La Rioja",
-          "reserved_mw": 443.279821
-        },
-        {
-          "node": "SANTA LLOGAIA 400",
-          "community": "Cataluña",
-          "reserved_mw": 1759.88026
-        },
-        {
-          "node": "SANTA MARIA DE GRADO 400",
-          "community": "Principado de Asturias",
-          "reserved_mw": 714.7988
-        },
-        {
-          "node": "SANTA MARINA 220",
-          "community": "Castilla y León",
-          "reserved_mw": 50.45
-        },
-        {
-          "node": "SANTIAGO DE COMPOSTELA 220",
-          "community": "Galicia",
-          "reserved_mw": 675.799221
-        },
-        {
-          "node": "SANTIPONCE 220",
-          "community": "Andalucía",
-          "reserved_mw": 313.203904
-        },
-        {
-          "node": "SANTURCE 220",
-          "community": "País Vasco",
-          "reserved_mw": 100.182711
-        },
-        {
-          "node": "SAUCELLE 220",
-          "community": "Castilla y León",
-          "reserved_mw": 156.010352
-        },
-        {
-          "node": "SAX 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "SEGOVIA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 383.4642
-        },
-        {
-          "node": "SERNA 400",
-          "community": "Comunidad Foral de Navarra",
-          "reserved_mw": 732.9258
-        },
-        {
-          "node": "SERNA 220",
-          "community": "Comunidad Foral de Navarra",
-          "reserved_mw": 757.535094
-        },
-        {
-          "node": "SESUE 220",
-          "community": "Aragón",
-          "reserved_mw": 265.2
-        },
-        {
-          "node": "SIDENOR 220",
-          "community": "País Vasco",
-          "reserved_mw": 361.3
-        },
-        {
-          "node": "SIERO 220",
-          "community": "Principado de Asturias",
-          "reserved_mw": 215.443734
-        },
-        {
-          "node": "SILLEDA 400",
-          "community": "Galicia",
-          "reserved_mw": 672.9134
-        },
-        {
-          "node": "SOBRADELO 220",
-          "community": "Galicia",
-          "reserved_mw": 454.835303
-        },
-        {
-          "node": "SOLORZANO 400",
-          "community": "Cantabria",
-          "reserved_mw": 865.0578
-        },
-        {
-          "node": "SS.REYES 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 637.4
-        },
-        {
-          "node": "TABARA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 885.168
-        },
-        {
-          "node": "TABERNAS 400",
-          "community": "Andalucía",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "TABERNAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 652.9601
-        },
-        {
-          "node": "TABIELLA 220",
-          "community": "Principado de Asturias",
-          "reserved_mw": 922.8191
-        },
-        {
-          "node": "TAJO ENCANTADA 400",
-          "community": "Andalucía",
-          "reserved_mw": 188.3122
-        },
-        {
-          "node": "TALAVERA 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 279.37031
-        },
-        {
-          "node": "TARRAGONA 220",
-          "community": "Cataluña",
-          "reserved_mw": 566.1492
-        },
-        {
-          "node": "TERRER 400",
-          "community": "Aragón",
-          "reserved_mw": 794.7552
-        },
-        {
-          "node": "TIBO 220",
-          "community": "Galicia",
-          "reserved_mw": 199.478052
-        },
-        {
-          "node": "TIERRA DE CAMPOS 400",
-          "community": "Castilla y León",
-          "reserved_mw": 973.3766
-        },
-        {
-          "node": "TOMEZA 220",
-          "community": "Galicia",
-          "reserved_mw": 256.926776
-        },
-        {
-          "node": "TORREARENILLAS 220",
-          "community": "Andalucía",
-          "reserved_mw": 844.796255
-        },
-        {
-          "node": "TORREJON 220",
-          "community": "Extremadura",
-          "reserved_mw": 182.0
-        },
-        {
-          "node": "TORREJON DE VELASCO 400",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 424.4722
-        },
-        {
-          "node": "TORRELLANO 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 629.0455
-        },
-        {
-          "node": "TORREMENDO 400",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 114.8039
-        },
-        {
-          "node": "TORRENTE 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 325.4427
-        },
-        {
-          "node": "TORREVIEJA 220",
-          "community": "Comunidad Valenciana",
-          "reserved_mw": 451.0
-        },
-        {
-          "node": "TORRIJOS 220",
-          "community": "Castilla-La Mancha",
-          "reserved_mw": 237.135
-        },
-        {
-          "node": "TOTANA 400",
-          "community": "Región de Murcia",
-          "reserved_mw": 371.202
-        },
-        {
-          "node": "TRES CANTOS GIS 220",
-          "community": "Comunidad de Madrid",
-          "reserved_mw": 464.676
-        },
-        {
-          "node": "TRIVES 220",
-          "community": "Galicia",
-          "reserved_mw": 298.4921
-        },
-        {
-          "node": "TRUJILLO 220",
-          "community": "Extremadura",
-          "reserved_mw": 731.357
-        },
-        {
-          "node": "TUDELA 220",
-          "community": "Comunidad Foral de Navarra",
-          "reserved_mw": 518.855461
-        },
-        {
-          "node": "VALDECARRETAS 400",
-          "community": "Castilla y León",
-          "reserved_mw": 0.0
-        },
-        {
-          "node": "VALLADOLID NUEVO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 107.702062
         },
         {
           "node": "VALLDIGNA 220",
@@ -11114,49 +10839,29 @@
           "reserved_mw": 225.7789
         },
         {
-          "node": "VALPARAISO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 571.9
-        },
-        {
-          "node": "VELLE 220",
-          "community": "Galicia",
-          "reserved_mw": 407.36346
-        },
-        {
-          "node": "VENTAS DEL BATAN 220",
+          "node": "AENA 220",
           "community": "Comunidad de Madrid",
-          "reserved_mw": 694.5467
+          "reserved_mw": 219.8
         },
         {
-          "node": "VENTILLA 220",
+          "node": "CARRIL 400",
+          "community": "Región de Murcia",
+          "reserved_mw": 216.2091
+        },
+        {
+          "node": "SIERO 220",
+          "community": "Principado de Asturias",
+          "reserved_mw": 215.443734
+        },
+        {
+          "node": "GUADAME 400",
           "community": "Andalucía",
-          "reserved_mw": 585.580897
+          "reserved_mw": 213.4427
         },
         {
-          "node": "VERNEDA 220",
-          "community": "Cataluña",
-          "reserved_mw": 820.341
-        },
-        {
-          "node": "VIANA 400",
-          "community": "Galicia",
-          "reserved_mw": 2174.387
-        },
-        {
-          "node": "VIC 220",
-          "community": "Cataluña",
-          "reserved_mw": 555.8224
-        },
-        {
-          "node": "VILADECANS 220",
-          "community": "Cataluña",
-          "reserved_mw": 746.952647
-        },
-        {
-          "node": "VILECHA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 590.0451
+          "node": "ALGECIRAS 220",
+          "community": "Andalucía",
+          "reserved_mw": 209.901398
         },
         {
           "node": "VILLALBILLA 220",
@@ -11164,34 +10869,109 @@
           "reserved_mw": 209.838332
         },
         {
-          "node": "VILLALCAMPO 220",
-          "community": "Castilla y León",
-          "reserved_mw": 435.121
+          "node": "VILLAVERDE BAJO (VILLAVERDE BAJO B) 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 209.0
         },
         {
-          "node": "VILLAMAYOR 220",
-          "community": "Castilla y León",
-          "reserved_mw": 509.2971
+          "node": "CINCA 220",
+          "community": "Aragón",
+          "reserved_mw": 208.004
         },
         {
-          "node": "VILLAMECA 400",
-          "community": "Castilla y León",
-          "reserved_mw": 670.573
+          "node": "BIENVENIDA 400",
+          "community": "Extremadura",
+          "reserved_mw": 206.6758
         },
         {
-          "node": "VILLANUEVA DE LOS ESCUDEROS 400",
+          "node": "LEGANES 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 205.7
+        },
+        {
+          "node": "PRADO SANTO DOMINGO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 205.548994
+        },
+        {
+          "node": "BEARIZ 400",
+          "community": "Galicia",
+          "reserved_mw": 205.2679
+        },
+        {
+          "node": "MEDIANO 220",
+          "community": "Aragón",
+          "reserved_mw": 203.14
+        },
+        {
+          "node": "TIBO 220",
+          "community": "Galicia",
+          "reserved_mw": 199.478052
+        },
+        {
+          "node": "EL ZUMAJO 220",
+          "community": "Andalucía",
+          "reserved_mw": 197.821299
+        },
+        {
+          "node": "ALHAURIN 220",
+          "community": "Andalucía",
+          "reserved_mw": 190.998547
+        },
+        {
+          "node": "TAJO ENCANTADA 400",
+          "community": "Andalucía",
+          "reserved_mw": 188.3122
+        },
+        {
+          "node": "TORREJON 220",
+          "community": "Extremadura",
+          "reserved_mw": 182.0
+        },
+        {
+          "node": "CRISTOBAL COLON 220",
+          "community": "Andalucía",
+          "reserved_mw": 179.08
+        },
+        {
+          "node": "BENEJAMA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 173.2257
+        },
+        {
+          "node": "ARCOS DE LA FRONTERA 400",
+          "community": "Andalucía",
+          "reserved_mw": 171.9443
+        },
+        {
+          "node": "BUENAVISTA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 171.593836
+        },
+        {
+          "node": "ALARCOS 220",
           "community": "Castilla-La Mancha",
-          "reserved_mw": 295.6565
+          "reserved_mw": 158.1401
         },
         {
-          "node": "VILLANUEVA DEL REY 400",
-          "community": "Andalucía",
-          "reserved_mw": 867.23518
+          "node": "MAGALLON 400",
+          "community": "Aragón",
+          "reserved_mw": 156.9468
         },
         {
-          "node": "VILLANUEVA DEL REY 220",
-          "community": "Andalucía",
-          "reserved_mw": 431.23518
+          "node": "SAUCELLE 220",
+          "community": "Castilla y León",
+          "reserved_mw": 156.010352
+        },
+        {
+          "node": "MONZON 220",
+          "community": "Aragón",
+          "reserved_mw": 154.375
+        },
+        {
+          "node": "MEQUINENZA 220",
+          "community": "Aragón",
+          "reserved_mw": 153.301208
         },
         {
           "node": "VILLARES DEL SAZ 220",
@@ -11199,44 +10979,109 @@
           "reserved_mw": 152.262702
         },
         {
-          "node": "VILLATORO 220",
+          "node": "LAS ARROYADAS 220",
           "community": "Castilla y León",
-          "reserved_mw": 329.885702
+          "reserved_mw": 146.283884
         },
         {
-          "node": "VILLAVERDE BAJO (VILLAVERDE BAJO B) 220",
+          "node": "ANOIA 220",
+          "community": "Cataluña",
+          "reserved_mw": 135.297123
+        },
+        {
+          "node": "MORALEJA 220",
           "community": "Comunidad de Madrid",
-          "reserved_mw": 209.0
+          "reserved_mw": 134.535
         },
         {
-          "node": "VIMIANZO 220",
-          "community": "Galicia",
-          "reserved_mw": 475.355
+          "node": "CACERES 220",
+          "community": "Extremadura",
+          "reserved_mw": 121.195
         },
         {
-          "node": "VIRTUS 400",
+          "node": "LOS ARENALES 220",
+          "community": "Extremadura",
+          "reserved_mw": 121.195
+        },
+        {
+          "node": "COSLADA (COSLADA B) 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 114.82
+        },
+        {
+          "node": "TORREMENDO 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 114.8039
+        },
+        {
+          "node": "ERISTE 220",
+          "community": "Aragón",
+          "reserved_mw": 111.351825
+        },
+        {
+          "node": "ANTAS 400",
+          "community": "Andalucía",
+          "reserved_mw": 110.3006
+        },
+        {
+          "node": "VALLADOLID NUEVO 220",
           "community": "Castilla y León",
-          "reserved_mw": 906.25
+          "reserved_mw": 107.702062
         },
         {
-          "node": "VITORIA 400",
+          "node": "CILLAMAYOR 220",
+          "community": "Castilla y León",
+          "reserved_mw": 104.116
+        },
+        {
+          "node": "MURTERAR 220",
+          "community": "Islas Baleares",
+          "reserved_mw": 100.2234
+        },
+        {
+          "node": "SANTURCE 220",
           "community": "País Vasco",
-          "reserved_mw": 1020.0611
+          "reserved_mw": 100.182711
         },
         {
-          "node": "VITORIA 220",
-          "community": "País Vasco",
-          "reserved_mw": 785.2703
+          "node": "INCA 66",
+          "community": "Islas Baleares",
+          "reserved_mw": 96.8388
         },
         {
-          "node": "XOVE 400",
-          "community": "Galicia",
-          "reserved_mw": 694.045
+          "node": "CARROYUELAS 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 96.0304
         },
         {
-          "node": "ZAMUDIO 220",
-          "community": "País Vasco",
-          "reserved_mw": 440.62245
+          "node": "MONTESA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 83.9341
+        },
+        {
+          "node": "FORTUNA 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 80.56944
+        },
+        {
+          "node": "PEÑAFLOR 400",
+          "community": "Aragón",
+          "reserved_mw": 80.0
+        },
+        {
+          "node": "BRAZATORTAS 220",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 79.3
+        },
+        {
+          "node": "BECHI 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 73.845358
+        },
+        {
+          "node": "SAGUNTO 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 73.845358
         },
         {
           "node": "ZARATAN 220",
@@ -11244,19 +11089,174 @@
           "reserved_mw": 70.7546
         },
         {
-          "node": "ZIERBENA 400",
-          "community": "País Vasco",
-          "reserved_mw": 1437.101
+          "node": "FRIEIRA 220",
+          "community": "Galicia",
+          "reserved_mw": 57.6667
         },
         {
-          "node": "ZUMARRAGA 220",
-          "community": "País Vasco",
-          "reserved_mw": 441.6
-        },
-        {
-          "node": "ZUZONES 400",
+          "node": "RICOBAYO 220",
           "community": "Castilla y León",
-          "reserved_mw": 1051.2
+          "reserved_mw": 52.961376
+        },
+        {
+          "node": "SANTA MARINA 220",
+          "community": "Castilla y León",
+          "reserved_mw": 50.45
+        },
+        {
+          "node": "CAPARACENA 400",
+          "community": "Andalucía",
+          "reserved_mw": 26.6706
+        },
+        {
+          "node": "ABRERA 220",
+          "community": "Cataluña",
+          "reserved_mw": 15.104
+        },
+        {
+          "node": "ALBATARREC 220",
+          "community": "Cataluña",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ANCHUELO 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "AYORA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "BENADRESA 220",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "CAMPOS 400",
+          "community": "Región de Murcia",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "CASAQUEMADA 220",
+          "community": "Andalucía",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "CISNEROS 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "COMPLUTUM 220",
+          "community": "Comunidad de Madrid",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ELIANA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ESPINARDO 220",
+          "community": "Región de Murcia",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ESQUEDAS 220",
+          "community": "Aragón",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "FAUSITA 220",
+          "community": "Región de Murcia",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "FUENDETODOS 400",
+          "community": "Aragón",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "HERRERA 400",
+          "community": "Castilla y León",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ISONA 220",
+          "community": "Cataluña",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "JUIA 220",
+          "community": "Cataluña",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "LA PINILLA 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "LA PLANA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "MEZQUITA 400",
+          "community": "Aragón",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "PEÑAFLOR 220",
+          "community": "Aragón",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "PEÑARRUBIA 400",
+          "community": "Región de Murcia",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "REQUENA 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "ROMICA 400",
+          "community": "Castilla-La Mancha",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "SABON 220",
+          "community": "Galicia",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "SALLENTE 400",
+          "community": "Cataluña",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "SANTA ELVIRA 220",
+          "community": "Andalucía",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "SAX 400",
+          "community": "Comunidad Valenciana",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "TABERNAS 400",
+          "community": "Andalucía",
+          "reserved_mw": 0.0
+        },
+        {
+          "node": "VALDECARRETAS 400",
+          "community": "Castilla y León",
+          "reserved_mw": 0.0
         }
       ]
     }
