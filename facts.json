@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T14:55+02:00",
-    "pass_no": 77,
+    "updated": "2026-12-15T15:20+02:00",
+    "pass_no": 78,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 389
+    "count": 392
   },
   "facts": [
     {
@@ -5448,6 +5448,48 @@
       "unit": "MW",
       "period": "end of 2025",
       "note": "Fourth largest, from 2,410.7663 MW at the end of 2024.",
+      "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
+      "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-wind-cap-castilla-leon-2025",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Installed wind capacity in Castilla y Leon at the end of 2025",
+      "value": 7835.1195,
+      "unit": "MW",
+      "period": "end of 2025",
+      "note": "CNMC's regional series, wind rows. Unchanged from the end of 2024, when the same file gives 7,086.2195 MW; the two are published values and no growth rate is computed here.",
+      "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
+      "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-wind-cap-aragon-2025",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Installed wind capacity in Aragon at the end of 2025",
+      "value": 5732.945,
+      "unit": "MW",
+      "period": "end of 2025",
+      "note": "Second largest region for wind in CNMC's series, from 5,404.945 MW at the end of 2024.",
+      "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
+      "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "es-wind-cap-clm-2025",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Installed wind capacity in Castilla-La Mancha at the end of 2025",
+      "value": 4977.7242,
+      "unit": "MW",
+      "period": "end of 2025",
+      "note": "Third largest, and unchanged from the end of 2024 in the same file.",
       "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
       "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
       "published": null,
@@ -13232,6 +13274,113 @@
           "mw_2024": 105.2141,
           "mw_2025": 195.8741,
           "mw_2026": 432.5741
+        }
+      ]
+    },
+    {
+      "id": "es-wind-regional",
+      "title": "Spain: installed wind capacity by autonomous community, end of 2024, 2025 and the file's 2026 row",
+      "unit": "MW",
+      "note": "CNMC's own regional series. Sixteen regions carry a wind figure; the two that do not are left out rather than shown as zero. The 2026 row is in the file but the catalogue page states the dataset runs to December 2025, so it is kept as published and not described as a date.",
+      "source_name": "CNMC, Evolución anual de energía eléctrica a partir de fuentes renovables, cogeneración y residuos, energía vendida y potencia instalada por comunidad autónoma (CSV dataset ds_24535_1)",
+      "source_url": "https://catalogodatos.cnmc.es/dataset/ds_24535_1/resource/d5295255-3a6b-49ca-903d-cc51eee84b48/download/ds_24535_1.csv",
+      "checked": "2026-12-15",
+      "points": [
+        {
+          "region": "Andalucía",
+          "mw_2024": 3661.8075,
+          "mw_2025": 3769.4075,
+          "mw_2026": 3783.4075
+        },
+        {
+          "region": "Aragón",
+          "mw_2024": 5404.945,
+          "mw_2025": 5732.945,
+          "mw_2026": 5991.945
+        },
+        {
+          "region": "Asturias, Principado de",
+          "mw_2024": 674.338,
+          "mw_2025": 674.338,
+          "mw_2026": 674.338
+        },
+        {
+          "region": "Balears, Illes",
+          "mw_2024": 19.1063,
+          "mw_2025": 19.1063,
+          "mw_2026": 22.9463
+        },
+        {
+          "region": "Canarias",
+          "mw_2024": 608.195,
+          "mw_2025": 613.145,
+          "mw_2026": 614.045
+        },
+        {
+          "region": "Cantabria",
+          "mw_2024": 35.307,
+          "mw_2025": 35.307,
+          "mw_2026": 35.307
+        },
+        {
+          "region": "Castilla - La Mancha",
+          "mw_2024": 4977.7242,
+          "mw_2025": 4977.7242,
+          "mw_2026": 4977.7242
+        },
+        {
+          "region": "Castilla y León",
+          "mw_2024": 7086.2195,
+          "mw_2025": 7835.1195,
+          "mw_2026": 7835.1195
+        },
+        {
+          "region": "Cataluña",
+          "mw_2024": 1397.15,
+          "mw_2025": 1427.15,
+          "mw_2026": 1475.95
+        },
+        {
+          "region": "Comunitat Valenciana",
+          "mw_2024": 1243.0766,
+          "mw_2025": 1243.0766,
+          "mw_2026": 1243.0766
+        },
+        {
+          "region": "Extremadura",
+          "mw_2024": 88.875,
+          "mw_2025": 98.775,
+          "mw_2026": 98.775
+        },
+        {
+          "region": "Galicia",
+          "mw_2024": 3961.792,
+          "mw_2025": 4057.642,
+          "mw_2026": 4057.642
+        },
+        {
+          "region": "Murcia, Región de",
+          "mw_2024": 263.28,
+          "mw_2025": 263.28,
+          "mw_2026": 263.28
+        },
+        {
+          "region": "Navarra, Comunidad Foral de",
+          "mw_2024": 1486.2468,
+          "mw_2025": 1552.2468,
+          "mw_2026": 1629.3168
+        },
+        {
+          "region": "País Vasco",
+          "mw_2024": 199.375,
+          "mw_2025": 199.375,
+          "mw_2026": 199.375
+        },
+        {
+          "region": "Rioja, La",
+          "mw_2024": 448.18,
+          "mw_2025": 511.98,
+          "mw_2026": 511.98
         }
       ]
     }
