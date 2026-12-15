@@ -276,7 +276,7 @@ it.insert_chart(base + 6, 0, c4)
 
 if len(ser) > 2:
     q = ser[2]["points"]
-    q0 = base + 3
+    q0 = base + 14
     it.write(q0, 0, "Italy: average purchase price by band (EUR/MWh)", f_section)
     for j, h in enumerate(["Month", "F1 peak", "F2 mid", "F3 off-peak"]):
         it.write(q0 + 1, j, h, f_h)
@@ -295,6 +295,7 @@ if len(ser) > 2:
     c7.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
     c7.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     it.insert_chart(q0, 5, c7)
+it.set_h_pagebreaks([base - 2] + ([q0 - 2] if len(ser) > 2 else []))
 
 # ---------------- Borders ----------------
 bd = wb.add_worksheet("Borders"); bd.hide_gridlines(2)
