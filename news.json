@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T10:50+02:00",
-    "pass_no": 69,
+    "updated": "2026-12-15T11:15+02:00",
+    "pass_no": 70,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 45
+    "count": 46
   },
   "news": [
     {
@@ -499,6 +499,17 @@
       "why": "This is a published price for flexibility in Spain, which is exactly what the fourth test needs. It is small money per megawatt next to a capacity payment, and it is falling, so a battery case that leans on demand-response-style ancillary revenue is leaning on a shrinking line. It also shows demand response clearing at 86% of requirement, so the product is not scarce in the way grid access is.",
       "source_name": "Red Electrica, press note, 26 November 2026, on the SRAD auction for the first half of 2027",
       "source_url": "https://www.ree.es/es/nota-de-prensa/2026/11/subasta-srad-asigna-2068-mw-potencia-primer-semestre-2027",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-02-it-sacoi3-financing",
+      "date": "2026-12-02",
+      "country": "IT",
+      "theme": "grid",
+      "what": "The EIB and UniCredit signed 1.05 bn euros of financing with Terna for Sa.Co.I.3, the HVDC link between Tuscany, Corsica and Sardinia that replaces and upgrades Sa.Co.I.2: 700 million from the EIB over 22 years and 350 million from UniCredit, alongside 200 million of non-repayable PNRR-REPowerEU funding. The link carries up to 400 MW over about 120 km of submarine cable with two converter stations in Italy, and works are underway.",
+      "why": "Sardinia is where Italy's connection queue is largest and where the storage auctions cleared highest, and this is the cable that decides how much of that can leave the island. It also shows where the state's money goes: a Project of Common Interest financed at European level, not a merchant cable. At 400 MW it is a modest valve next to the island's 449,255 MW of unauthorised requests, which is the second answer again in Italian form.",
+      "source_name": "Terna, press release, 2 December 2026, on the EIB and UniCredit financing for Sa.Co.I.3",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/bei-unicredit-finanziamento-sacoi3",
       "checked": "2026-12-15"
     }
   ]
