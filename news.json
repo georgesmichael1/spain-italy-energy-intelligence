@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T04:50+02:00",
-    "pass_no": 57,
+    "updated": "2026-12-15T05:50+02:00",
+    "pass_no": 59,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 40
+    "count": 41
   },
   "news": [
     {
@@ -444,6 +444,17 @@
       "why": "This is the Spanish side of the same question the Italian microzone map answers: where access is contested and where it is free. The shape is different from Italy's, with 371 nodes already under an auction resolution and only 41 with capacity free for ordinary applications, which is a queue expressed as a map rather than a total. It is also the last such report before the Horizonte 2030 approval voided the node capacities on 20 November, so it is the closing snapshot of the old plan and the thing the January recalculation will replace.",
       "source_name": "Red Electrica, Aportacion de informacion por el Operador del Sistema segun el RD 1183/2020, 3 November 2026 (base data 27 October 2026), published by MITECO",
       "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-11-03-es-demand-access",
+      "date": "2026-11-03",
+      "country": "ES",
+      "theme": "grid",
+      "what": "The same Red Electrica annex, on the demand side. 350 transmission nodes have capacity available for demand applications under the general criterion at the transmission network, and 391 for demand connecting at the first level of distribution transformation. The largest single node is Guadame 400 in Andalucia with 875 MW, ahead of Montesa 400 in the Comunidad Valenciana at 869 MW and Aldeadavila 220 in Castilla y Leon at 861 MW. Separately, 48 nodes have met the conditions for a demand access auction, notified between August 2024 and December 2025.",
+      "why": "This is the sharpest contrast in the store. On the generation side only 41 nodes had any room left, most of them a few megawatts; on the demand side 350 nodes have room, and the largest single one carries 875 MW. Spain has built its access rules to make room for consumption, data centres above all, while generation capacity is exhausted. For the third question that is the actual competitive field: a developer selling into Spain is selling into a grid that has room for buyers of power, not for more sellers.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
       "checked": "2026-12-14"
     }
   ]
