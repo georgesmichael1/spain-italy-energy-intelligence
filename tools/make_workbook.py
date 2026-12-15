@@ -323,6 +323,22 @@ for p in ser2.get("it-macse-2028-systems", {}).get("points", []):
 au.freeze_panes(5, 0)
 page(au)
 
+# ---------------- Spain access ----------------
+ser3 = {s["id"]: s for s in facts.get("series", [])}
+sa = wb.add_worksheet("Spain access"); sa.hide_gridlines(2)
+sa.write("A1", "Spain: nodes with access capacity free for ordinary applications", f_title)
+sa.write("A2", "MW available for applications to the transmission network by priority order, Red Electrica annex, base data 27 October 2026, before the Horizonte 2030 reset.", f_sub)
+shead = ["Node", "Autonomous community", "MW available (MPE)"]
+swid = [30, 26, 18]
+for c, hh in enumerate(shead): sa.write(4, c, hh, f_h)
+for i, w in enumerate(swid): sa.set_column(i, i, w)
+rr = 5
+for p in ser3.get("es-access-free-nodes", {}).get("points", []):
+    sa.write(rr, 0, p["node"], f_txt); sa.write(rr, 1, p["community"], f_txt)
+    sa.write_number(rr, 2, p["mpe_mw"], f_num); rr += 1
+sa.freeze_panes(5, 0)
+page(sa)
+
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
