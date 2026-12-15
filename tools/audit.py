@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Integrity checks for the store. Run from the repo root: python3 tools/audit.py
+
+Checks, in order:
+  1. duplicate ids in facts, news and borders
+  2. every fact and news row has a source_name, source_url and checked date
+  3. numeric values sit inside a plausible range for their unit
+  4. series are well formed: every point has the same keys, and any period series has unique periods
+  5. borders carry an id and a source
+
+Exit code is 1 if anything fails, so it can gate a commit.
+"""
+import json
+import sys
+from collections import Counter
+
+FAIL = []
+
+
+def load(name):
+    with open(name, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def check(cond, message):
+    if not cond:
+        FAIL.append(message)
+
+
+def main():
+    facts_doc = load("facts.json")
+    news_doc = load("news.json")
+    borders_doc = load("interconnectors.json")
+    facts = facts_doc["facts"]
+    series = facts_doc.get("series", [])
+    news = news_doc["news"]
+    borders = borders_doc["interconnectors"]
+
+    for name, rows in (("facts", facts), ("news", news), ("borders", borders)):
+        dups = [k for k, v in Counter(r.get("id") for r in rows).items() if v > 1]
+        check(not dups, "%s: duplicate ids %s" % (name, dups))
+
+    for row in facts + news:
+        for field in ("source_name", "source_url", "checked"):
+            check(row.get(field), "%s: missing %s" % (row.get("id"), field))
+    for row in borders:
+        for field in ("id", "route", "source_url", "checked"):
+            check(row.get(field), "border %s: missing %s" % (row.get("route"), field))
+
+    # Ranges are deliberately wide: this catches a unit mix-up or a stray digit,
+    # not economic plausibility. MW covers national queue aggregates, and EUR/MWh
+    # covers capital costs per MWh of storage as well as market prices.
+    ranges = {"MW": (0, 600000), "GWh": (-50000, 400000), "MWh": (-1e9, 5e8),
+              "EUR/MWh": (-500, 500000), "%": (-100, 100)}
+    for row in facts:
+        value, unit = row.get("value"), row.get("unit")
+        if isinstance(value, (int, float)) and unit in ranges:
+            low, high = ranges[unit]
+            check(low <= value <= high,
+                  "%s: %s %s outside %s..%s" % (row["id"], value, unit, low, high))
+
+    for s in series:
+        points = s.get("points") or []
+        check(bool(points), "series %s: no points" % s.get("id"))
+        if not points:
+            continue
+        keys = {tuple(sorted(p)) for p in points}
+        check(len(keys) == 1, "series %s: points have differing keys" % s.get("id"))
+        if "period" in points[0]:
+            dups = [k for k, v in Counter(p["period"] for p in points).items() if v > 1]
+            check(not dups, "series %s: duplicate periods %s" % (s.get("id"), dups))
+
+    print("facts %d, series %d, news %d, borders %d"
+          % (len(facts), len(series), len(news), len(borders)))
+    if FAIL:
+        print("\n%d problem(s):" % len(FAIL))
+        for f in FAIL:
+            print(" -", f)
+        return 1
+    print("all checks passed")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
