@@ -163,7 +163,7 @@ c2.add_series({"categories": ["Spain", base + 6, 0, base + 7, 0], "values": ["Sp
 c2.set_title({"name": "PPA price, Q3 2026 (EUR/MWh, P25)", "name_font": {"size": 10}})
 c2.set_legend({"none": True}); c2.set_size({"width": 400, "height": 240})
 c2.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
-es.insert_chart(base + 6, 0, c2)
+es.insert_chart(base, 4, c2)
 
 
 # series: Spain monthly net balance by border
@@ -171,6 +171,7 @@ ser = facts.get("series", [])
 if ser:
     pts = ser[0]["points"]
     s0 = base + 24
+    es.set_h_pagebreaks([s0 - 2])
     es.write(s0, 0, "Spain: monthly net balance by border (GWh, negative is net export)", f_section)
     es.write(s0 + 1, 0, "Month", f_h); es.write(s0 + 1, 1, "Net balance", f_h)
     for i, p in enumerate(pts):
@@ -200,6 +201,42 @@ if len(ser) > 1:
     c6.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
     c6.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     es.insert_chart(p0, 3, c6)
+
+    nx = next((x for x in ser if x.get("id") == "es-2026-net-exchange-monthly"), None)
+    if nx:
+        n0 = p0 + len(pr) + 6
+        es.set_h_pagebreaks([s0 - 2, p0 - 2, n0 - 2])
+        es.write(n0, 0, "Spain: net international exchange, 2026 (GWh, negative is net export)", f_section)
+        es.write(n0 + 1, 0, "Month", f_h); es.write(n0 + 1, 1, "Net balance", f_h)
+        for i, p in enumerate(nx["points"]):
+            es.write(n0 + 2 + i, 0, p["period"], f_txt); es.write_number(n0 + 2 + i, 1, p["v"], f_num)
+        c8 = wb.add_chart({"type": "column"})
+        c8.add_series({"name": "Net balance", "categories": ["Spain", n0 + 2, 0, n0 + 1 + len(nx["points"]), 0],
+                       "values": ["Spain", n0 + 2, 1, n0 + 1 + len(nx["points"]), 1], "fill": {"color": ES}})
+        c8.set_title({"name": "Spain: net international exchange 2026, GWh", "name_font": {"size": 10}})
+        c8.set_legend({"none": True}); c8.set_size({"width": 820, "height": 300})
+        c8.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+        es.insert_chart(n0, 3, c8)
+        dm = next((x for x in ser if x.get("id") == "es-monthly-demand-2025-2026"), None)
+        if dm:
+            d0 = n0 + len(nx["points"]) + 6
+            es.write(d0, 0, "Spain: monthly demand, 2026 against 2025 (GWh)", f_section)
+            for j, h in enumerate(["Month", "2026", "2025"]):
+                es.write(d0 + 1, j, h, f_h)
+            for i, p in enumerate(dm["points"]):
+                es.write(d0 + 2 + i, 0, p["period"], f_txt)
+                es.write_number(d0 + 2 + i, 1, p["d2026"], f_num)
+                es.write_number(d0 + 2 + i, 2, p["d2025"], f_num)
+            c9 = wb.add_chart({"type": "column"})
+            for j, (lab, col) in enumerate([("2026", ES2), ("2025", "#8A5A44")], start=1):
+                c9.add_series({"name": lab, "categories": ["Spain", d0 + 2, 0, d0 + 1 + len(dm["points"]), 0],
+                               "values": ["Spain", d0 + 2, j, d0 + 1 + len(dm["points"]), j], "fill": {"color": col}})
+            c9.set_title({"name": "Spain: monthly demand, 2026 against 2025 (GWh)", "name_font": {"size": 10}})
+            c9.set_size({"width": 820, "height": 300}); c9.set_legend({"position": "bottom"})
+            c9.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
+            c9.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+            es.insert_chart(d0, 3, c9)
+            es.set_h_pagebreaks([s0 - 2, p0 - 2, n0 - 2, d0 - 2])
 
 # ---------------- Italy ----------------
 it = wb.add_worksheet("Italy"); it.hide_gridlines(2)
