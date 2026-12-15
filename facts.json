@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T17:20+02:00",
-    "pass_no": 82,
+    "updated": "2026-12-15T18:20+02:00",
+    "pass_no": 85,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 408
+    "count": 412
   },
   "facts": [
     {
@@ -5716,6 +5716,62 @@
       "note": "Red Electrica's own consumo de bombeo row, published negative. Stored beside the generation row as published; no cycle efficiency is computed from the two.",
       "source_name": "Red Electrica de Espana, balance electrico (apidatos balance-electrico endpoint), national system, provisional data",
       "source_url": "https://www.ree.es/es/datos/balance/balance-electrico",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ntc-north-winter-import-2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Net transfer capacity into Italy across the northern border at winter peak, 2026",
+      "value": 10495,
+      "unit": "MW",
+      "period": "2026",
+      "note": "Sum of the six northern borders as Terna publishes them by border (France 4,485 MW, Switzerland 4,572, Austria 685, Slovenia 753, Greece 500, Montenegro 600). Terna's own aggregate for the northern border, not a figure assembled here.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ntc-north-winter-export-2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Net transfer capacity out of Italy across the northern border at winter peak, 2026",
+      "value": 4685,
+      "unit": "MW",
+      "period": "2026",
+      "note": "Terna's own northern-border export aggregate at winter peak: France 1,995 MW, Switzerland 1,810, Austria 220, Slovenia 660, Greece 500, Montenegro 600.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ntc-north-summer-import-2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Net transfer capacity into Italy across the northern border at summer peak, 2026",
+      "value": 8965,
+      "unit": "MW",
+      "period": "2026",
+      "note": "Terna's own northern-border import aggregate at summer peak, 1,530 MW below the winter figure. The valve into Italy is smallest in the months a southern generator would most want to sell into it.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "published": null,
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-ntc-north-summer-export-2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Net transfer capacity out of Italy across the northern border at summer peak, 2026",
+      "value": 4130,
+      "unit": "MW",
+      "period": "2026",
+      "note": "Terna's own northern-border export aggregate at summer peak, against 4,685 MW at winter peak.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
       "published": null,
       "checked": "2026-12-15"
     }
