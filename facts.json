@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T04:50+02:00",
-    "pass_no": 57,
+    "updated": "2026-12-15T05:20+02:00",
+    "pass_no": 58,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
     "count": 256
   },
@@ -7065,6 +7065,222 @@
           "mwh": 295,
           "mw_min": -39.663,
           "mw_max": 40.634
+        }
+      ]
+    },
+    {
+      "id": "es-access-free-nodes",
+      "title": "Spain: transmission nodes with access capacity free for ordinary applications (MW, MPE)",
+      "unit": "MW",
+      "note": "Every node in Red Electrica's annex where the capacity available for applications to the transmission network by priority order is above zero, taken from the column MPE RdT [MW]. 41 nodes, which is the count the report itself states. Sorted here by available MW, largest first; the annex lists them alphabetically. Base data 27 October 2026, before the Horizonte 2030 approval voided the node capacities, so this is the old plan's picture.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheet Ficha Capacidades Generacion (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "node": "QUEREÑO 220",
+          "community": "Galicia",
+          "mpe_mw": 86.0
+        },
+        {
+          "node": "CONSO 220",
+          "community": "Galicia",
+          "mpe_mw": 81.0
+        },
+        {
+          "node": "PEÑADRADA 220",
+          "community": "Castilla y León",
+          "mpe_mw": 81.0
+        },
+        {
+          "node": "SON ORLANDIS 66",
+          "community": "Islas Baleares",
+          "mpe_mw": 79.0
+        },
+        {
+          "node": "PRADA 220",
+          "community": "Galicia",
+          "mpe_mw": 75.0
+        },
+        {
+          "node": "BARRUNDIA 220",
+          "community": "País Vasco",
+          "mpe_mw": 63.0
+        },
+        {
+          "node": "ELGEA 220",
+          "community": "País Vasco",
+          "mpe_mw": 63.0
+        },
+        {
+          "node": "ALVARADO 220",
+          "community": "Extremadura",
+          "mpe_mw": 57.0
+        },
+        {
+          "node": "VAGUADAS 220",
+          "community": "Extremadura",
+          "mpe_mw": 57.0
+        },
+        {
+          "node": "TAJO ENCANTADA 220",
+          "community": "Andalucía",
+          "mpe_mw": 52.0
+        },
+        {
+          "node": "VILLIMAR 220",
+          "community": "Castilla y León",
+          "mpe_mw": 46.0
+        },
+        {
+          "node": "DIQUE DEL ESTE 66",
+          "community": "Canarias",
+          "mpe_mw": 44.0
+        },
+        {
+          "node": "LA PEREDA 220",
+          "community": "Principado de Asturias",
+          "mpe_mw": 41.0
+        },
+        {
+          "node": "BELLICENS 220",
+          "community": "Cataluña",
+          "mpe_mw": 40.0
+        },
+        {
+          "node": "PENEDES 220",
+          "community": "Cataluña",
+          "mpe_mw": 40.0
+        },
+        {
+          "node": "PUIGPELAT 220",
+          "community": "Cataluña",
+          "mpe_mw": 40.0
+        },
+        {
+          "node": "RUBIO 220",
+          "community": "Cataluña",
+          "mpe_mw": 39.0
+        },
+        {
+          "node": "JINAMAR 66",
+          "community": "Canarias",
+          "mpe_mw": 34.0
+        },
+        {
+          "node": "BELESAR 220",
+          "community": "Galicia",
+          "mpe_mw": 26.0
+        },
+        {
+          "node": "ONDINAS 220",
+          "community": "Castilla y León",
+          "mpe_mw": 20.0
+        },
+        {
+          "node": "MEZQUITA 220",
+          "community": "Aragón",
+          "mpe_mw": 17.0
+        },
+        {
+          "node": "SANTA MARIA 66",
+          "community": "Islas Baleares",
+          "mpe_mw": 16.0
+        },
+        {
+          "node": "CARTUJOS 220",
+          "community": "Aragón",
+          "mpe_mw": 14.0
+        },
+        {
+          "node": "S.AGUSTIN 220",
+          "community": "Galicia",
+          "mpe_mw": 14.0
+        },
+        {
+          "node": "ALCOCERO DE MOLA 220",
+          "community": "Castilla y León",
+          "mpe_mw": 10.0
+        },
+        {
+          "node": "GUIA 66",
+          "community": "Canarias",
+          "mpe_mw": 9.0
+        },
+        {
+          "node": "SAN ISIDRO 66",
+          "community": "Canarias",
+          "mpe_mw": 9.0
+        },
+        {
+          "node": "CALA BLAVA 66",
+          "community": "Islas Baleares",
+          "mpe_mw": 8.0
+        },
+        {
+          "node": "FUENCALIENTE 66",
+          "community": "Canarias",
+          "mpe_mw": 8.0
+        },
+        {
+          "node": "VALLITOS 220",
+          "community": "Canarias",
+          "mpe_mw": 8.0
+        },
+        {
+          "node": "BEGUES 400",
+          "community": "Cataluña",
+          "mpe_mw": 7.0
+        },
+        {
+          "node": "CANDELARIA 66",
+          "community": "Canarias",
+          "mpe_mw": 7.0
+        },
+        {
+          "node": "LA TORRECILLA 220",
+          "community": "Comunidad de Madrid",
+          "mpe_mw": 4.0
+        },
+        {
+          "node": "TELDE 66",
+          "community": "Canarias",
+          "mpe_mw": 4.0
+        },
+        {
+          "node": "IBIZA 66",
+          "community": "Islas Baleares",
+          "mpe_mw": 3.0
+        },
+        {
+          "node": "IBIZA 23 66",
+          "community": "Islas Baleares",
+          "mpe_mw": 3.0
+        },
+        {
+          "node": "VALDECONEJOS 220",
+          "community": "Aragón",
+          "mpe_mw": 2.0
+        },
+        {
+          "node": "CA'S TRESORER 220",
+          "community": "Islas Baleares",
+          "mpe_mw": 1.0
+        },
+        {
+          "node": "GRAN TARAJAL 132",
+          "community": "Canarias",
+          "mpe_mw": 1.0
+        },
+        {
+          "node": "LUBIAN 220",
+          "community": "Castilla y León",
+          "mpe_mw": 1.0
+        },
+        {
+          "node": "VALLEJERA 220",
+          "community": "Castilla y León",
+          "mpe_mw": 1.0
         }
       ]
     }
