@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T11:15+02:00",
-    "pass_no": 70,
+    "updated": "2026-12-15T11:45+02:00",
+    "pass_no": 71,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 46
+    "count": 47
   },
   "news": [
     {
@@ -510,6 +510,17 @@
       "why": "Sardinia is where Italy's connection queue is largest and where the storage auctions cleared highest, and this is the cable that decides how much of that can leave the island. It also shows where the state's money goes: a Project of Common Interest financed at European level, not a merchant cable. At 400 MW it is a modest valve next to the island's 449,255 MW of unauthorised requests, which is the second answer again in Italian form.",
       "source_name": "Terna, press release, 2 December 2026, on the EIB and UniCredit financing for Sa.Co.I.3",
       "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/bei-unicredit-finanziamento-sacoi3",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-14-it-infotovoltaico-launch",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "market",
+      "what": "GSE started publishing InFotovoltaico, a monthly report on the Italian solar fleet broken down by region, size class and economic sector. The first edition, with data at 31 October 2026, puts 2.25 million plants in operation, almost 160,000 more than at the end of 2025 (+8%), and 49.2 GW of installed capacity, up 5.5 GW or 13%. Sicilia and Calabria show the sharpest regional growth at +19%, plants above 1 MW grow 19%, and the services sector almost 20%.",
+      "why": "A monthly, regionally broken-down count of what is actually in the ground is the denominator every Italian development case needs, and until now the store had only Terna's aggregate and GSE's annual figures. It also puts the growth where the queue already is: Sicilia and Calabria fastest, and plants above 1 MW fastest, which is the segment an IPP of this shape competes in.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
       "checked": "2026-12-15"
     }
   ]
