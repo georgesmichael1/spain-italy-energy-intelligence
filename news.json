@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T11:45+02:00",
-    "pass_no": 71,
+    "updated": "2026-12-15T12:15+02:00",
+    "pass_no": 72,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 47
+    "count": 48
   },
   "news": [
     {
@@ -521,6 +521,17 @@
       "why": "A monthly, regionally broken-down count of what is actually in the ground is the denominator every Italian development case needs, and until now the store had only Terna's aggregate and GSE's annual figures. It also puts the growth where the queue already is: Sicilia and Calabria fastest, and plants above 1 MW fastest, which is the segment an IPP of this shape competes in.",
       "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
       "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-11-it-go-auction-base-price",
+      "date": "2026-12-11",
+      "country": "IT",
+      "theme": "market",
+      "what": "For its guarantee of origin auction on 21 December 2026, GSE offered 32,806 electricity certificates and 1,084,944 biomethane certificates, at an auction base price of 0.20 euros per certificate for all four electricity categories, solar included, and 0.40 for the main gas category. Solar accounted for 1,390 of the electricity certificates, all relating to December 2025 production.",
+      "why": "A guarantee of origin is issued per MWh, so the base price puts a ceiling of 20 cents per MWh on that revenue line before the auction even clears. For a development case that is the difference between a rounding error and a revenue stream, and it is worth stating because the certificate is often mentioned as an add-on to a solar project. It is a base price, not a clearing price, and the store says so.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
       "checked": "2026-12-15"
     }
   ]
