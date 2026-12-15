@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T05:20+02:00",
-    "pass_no": 58,
+    "updated": "2026-12-15T05:50+02:00",
+    "pass_no": 59,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 256
+    "count": 260
   },
   "facts": [
     {
@@ -3588,6 +3588,62 @@
       "note": "The report states that of the 408 MW available at the Meirama 220 kV just-transition node, the whole amount was awarded to the winning bidder, leaving no capacity for later applications by priority order.",
       "source_name": "Red Electrica, Aportacion de informacion por el Operador del Sistema segun el RD 1183/2020, 3 November 2026 (base data 27 October 2026), published by MITECO",
       "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026.pdf",
+      "published": "2026-11-03",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-dem-nodes-available-rdt",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Transmission nodes with capacity available for demand applications, general criterion",
+      "value": 350,
+      "unit": "nodes",
+      "period": "base data 27 October 2026",
+      "note": "Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan. Counted from the column for capacity available for applications under the general criterion at the transmission network (CEP, CH).",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "published": "2026-11-03",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-dem-nodes-available-rdd",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Transmission nodes with capacity available for demand applications connecting to distribution",
+      "value": 391,
+      "unit": "nodes",
+      "period": "base data 27 October 2026",
+      "note": "Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan. Same criterion, for demand connecting at the first level of distribution transformation.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "published": "2026-11-03",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-dem-nodes-auction",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Nodes where demand has met the conditions for an access auction",
+      "value": 48,
+      "unit": "nodes",
+      "period": "base data 27 October 2026",
+      "note": "Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan. The annex lists each node with the date it was notified as meeting the conditions, from August 2024 to December 2025.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "published": "2026-11-03",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "es-dem-largest-node",
+      "country": "ES",
+      "theme": "grid",
+      "metric": "Largest capacity available for demand at a single node",
+      "value": 875,
+      "unit": "MW",
+      "period": "Guadame 400, base data 27 October 2026",
+      "note": "Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan. Guadame 400 in Andalucia, then Montesa 400 in the Comunidad Valenciana at 869 MW and Aldeadavila 220 in Castilla y Leon at 861 MW.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
       "published": "2026-11-03",
       "checked": "2026-12-14"
     }
@@ -7281,6 +7337,2018 @@
           "node": "VALLEJERA 220",
           "community": "Castilla y León",
           "mpe_mw": 1.0
+        }
+      ]
+    },
+    {
+      "id": "es-demand-free-nodes",
+      "title": "Spain: nodes with access capacity available for demand (MW, general criterion, transmission)",
+      "unit": "MW",
+      "note": "Every node in Red Electrica's demand sheet where capacity available for applications under the general criterion at the transmission network is above zero. 350 nodes, sorted here by available MW, largest first; the annex is alphabetical. Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "node": "GUADAME 400",
+          "community": "Andalucía",
+          "mw_rdt": 875.0
+        },
+        {
+          "node": "MONTESA 400",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 869.0
+        },
+        {
+          "node": "ALDEADAVILA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 861.0
+        },
+        {
+          "node": "CABRA 400",
+          "community": "Andalucía",
+          "mw_rdt": 852.0
+        },
+        {
+          "node": "CIUDAD RODRIGO 400",
+          "community": "Castilla y León",
+          "mw_rdt": 819.0
+        },
+        {
+          "node": "MESON D.V. 400",
+          "community": "Galicia",
+          "mw_rdt": 809.0
+        },
+        {
+          "node": "CARMONA 400",
+          "community": "Andalucía",
+          "mw_rdt": 796.0
+        },
+        {
+          "node": "TORREMENDO 400",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 781.0
+        },
+        {
+          "node": "FUENTE DE CANTOS 400",
+          "community": "Extremadura",
+          "mw_rdt": 774.0
+        },
+        {
+          "node": "DON ALVARO 400",
+          "community": "Extremadura",
+          "mw_rdt": 758.0
+        },
+        {
+          "node": "BEARIZ 400",
+          "community": "Galicia",
+          "mw_rdt": 756.0
+        },
+        {
+          "node": "ABANILLA 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 753.0
+        },
+        {
+          "node": "CARTELLE 220",
+          "community": "Galicia",
+          "mw_rdt": 733.0
+        },
+        {
+          "node": "VIANA 400",
+          "community": "Galicia",
+          "mw_rdt": 723.0
+        },
+        {
+          "node": "VILLANUEVA DEL REY 400",
+          "community": "Andalucía",
+          "mw_rdt": 712.0
+        },
+        {
+          "node": "CARTELLE 400",
+          "community": "Galicia",
+          "mw_rdt": 700.0
+        },
+        {
+          "node": "ASOMADA 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 684.0
+        },
+        {
+          "node": "CARMONA 220",
+          "community": "Andalucía",
+          "mw_rdt": 670.0
+        },
+        {
+          "node": "AZPEITIA 400",
+          "community": "País Vasco",
+          "mw_rdt": 643.0
+        },
+        {
+          "node": "LOMBA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 639.0
+        },
+        {
+          "node": "PENAGOS 400",
+          "community": "Cantabria",
+          "mw_rdt": 633.0
+        },
+        {
+          "node": "LLERENA 400",
+          "community": "Extremadura",
+          "mw_rdt": 627.0
+        },
+        {
+          "node": "MORERUELA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 611.0
+        },
+        {
+          "node": "COTORROS 400",
+          "community": "Castilla y León",
+          "mw_rdt": 595.0
+        },
+        {
+          "node": "ARBILLERA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 574.0
+        },
+        {
+          "node": "PUENTE BIBEY 220",
+          "community": "Galicia",
+          "mw_rdt": 571.0
+        },
+        {
+          "node": "PUENTELARRA 220",
+          "community": "País Vasco",
+          "mw_rdt": 553.0
+        },
+        {
+          "node": "HINOJOSA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 552.0
+        },
+        {
+          "node": "VITORIA 400",
+          "community": "País Vasco",
+          "mw_rdt": 548.0
+        },
+        {
+          "node": "GODELLETA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 546.0
+        },
+        {
+          "node": "EL PALO 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 542.0
+        },
+        {
+          "node": "ALMADEN 400",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 540.0
+        },
+        {
+          "node": "ANTAS 400",
+          "community": "Andalucía",
+          "mw_rdt": 525.0
+        },
+        {
+          "node": "SILLEDA 400",
+          "community": "Galicia",
+          "mw_rdt": 520.0
+        },
+        {
+          "node": "IZNALLOZ 400",
+          "community": "Andalucía",
+          "mw_rdt": 507.0
+        },
+        {
+          "node": "CAÑAVERAL 400",
+          "community": "Extremadura",
+          "mw_rdt": 506.0
+        },
+        {
+          "node": "ZUZONES 400",
+          "community": "Castilla y León",
+          "mw_rdt": 497.0
+        },
+        {
+          "node": "HERNANI 400",
+          "community": "País Vasco",
+          "mw_rdt": 483.0
+        },
+        {
+          "node": "FONTEFRIA 220",
+          "community": "Galicia",
+          "mw_rdt": 475.0
+        },
+        {
+          "node": "BUNIEL 400",
+          "community": "Castilla y León",
+          "mw_rdt": 466.0
+        },
+        {
+          "node": "ABEGONDO 400",
+          "community": "Galicia",
+          "mw_rdt": 465.0
+        },
+        {
+          "node": "CAMPOS 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 450.0
+        },
+        {
+          "node": "ALMARAZ CN 220",
+          "community": "Extremadura",
+          "mw_rdt": 437.0
+        },
+        {
+          "node": "FUENTEBUREBA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 434.0
+        },
+        {
+          "node": "BARATARIA 400",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 433.0
+        },
+        {
+          "node": "ARCHIDONA 400",
+          "community": "Andalucía",
+          "mw_rdt": 431.0
+        },
+        {
+          "node": "CARTAMA 400",
+          "community": "Andalucía",
+          "mw_rdt": 426.0
+        },
+        {
+          "node": "AGUAYO 220",
+          "community": "Cantabria",
+          "mw_rdt": 423.0
+        },
+        {
+          "node": "TABARA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 423.0
+        },
+        {
+          "node": "GUILLENA 400",
+          "community": "Andalucía",
+          "mw_rdt": 417.0
+        },
+        {
+          "node": "NUEVA ESCOMBRERAS 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 411.0
+        },
+        {
+          "node": "SAN ESTEBAN 220",
+          "community": "Galicia",
+          "mw_rdt": 407.0
+        },
+        {
+          "node": "BRAZATORTAS 400",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 403.0
+        },
+        {
+          "node": "PUEBLA DE GUZMAN 400",
+          "community": "Andalucía",
+          "mw_rdt": 402.0
+        },
+        {
+          "node": "NUEVA ESCOMBRERAS (NUEVA ESCOMBRERAS B) 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 391.0
+        },
+        {
+          "node": "CAPARACENA 400",
+          "community": "Andalucía",
+          "mw_rdt": 383.0
+        },
+        {
+          "node": "MANZANARES 400",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 364.0
+        },
+        {
+          "node": "SAN SERVAN 220",
+          "community": "Extremadura",
+          "mw_rdt": 339.0
+        },
+        {
+          "node": "AMOREBIETA 400",
+          "community": "País Vasco",
+          "mw_rdt": 334.0
+        },
+        {
+          "node": "PAZOS DE BORBEN 220",
+          "community": "Galicia",
+          "mw_rdt": 325.0
+        },
+        {
+          "node": "COSCURITA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 322.0
+        },
+        {
+          "node": "SANTA MARIA DE GRADO 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 322.0
+        },
+        {
+          "node": "SOTO DE RIBERA 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 322.0
+        },
+        {
+          "node": "SANTA ENGRACIA 220",
+          "community": "La Rioja",
+          "mw_rdt": 320.0
+        },
+        {
+          "node": "XOVE 400",
+          "community": "Galicia",
+          "mw_rdt": 318.0
+        },
+        {
+          "node": "LUDRIO 400",
+          "community": "Galicia",
+          "mw_rdt": 317.0
+        },
+        {
+          "node": "TRIVES 400",
+          "community": "Galicia",
+          "mw_rdt": 314.0
+        },
+        {
+          "node": "TRIVES 220",
+          "community": "Galicia",
+          "mw_rdt": 308.0
+        },
+        {
+          "node": "SANTIAGO 220",
+          "community": "Galicia",
+          "mw_rdt": 305.0
+        },
+        {
+          "node": "SAN PEDRO 220",
+          "community": "Galicia",
+          "mw_rdt": 301.0
+        },
+        {
+          "node": "ATIOS 220",
+          "community": "Galicia",
+          "mw_rdt": 291.0
+        },
+        {
+          "node": "FRIEIRA 220",
+          "community": "Galicia",
+          "mw_rdt": 291.0
+        },
+        {
+          "node": "NUEVO VIGO (BATEAS) 220",
+          "community": "Galicia",
+          "mw_rdt": 291.0
+        },
+        {
+          "node": "ILLORA 220",
+          "community": "Andalucía",
+          "mw_rdt": 281.0
+        },
+        {
+          "node": "GATICA 400",
+          "community": "País Vasco",
+          "mw_rdt": 278.0
+        },
+        {
+          "node": "SOLORZANO 400",
+          "community": "Cantabria",
+          "mw_rdt": 278.0
+        },
+        {
+          "node": "SIERO 220",
+          "community": "Principado de Asturias",
+          "mw_rdt": 277.0
+        },
+        {
+          "node": "O INCIO 220",
+          "community": "Galicia",
+          "mw_rdt": 274.0
+        },
+        {
+          "node": "SOBRADELO 220",
+          "community": "Galicia",
+          "mw_rdt": 273.0
+        },
+        {
+          "node": "PUENTES G.R. 400",
+          "community": "Galicia",
+          "mw_rdt": 272.0
+        },
+        {
+          "node": "JUNDIZ 220",
+          "community": "País Vasco",
+          "mw_rdt": 271.0
+        },
+        {
+          "node": "FAUSITA 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 269.0
+        },
+        {
+          "node": "VALPARAISO 220",
+          "community": "Castilla y León",
+          "mw_rdt": 267.0
+        },
+        {
+          "node": "VILLANUEVA DEL REY 220",
+          "community": "Andalucía",
+          "mw_rdt": 263.0
+        },
+        {
+          "node": "ARBILLERA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 261.0
+        },
+        {
+          "node": "BENEJAMA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 257.0
+        },
+        {
+          "node": "BAZA 400",
+          "community": "Andalucía",
+          "mw_rdt": 256.0
+        },
+        {
+          "node": "LITORAL 400",
+          "community": "Andalucía",
+          "mw_rdt": 255.0
+        },
+        {
+          "node": "PONT DE SUERT 220",
+          "community": "Cataluña",
+          "mw_rdt": 255.0
+        },
+        {
+          "node": "VIRTUS 400",
+          "community": "Castilla y León",
+          "mw_rdt": 255.0
+        },
+        {
+          "node": "OLIVARES 220",
+          "community": "Andalucía",
+          "mw_rdt": 250.0
+        },
+        {
+          "node": "SANTURCE 400",
+          "community": "País Vasco",
+          "mw_rdt": 250.0
+        },
+        {
+          "node": "TIBO 220",
+          "community": "Galicia",
+          "mw_rdt": 250.0
+        },
+        {
+          "node": "APARECIDA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 245.0
+        },
+        {
+          "node": "MORA 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 245.0
+        },
+        {
+          "node": "SUIDO 220",
+          "community": "Galicia",
+          "mw_rdt": 240.0
+        },
+        {
+          "node": "BIENVENIDA 400",
+          "community": "Extremadura",
+          "mw_rdt": 239.0
+        },
+        {
+          "node": "BELESAR 220",
+          "community": "Galicia",
+          "mw_rdt": 228.0
+        },
+        {
+          "node": "ORTIGUERO 220",
+          "community": "Principado de Asturias",
+          "mw_rdt": 227.0
+        },
+        {
+          "node": "COMPOSTILLA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 225.0
+        },
+        {
+          "node": "PEÑARRUBIA 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 224.0
+        },
+        {
+          "node": "SAN MIGUEL DE SALINAS 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 224.0
+        },
+        {
+          "node": "PUENTE S.MIGUEL 220",
+          "community": "Cantabria",
+          "mw_rdt": 219.0
+        },
+        {
+          "node": "VELILLA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 219.0
+        },
+        {
+          "node": "POBLA 220",
+          "community": "Cataluña",
+          "mw_rdt": 215.0
+        },
+        {
+          "node": "ONUBA 220",
+          "community": "Andalucía",
+          "mw_rdt": 213.0
+        },
+        {
+          "node": "PIELAGOS 220",
+          "community": "Cantabria",
+          "mw_rdt": 213.0
+        },
+        {
+          "node": "VELLE 220",
+          "community": "Galicia",
+          "mw_rdt": 212.0
+        },
+        {
+          "node": "COSTA DE LA LUZ 220",
+          "community": "Andalucía",
+          "mw_rdt": 211.0
+        },
+        {
+          "node": "BALSICAS 220",
+          "community": "Región de Murcia",
+          "mw_rdt": 207.0
+        },
+        {
+          "node": "BELGIDA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 205.0
+        },
+        {
+          "node": "CEDILLO 400",
+          "community": "Extremadura",
+          "mw_rdt": 203.0
+        },
+        {
+          "node": "VILLALCAMPO 220",
+          "community": "Castilla y León",
+          "mw_rdt": 197.0
+        },
+        {
+          "node": "GUADAME 220",
+          "community": "Andalucía",
+          "mw_rdt": 196.0
+        },
+        {
+          "node": "TALAVERA 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 191.0
+        },
+        {
+          "node": "HERRERA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 190.0
+        },
+        {
+          "node": "EL EMPERADOR 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 186.0
+        },
+        {
+          "node": "FARGUE 220",
+          "community": "Andalucía",
+          "mw_rdt": 184.0
+        },
+        {
+          "node": "EL PALMAR 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 183.0
+        },
+        {
+          "node": "TABERNAS 220",
+          "community": "Andalucía",
+          "mw_rdt": 182.0
+        },
+        {
+          "node": "ARCOS DE LA FRONTERA 400",
+          "community": "Andalucía",
+          "mw_rdt": 178.0
+        },
+        {
+          "node": "CAMPANARIO 400",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 178.0
+        },
+        {
+          "node": "RODA DE ANDALUCIA 400",
+          "community": "Andalucía",
+          "mw_rdt": 178.0
+        },
+        {
+          "node": "PARQUE EOLICO DO SIL 220",
+          "community": "Galicia",
+          "mw_rdt": 176.0
+        },
+        {
+          "node": "FERIA DE MUESTRAS 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 175.0
+        },
+        {
+          "node": "DON RODRIGO 400",
+          "community": "Andalucía",
+          "mw_rdt": 174.0
+        },
+        {
+          "node": "LAS ARROYADAS 220",
+          "community": "Castilla y León",
+          "mw_rdt": 173.0
+        },
+        {
+          "node": "SAN CAYETANO 220",
+          "community": "Galicia",
+          "mw_rdt": 173.0
+        },
+        {
+          "node": "VILLAMECA 400",
+          "community": "Castilla y León",
+          "mw_rdt": 173.0
+        },
+        {
+          "node": "MONTOUTO 220",
+          "community": "Galicia",
+          "mw_rdt": 169.0
+        },
+        {
+          "node": "SALAS 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 168.0
+        },
+        {
+          "node": "BENAHADUX 220",
+          "community": "Andalucía",
+          "mw_rdt": 164.0
+        },
+        {
+          "node": "CASTRELO 220",
+          "community": "Galicia",
+          "mw_rdt": 162.0
+        },
+        {
+          "node": "NOVELDA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 155.0
+        },
+        {
+          "node": "PRADA 220",
+          "community": "Galicia",
+          "mw_rdt": 151.0
+        },
+        {
+          "node": "PUEBLA DE SANABRIA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 151.0
+        },
+        {
+          "node": "S.AGUSTIN 220",
+          "community": "Galicia",
+          "mw_rdt": 151.0
+        },
+        {
+          "node": "ALVARADO 220",
+          "community": "Extremadura",
+          "mw_rdt": 146.0
+        },
+        {
+          "node": "BROVALES 220",
+          "community": "Extremadura",
+          "mw_rdt": 146.0
+        },
+        {
+          "node": "PORTODEMOUROS 220",
+          "community": "Galicia",
+          "mw_rdt": 142.0
+        },
+        {
+          "node": "PESOZ 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 138.0
+        },
+        {
+          "node": "TORREVIEJA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 138.0
+        },
+        {
+          "node": "BRAZATORTAS 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 136.0
+        },
+        {
+          "node": "DON RODRIGO (DON RODRIGO B) 220",
+          "community": "Andalucía",
+          "mw_rdt": 136.0
+        },
+        {
+          "node": "PUERTOLLANO 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 136.0
+        },
+        {
+          "node": "ABEGONDO 220",
+          "community": "Galicia",
+          "mw_rdt": 135.0
+        },
+        {
+          "node": "SAN MIGUEL DE SALINAS (SAN MIGUEL DE SALINAS B) 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 133.0
+        },
+        {
+          "node": "TABERNAS 400",
+          "community": "Andalucía",
+          "mw_rdt": 133.0
+        },
+        {
+          "node": "CHANTADA 220",
+          "community": "Galicia",
+          "mw_rdt": 132.0
+        },
+        {
+          "node": "GAROÑA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 131.0
+        },
+        {
+          "node": "VIMIANZO 220",
+          "community": "Galicia",
+          "mw_rdt": 131.0
+        },
+        {
+          "node": "ALARCOS 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 130.0
+        },
+        {
+          "node": "AMOEIRO 220",
+          "community": "Galicia",
+          "mw_rdt": 128.0
+        },
+        {
+          "node": "EL ZUMAJO 220",
+          "community": "Andalucía",
+          "mw_rdt": 126.0
+        },
+        {
+          "node": "ATARFE 220",
+          "community": "Andalucía",
+          "mw_rdt": 124.0
+        },
+        {
+          "node": "TAJO ENCANTADA 400",
+          "community": "Andalucía",
+          "mw_rdt": 120.0
+        },
+        {
+          "node": "SAUCELLE 220",
+          "community": "Castilla y León",
+          "mw_rdt": 117.0
+        },
+        {
+          "node": "CHUCENA 220",
+          "community": "Andalucía",
+          "mw_rdt": 116.0
+        },
+        {
+          "node": "ROCIO 220",
+          "community": "Andalucía",
+          "mw_rdt": 116.0
+        },
+        {
+          "node": "ALMAZAN 400",
+          "community": "Castilla y León",
+          "mw_rdt": 113.0
+        },
+        {
+          "node": "LLUBI 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 113.0
+        },
+        {
+          "node": "BARRUNDIA 220",
+          "community": "País Vasco",
+          "mw_rdt": 110.0
+        },
+        {
+          "node": "TOTANA 400",
+          "community": "Región de Murcia",
+          "mw_rdt": 110.0
+        },
+        {
+          "node": "ALI 220",
+          "community": "País Vasco",
+          "mw_rdt": 109.0
+        },
+        {
+          "node": "GAMARRA 220",
+          "community": "País Vasco",
+          "mw_rdt": 109.0
+        },
+        {
+          "node": "MERCEDES BENZ 220",
+          "community": "País Vasco",
+          "mw_rdt": 109.0
+        },
+        {
+          "node": "VITORIA 220",
+          "community": "País Vasco",
+          "mw_rdt": 109.0
+        },
+        {
+          "node": "TORREJON 220",
+          "community": "Extremadura",
+          "mw_rdt": 108.0
+        },
+        {
+          "node": "BOIMENTE 400",
+          "community": "Galicia",
+          "mw_rdt": 107.0
+        },
+        {
+          "node": "FONTEFRIA 400",
+          "community": "Galicia",
+          "mw_rdt": 107.0
+        },
+        {
+          "node": "LOURIZAN 220",
+          "community": "Galicia",
+          "mw_rdt": 106.0
+        },
+        {
+          "node": "CALERA Y CHOZAS 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 105.0
+        },
+        {
+          "node": "VILLARINO 220",
+          "community": "Castilla y León",
+          "mw_rdt": 104.0
+        },
+        {
+          "node": "ELCOGAS 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 103.0
+        },
+        {
+          "node": "JORDANA 220",
+          "community": "Andalucía",
+          "mw_rdt": 102.0
+        },
+        {
+          "node": "TOMEZA 220",
+          "community": "Galicia",
+          "mw_rdt": 102.0
+        },
+        {
+          "node": "SON ORLANDIS 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 100.0
+        },
+        {
+          "node": "RICOBAYO 220",
+          "community": "Castilla y León",
+          "mw_rdt": 99.0
+        },
+        {
+          "node": "ZARZON 400",
+          "community": "Extremadura",
+          "mw_rdt": 98.0
+        },
+        {
+          "node": "CA'S TRESORER 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 97.0
+        },
+        {
+          "node": "EL SEQUERO 220",
+          "community": "La Rioja",
+          "mw_rdt": 97.0
+        },
+        {
+          "node": "SON ORLANDIS 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 97.0
+        },
+        {
+          "node": "SANTA MARINA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 90.0
+        },
+        {
+          "node": "MORALETS 220",
+          "community": "Aragón",
+          "mw_rdt": 87.0
+        },
+        {
+          "node": "MATAPORQUERA 220",
+          "community": "Cantabria",
+          "mw_rdt": 86.0
+        },
+        {
+          "node": "QUEREÑO 220",
+          "community": "Galicia",
+          "mw_rdt": 86.0
+        },
+        {
+          "node": "RONDA 400",
+          "community": "Andalucía",
+          "mw_rdt": 85.0
+        },
+        {
+          "node": "EBORA 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 84.0
+        },
+        {
+          "node": "PEÑADRADA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 81.0
+        },
+        {
+          "node": "SOLORZANO 220",
+          "community": "Cantabria",
+          "mw_rdt": 81.0
+        },
+        {
+          "node": "JORDANA 400",
+          "community": "Andalucía",
+          "mw_rdt": 80.0
+        },
+        {
+          "node": "MAZARICOS 220",
+          "community": "Galicia",
+          "mw_rdt": 78.0
+        },
+        {
+          "node": "VAGUADAS 220",
+          "community": "Extremadura",
+          "mw_rdt": 78.0
+        },
+        {
+          "node": "ANOIA 220",
+          "community": "Cataluña",
+          "mw_rdt": 76.0
+        },
+        {
+          "node": "CICERO 220",
+          "community": "Cantabria",
+          "mw_rdt": 74.0
+        },
+        {
+          "node": "LA PEREDA 220",
+          "community": "Principado de Asturias",
+          "mw_rdt": 73.0
+        },
+        {
+          "node": "TELLEDO 220",
+          "community": "Principado de Asturias",
+          "mw_rdt": 73.0
+        },
+        {
+          "node": "VILLABLINO 220",
+          "community": "Castilla y León",
+          "mw_rdt": 73.0
+        },
+        {
+          "node": "VILLALBILLA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 72.0
+        },
+        {
+          "node": "CORNATEL 220",
+          "community": "Galicia",
+          "mw_rdt": 70.0
+        },
+        {
+          "node": "ALBAL 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 69.0
+        },
+        {
+          "node": "SIDEGASA 220",
+          "community": "Galicia",
+          "mw_rdt": 69.0
+        },
+        {
+          "node": "MEDINACELI 400",
+          "community": "Castilla y León",
+          "mw_rdt": 64.0
+        },
+        {
+          "node": "CAMPOAMOR 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 61.0
+        },
+        {
+          "node": "HOYA MORENA 220",
+          "community": "Región de Murcia",
+          "mw_rdt": 61.0
+        },
+        {
+          "node": "MARRATXI (MARRATXI B) 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 60.0
+        },
+        {
+          "node": "TORRIJOS 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 59.0
+        },
+        {
+          "node": "ALDAIA 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 58.0
+        },
+        {
+          "node": "CAPARACENA 220",
+          "community": "Andalucía",
+          "mw_rdt": 58.0
+        },
+        {
+          "node": "QUART DE POBLET 220",
+          "community": "Comunidad Valenciana",
+          "mw_rdt": 58.0
+        },
+        {
+          "node": "LLUBI 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 56.0
+        },
+        {
+          "node": "SAN PEDRO DEL PINATAR 220",
+          "community": "Región de Murcia",
+          "mw_rdt": 56.0
+        },
+        {
+          "node": "QUEL 220",
+          "community": "La Rioja",
+          "mw_rdt": 55.0
+        },
+        {
+          "node": "CILLAMAYOR 220",
+          "community": "Castilla y León",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "COLISEO 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "PUERTO DE PALMA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "SON MOIX 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "SON PARDO 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "VALLDURGENT 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "VALLITOS 220",
+          "community": "Canarias",
+          "mw_rdt": 53.0
+        },
+        {
+          "node": "ES BESSONS 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 51.0
+        },
+        {
+          "node": "CASAQUEMADA 220",
+          "community": "Andalucía",
+          "mw_rdt": 50.0
+        },
+        {
+          "node": "LA NAVA 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 50.0
+        },
+        {
+          "node": "LOMO MASPALOMAS 66",
+          "community": "Canarias",
+          "mw_rdt": 48.0
+        },
+        {
+          "node": "MONTEARENAS 220",
+          "community": "Castilla y León",
+          "mw_rdt": 47.0
+        },
+        {
+          "node": "VALLITOS 66",
+          "community": "Canarias",
+          "mw_rdt": 46.0
+        },
+        {
+          "node": "VILLIMAR 220",
+          "community": "Castilla y León",
+          "mw_rdt": 46.0
+        },
+        {
+          "node": "IBIZA 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 44.0
+        },
+        {
+          "node": "BARRANCO CALDERINA 66",
+          "community": "Canarias",
+          "mw_rdt": 43.0
+        },
+        {
+          "node": "INCA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 43.0
+        },
+        {
+          "node": "SABINAL 66",
+          "community": "Canarias",
+          "mw_rdt": 43.0
+        },
+        {
+          "node": "SANTA AGUEDA 220",
+          "community": "Canarias",
+          "mw_rdt": 43.0
+        },
+        {
+          "node": "ELGEA 220",
+          "community": "País Vasco",
+          "mw_rdt": 41.0
+        },
+        {
+          "node": "LA JARA 220",
+          "community": "País Vasco",
+          "mw_rdt": 39.0
+        },
+        {
+          "node": "RUBIO 220",
+          "community": "Cataluña",
+          "mw_rdt": 39.0
+        },
+        {
+          "node": "EL CONDADO 220",
+          "community": "Andalucía",
+          "mw_rdt": 38.0
+        },
+        {
+          "node": "LAS ROSAS 66",
+          "community": "Canarias",
+          "mw_rdt": 35.0
+        },
+        {
+          "node": "LOUSAME 220",
+          "community": "Galicia",
+          "mw_rdt": 35.0
+        },
+        {
+          "node": "MARRATXI 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 35.0
+        },
+        {
+          "node": "SA POBLA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 35.0
+        },
+        {
+          "node": "CA'S TRESORER 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 34.0
+        },
+        {
+          "node": "SAN AGUSTIN GC 66",
+          "community": "Canarias",
+          "mw_rdt": 34.0
+        },
+        {
+          "node": "ZAMUDIO 220",
+          "community": "País Vasco",
+          "mw_rdt": 34.0
+        },
+        {
+          "node": "SANTIAGO DE COMPOSTELA 220",
+          "community": "Galicia",
+          "mw_rdt": 33.0
+        },
+        {
+          "node": "CONSO 220",
+          "community": "Galicia",
+          "mw_rdt": 32.0
+        },
+        {
+          "node": "ARUCAS 66",
+          "community": "Canarias",
+          "mw_rdt": 31.0
+        },
+        {
+          "node": "BARRANCO SECO 66",
+          "community": "Canarias",
+          "mw_rdt": 31.0
+        },
+        {
+          "node": "LA PATERNA 66",
+          "community": "Canarias",
+          "mw_rdt": 31.0
+        },
+        {
+          "node": "ONDINAS 220",
+          "community": "Castilla y León",
+          "mw_rdt": 31.0
+        },
+        {
+          "node": "POLIGONO GUIMAR 66",
+          "community": "Canarias",
+          "mw_rdt": 31.0
+        },
+        {
+          "node": "DRAGO 66",
+          "community": "Canarias",
+          "mw_rdt": 30.0
+        },
+        {
+          "node": "GAZULES 220",
+          "community": "Andalucía",
+          "mw_rdt": 30.0
+        },
+        {
+          "node": "JINAMAR 220",
+          "community": "Canarias",
+          "mw_rdt": 29.0
+        },
+        {
+          "node": "JINAMAR 66",
+          "community": "Canarias",
+          "mw_rdt": 29.0
+        },
+        {
+          "node": "SABINAL 220",
+          "community": "Canarias",
+          "mw_rdt": 29.0
+        },
+        {
+          "node": "TACORONTE 66",
+          "community": "Canarias",
+          "mw_rdt": 29.0
+        },
+        {
+          "node": "SOTO DE RIBERA 220",
+          "community": "Principado de Asturias",
+          "mw_rdt": 28.0
+        },
+        {
+          "node": "SAN MATEO 66",
+          "community": "Canarias",
+          "mw_rdt": 27.0
+        },
+        {
+          "node": "ASTILLERO 220",
+          "community": "Cantabria",
+          "mw_rdt": 26.0
+        },
+        {
+          "node": "PENAGOS 220",
+          "community": "Cantabria",
+          "mw_rdt": 26.0
+        },
+        {
+          "node": "PUEBLA DE GUZMAN 220",
+          "community": "Andalucía",
+          "mw_rdt": 26.0
+        },
+        {
+          "node": "ES BESSONS 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 25.0
+        },
+        {
+          "node": "MUDARRITA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 25.0
+        },
+        {
+          "node": "MERCADAL 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 24.0
+        },
+        {
+          "node": "FALCA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 23.0
+        },
+        {
+          "node": "NUREDDUNA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 23.0
+        },
+        {
+          "node": "MUELLE GRANDE 66",
+          "community": "Canarias",
+          "mw_rdt": 22.0
+        },
+        {
+          "node": "ICOD DE LOS VINOS 66",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "LA OLIVA 132",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "LAS PALMAS OESTE 66",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "MACHER 66",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "PLAYA BLANCA 132",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "PUERTO DEL ROSARIO 132",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "SON MOIX 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "TIAS 132",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "TIAS 66",
+          "community": "Canarias",
+          "mw_rdt": 21.0
+        },
+        {
+          "node": "REGOELLE 220",
+          "community": "Galicia",
+          "mw_rdt": 20.0
+        },
+        {
+          "node": "VALLDURGENT 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 20.0
+        },
+        {
+          "node": "LLUCMAJOR 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 19.0
+        },
+        {
+          "node": "CALA MESQUIDA 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 18.0
+        },
+        {
+          "node": "VENTA INES 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 18.0
+        },
+        {
+          "node": "RAFAL 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 17.0
+        },
+        {
+          "node": "EL TABLERO 66",
+          "community": "Canarias",
+          "mw_rdt": 16.0
+        },
+        {
+          "node": "BIT 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 15.0
+        },
+        {
+          "node": "ES BESSONS 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 15.0
+        },
+        {
+          "node": "ES BESSONS (ES BESSONS B) 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 15.0
+        },
+        {
+          "node": "SAN AGUSTIN BALEARES 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 15.0
+        },
+        {
+          "node": "TAGORO 66",
+          "community": "Canarias",
+          "mw_rdt": 14.0
+        },
+        {
+          "node": "ARONA 66",
+          "community": "Canarias",
+          "mw_rdt": 13.0
+        },
+        {
+          "node": "POLLENSA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 13.0
+        },
+        {
+          "node": "TELDE 66",
+          "community": "Canarias",
+          "mw_rdt": 12.0
+        },
+        {
+          "node": "FRANQUESES 220",
+          "community": "Cataluña",
+          "mw_rdt": 11.0
+        },
+        {
+          "node": "LA OLIVA 66",
+          "community": "Canarias",
+          "mw_rdt": 11.0
+        },
+        {
+          "node": "LA ROCA 220",
+          "community": "Cataluña",
+          "mw_rdt": 11.0
+        },
+        {
+          "node": "SALTERAS 220",
+          "community": "Andalucía",
+          "mw_rdt": 11.0
+        },
+        {
+          "node": "SANTA PONSA 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 11.0
+        },
+        {
+          "node": "MURTERAR 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 10.0
+        },
+        {
+          "node": "NARCEA 400",
+          "community": "Principado de Asturias",
+          "mw_rdt": 10.0
+        },
+        {
+          "node": "SAN JUAN BALEARES 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 10.0
+        },
+        {
+          "node": "SAN MARTIN BALEARES 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 10.0
+        },
+        {
+          "node": "ARENAL 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 9.0
+        },
+        {
+          "node": "PLAYA BLANCA 66",
+          "community": "Canarias",
+          "mw_rdt": 9.0
+        },
+        {
+          "node": "LOS OLIVOS 66",
+          "community": "Canarias",
+          "mw_rdt": 8.0
+        },
+        {
+          "node": "CORRALEJO 66",
+          "community": "Canarias",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "GRAN TARAJAL 66",
+          "community": "Canarias",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "HARÍA 66",
+          "community": "Canarias",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "MAHON 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "PUNTA GRANDE 66",
+          "community": "Canarias",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "SAN BARTOLOME 66",
+          "community": "Canarias",
+          "mw_rdt": 7.0
+        },
+        {
+          "node": "CHAYOFA 66",
+          "community": "Canarias",
+          "mw_rdt": 6.0
+        },
+        {
+          "node": "GUIA 66",
+          "community": "Canarias",
+          "mw_rdt": 6.0
+        },
+        {
+          "node": "SANTA PONSA 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 6.0
+        },
+        {
+          "node": "SANTA PONSA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 6.0
+        },
+        {
+          "node": "SES VELES 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 6.0
+        },
+        {
+          "node": "BUENAVISTA GC 66",
+          "community": "Canarias",
+          "mw_rdt": 5.0
+        },
+        {
+          "node": "LOS REALEJOS 66",
+          "community": "Canarias",
+          "mw_rdt": 5.0
+        },
+        {
+          "node": "PALMA NOVA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 5.0
+        },
+        {
+          "node": "CAN PICAFORT 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 4.0
+        },
+        {
+          "node": "LLATZER 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 4.0
+        },
+        {
+          "node": "SON REUS 220",
+          "community": "Islas Baleares",
+          "mw_rdt": 4.0
+        },
+        {
+          "node": "TORRENT 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 4.0
+        },
+        {
+          "node": "BOSSA 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "FORMENTERA 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "FUENTE DEL MAESTRE 400",
+          "community": "Extremadura",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "IBIZA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "IBIZA 23 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "JARES 132",
+          "community": "Canarias",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "MOLINES 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "PORTO COLOM 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "SAN JORGE 132",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "SAN JORGE 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "TORRENT 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 3.0
+        },
+        {
+          "node": "FORMENTERA 30",
+          "community": "Islas Baleares",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "LA SOLANA 220",
+          "community": "Castilla-La Mancha",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "MIRABAL 220",
+          "community": "Andalucía",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "SAN ANTONIO 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "SANTA EULALIA 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "SANTANYI 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "VALDECONEJOS 220",
+          "community": "Aragón",
+          "mw_rdt": 2.0
+        },
+        {
+          "node": "ABANTO 400",
+          "community": "País Vasco",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "ABONA 66",
+          "community": "Canarias",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "ALBARELLOS 220",
+          "community": "Galicia",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "ALCOCERO DE MOLA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "CALA MILLOR 66",
+          "community": "Islas Baleares",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "GRAN TARAJAL 132",
+          "community": "Canarias",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "LUBIAN 220",
+          "community": "Castilla y León",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "POZA DE LA SAL 220",
+          "community": "Castilla y León",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "SAN JORGE 30",
+          "community": "Islas Baleares",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "VALLEJERA 220",
+          "community": "Castilla y León",
+          "mw_rdt": 1.0
+        },
+        {
+          "node": "ZIERBENA 400",
+          "community": "País Vasco",
+          "mw_rdt": 1.0
+        }
+      ]
+    },
+    {
+      "id": "es-demand-auction-nodes",
+      "title": "Spain: nodes where demand has met the conditions for an access auction",
+      "unit": "date",
+      "note": "The annex's own list, with the date each node was notified as meeting the conditions for a demand access auction. Base data 27 October 2026, before the Horizonte 2030 approval of 20 November 2026 voided the node access capacities, so this describes the old plan.",
+      "source_name": "Red Electrica, Anexo to the report to MITECO under RD 1183/2020, 3 November 2026, sheets Ficha Capacidades Demanda and Nudos de concurso de demanda (base data 27 October 2026)",
+      "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+      "checked": "2026-12-14",
+      "points": [
+        {
+          "node": "ALGECIRAS 220",
+          "community": "Andalucía",
+          "date": "2024-08-01"
+        },
+        {
+          "node": "ALGETE 220",
+          "community": "Comunidad de Madrid",
+          "date": "2024-09-02"
+        },
+        {
+          "node": "ARAÑUELO 400",
+          "community": "Extremadura",
+          "date": "2025-06-02"
+        },
+        {
+          "node": "ARENAS DE SAN JUAN 220",
+          "community": "Castilla-La Mancha",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "ARRIGORRIAGA 400",
+          "community": "País Vasco",
+          "date": "2025-12-01"
+        },
+        {
+          "node": "AVE ZARAGOZA 220",
+          "community": "Aragón",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "BARCINA 400",
+          "community": "Castilla y León",
+          "date": "2024-08-01"
+        },
+        {
+          "node": "CARRIL 400",
+          "community": "Región de Murcia",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "CARROYUELAS 220",
+          "community": "Castilla-La Mancha",
+          "date": "2025-12-01"
+        },
+        {
+          "node": "CARTUJOS 220",
+          "community": "Aragón",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "EL SERRALLO 220",
+          "community": "Comunidad Valenciana",
+          "date": "2024-09-02"
+        },
+        {
+          "node": "ENTRENUCLEOS 220",
+          "community": "Andalucía",
+          "date": "2025-04-01"
+        },
+        {
+          "node": "ESCUCHA 220",
+          "community": "Aragón",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "FORTUNA 220",
+          "community": "Comunidad de Madrid",
+          "date": "2025-06-02"
+        },
+        {
+          "node": "FUENDETODOS 220",
+          "community": "Aragón",
+          "date": "2025-03-03"
+        },
+        {
+          "node": "FUENTES DE LA ALCARRIA 400",
+          "community": "Castilla-La Mancha",
+          "date": "2024-08-01"
+        },
+        {
+          "node": "HERRERA 400",
+          "community": "Castilla y León",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "LA CEREAL 400",
+          "community": "Comunidad de Madrid",
+          "date": "2025-09-01"
+        },
+        {
+          "node": "LA LORA 400",
+          "community": "Castilla y León",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "LA PINILLA 400",
+          "community": "Castilla-La Mancha",
+          "date": "2025-12-01"
+        },
+        {
+          "node": "LOS BARRIOS 220",
+          "community": "Andalucía",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "LUENGOS 400",
+          "community": "Castilla y León",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "MACIÑEIRA 400",
+          "community": "Galicia",
+          "date": "2024-12-02"
+        },
+        {
+          "node": "MEIRAMA 220",
+          "community": "Galicia",
+          "date": "2024-12-02"
+        },
+        {
+          "node": "MONTETORRERO 220",
+          "community": "Aragón",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "MORVEDRE 400",
+          "community": "Comunidad Valenciana",
+          "date": "2025-01-02"
+        },
+        {
+          "node": "NARAIO 400",
+          "community": "Galicia",
+          "date": "2024-12-02"
+        },
+        {
+          "node": "OLMEDILLA 220",
+          "community": "Castilla-La Mancha",
+          "date": "2025-05-05"
+        },
+        {
+          "node": "PALENCIA 220",
+          "community": "Castilla y León",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "PALOS 400",
+          "community": "Andalucía",
+          "date": "2025-08-01"
+        },
+        {
+          "node": "PEÑAFLOR 220",
+          "community": "Aragón",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "PICON 220",
+          "community": "Castilla-La Mancha",
+          "date": "2025-03-03"
+        },
+        {
+          "node": "PINAR DE REY 400",
+          "community": "Andalucía",
+          "date": "2025-10-01"
+        },
+        {
+          "node": "PINAR DE REY 220",
+          "community": "Andalucía",
+          "date": "2025-10-01"
+        },
+        {
+          "node": "PLAZA II (MONCASI) 220",
+          "community": "Aragón",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "PRADO SANTO DOMINGO 220",
+          "community": "Comunidad de Madrid",
+          "date": "2025-12-01"
+        },
+        {
+          "node": "PUIGPELAT 220",
+          "community": "Cataluña",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "QUINTANA DE LA SERENA 400",
+          "community": "Extremadura",
+          "date": "2025-05-05"
+        },
+        {
+          "node": "QUINTOS 220",
+          "community": "Andalucía",
+          "date": "2025-04-01"
+        },
+        {
+          "node": "RENEDO 220",
+          "community": "Castilla y León",
+          "date": "2024-10-01"
+        },
+        {
+          "node": "RIOCAYA 400",
+          "community": "Extremadura",
+          "date": "2025-05-05"
+        },
+        {
+          "node": "TAJO ENCANTADA 220",
+          "community": "Andalucía",
+          "date": "2024-10-01"
+        },
+        {
+          "node": "TIERRA DE CAMPOS 400",
+          "community": "Castilla y León",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "TORDESILLAS 220",
+          "community": "Castilla y León",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "VANDELLOS 400",
+          "community": "Cataluña",
+          "date": "2025-02-03"
+        },
+        {
+          "node": "VILECHA 400",
+          "community": "Castilla y León",
+          "date": "2025-07-01"
+        },
+        {
+          "node": "VILLANUEVA DE GALLEGO 220",
+          "community": "Aragón",
+          "date": "2024-07-01"
+        },
+        {
+          "node": "ZONA FRANCA 220",
+          "community": "Cataluña",
+          "date": "2025-07-01"
         }
       ]
     }
