@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T02:50+02:00",
-    "pass_no": 53,
+    "updated": "2026-12-15T03:20+02:00",
+    "pass_no": 54,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 38
+    "count": 39
   },
   "news": [
     {
@@ -422,6 +422,17 @@
       "why": "With the 2029 auction already in the store, this is the other half of the only real price signal Italian storage has: between the two auctions the marginal premium fell in every area, from 16,556.224 to 10,716 in Centro Sud, from 16,557.337 to 10,925 in Sardegna, from 18,816.018 to 12,145 in Sicilia and from 14,800.112 to 12,792 in Sud e Calabria, while the volume selected went from 10,000 to 16,000 MWh. Both auctions are now in the store as published, so anyone can check the direction rather than take a trade-press percentage.",
       "source_name": "Terna, Rendiconto degli esiti, Asta MACSE 2028",
       "source_url": "https://download.terna.it/terna/Rendiconto_EsitiMacse2028_8de010138e5b27e.pdf",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-02-it-ferx-first-procedure",
+      "date": "2026-12-02",
+      "country": "IT",
+      "theme": "market",
+      "what": "GSE published the rules for the first competitive procedure under FER X Definitivo on 2 December 2026. Bids could be submitted from 7 December at 12:00 and close on 17 December 2026 at 12:00, through the FER-X Definitivo portal, and a submitted bid can only be cancelled inside that window; after the deadline it is binding until the ranking is published. For eligible expressions of interest where the procedure was opened, failing to bid forfeits 30% of the provisional bond, and bonds are returned by 29 January 2027 for the rest. The decree itself is the DM of 18 June 2026: plants up to 1 MW enter the scheme directly, larger ones only through these procedures, and the support ceases on 31 December 2030.",
+      "why": "This is the revenue contract for Italian renewables at the moment it is being priced, and it closes in two days. With the store's FER-X exercise prices already in it, the deadline is the thing that turns a reference price into an actual offer: a developer who has the qualification and an expression of interest has to decide by 17 December at noon, and after that the bid stands until the ranking is out. The capacity quotas offered in the first procedure are in the bando itself, which is served from the FER-X portal and is not in the store yet.",
+      "source_name": "GSE, FER-X Definitivo: publication of the first competitive procedure and the outcome of the expressions of interest, 2 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te/news/fer-x-definitivo-pubblicati-i-bandi-delle-1e-procedure-competitive-e-gli-esiti-delle-mdi",
       "checked": "2026-12-14"
     }
   ]
