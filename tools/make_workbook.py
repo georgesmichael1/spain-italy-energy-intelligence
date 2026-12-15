@@ -339,6 +339,28 @@ for p in ser3.get("es-access-free-nodes", {}).get("points", []):
 sa.freeze_panes(5, 0)
 page(sa)
 
+# ---------------- Spain demand access ----------------
+ser4 = {s["id"]: s for s in facts.get("series", [])}
+sd = wb.add_worksheet("Spain demand"); sd.hide_gridlines(2)
+sd.write("A1", "Spain: demand access capacity by node, and the demand auction list", f_title)
+sd.write("A2", "Capacity available for demand applications under the general criterion at the transmission network, Red Electrica annex, base data 27 October 2026. The second table is the annex's own auction list.", f_sub)
+sd.write(4, 0, "Nodes with capacity available for demand (MW)", f_section)
+dhead = ["Node", "Autonomous community", "MW available"]
+for c, hh in enumerate(dhead): sd.write(5, c, hh, f_h)
+sd.set_column(0, 0, 30); sd.set_column(1, 1, 26); sd.set_column(2, 2, 16)
+rr = 6
+for p in ser4.get("es-demand-free-nodes", {}).get("points", []):
+    sd.write(rr, 0, p["node"], f_txt); sd.write(rr, 1, p["community"], f_txt)
+    sd.write_number(rr, 2, p["mw_rdt"], f_num); rr += 1
+rr += 1
+sd.write(rr, 0, "Nodes that met the conditions for a demand access auction", f_section); rr += 1
+for c, hh in enumerate(["Node", "Autonomous community", "Date notified"]): sd.write(rr, c, hh, f_h)
+rr += 1
+for p in ser4.get("es-demand-auction-nodes", {}).get("points", []):
+    sd.write(rr, 0, p["node"], f_txt); sd.write(rr, 1, p["community"], f_txt); sd.write(rr, 2, p["date"], f_txt); rr += 1
+sd.freeze_panes(6, 0)
+page(sd)
+
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
