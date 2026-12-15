@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T11:45+02:00",
-    "pass_no": 71,
+    "updated": "2026-12-15T12:15+02:00",
+    "pass_no": 72,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 364
+    "count": 370
   },
   "facts": [
     {
@@ -5101,6 +5101,90 @@
       "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
       "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
       "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-auction-session",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Date of the guarantee of origin auction session",
+      "value": "2026-12-21",
+      "unit": "date",
+      "period": "session of 21 December 2026",
+      "note": "Deposits had to be notified by 10:00 on 14 December 2026 or the operator was excluded. The certificates on offer relate to electricity produced in December 2025 and to biomethane produced from December 2025 to September 2026.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-base-price-electricity",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Auction base price of a guarantee of origin for electricity, December session",
+      "value": 0.2,
+      "unit": "EUR per GO",
+      "period": "session of 21 December 2026",
+      "note": "The same base price for all four electricity categories on offer: bio, wind, hydro and solar. A guarantee of origin is issued per MWh, so the base price is 20 cents per MWh of certified renewable output. It is a base price, not the price the session clears at.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-base-price-gas",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Auction base price of a guarantee of origin for gas in the main category",
+      "value": 0.4,
+      "unit": "EUR per GO",
+      "period": "session of 21 December 2026",
+      "note": "The CNG and LNG category for non-exportable other uses carries 0.40, twice the electricity price; the transport category is at 0.20.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-solar-volume",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Solar guarantees of origin on offer in the December session",
+      "value": 1390,
+      "unit": "GO",
+      "period": "production of December 2025",
+      "note": "Against 28,880 bio, 346 wind and 2,190 hydro in the same table.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-electricity-volume",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Guarantees of origin for electricity on offer in the December session",
+      "value": 32806,
+      "unit": "GO",
+      "period": "production of December 2025",
+      "note": "The total of the four electricity categories in GSE's table.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-go-gas-volume",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Guarantees of origin for biomethane on offer in the December session",
+      "value": 1084944,
+      "unit": "GO",
+      "period": "production from December 2025 to September 2026",
+      "note": "The gas certificates dominate the session by volume, roughly thirty times the electricity certificates.",
+      "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "published": "2026-12-11",
       "checked": "2026-12-15"
     }
   ],
