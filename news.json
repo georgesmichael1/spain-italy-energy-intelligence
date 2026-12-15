@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T17:20+02:00",
+    "updated": "2026-12-15T17:50+02:00",
     "pass_no": 75,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50
@@ -561,10 +561,10 @@
       "date": "2026-12-15",
       "country": "EU",
       "theme": "policy",
-      "what": "The European Parliament's industry, internal market and trade committees (ITRE, IMCO, INTA) approved their negotiating mandate on the Industrial Accelerator Act. European origin becomes a pre-qualification condition for renewable auctions rather than only an award criterion, and per pv magazine's report it would apply to at least 40% of the volume each member state auctions annually, or 8 GW a year. For solar the origin conditions phase in: after two years the inverter and at least one other main component, after three years polysilicon and cells.",
-      "why": "This is the single policy item that could change what a Spanish or Italian auction win is worth to a developer who buys modules outside the EU. The 40% and 8 GW figures are pv magazine's reading of the committee mandate, not the text of a law in force: I could not open the committee's own document from here to confirm them, so they are recorded as reported, not as law.",
-      "source_name": "pv magazine España, 15 December 2026, reporting the ITRE/IMCO/INTA mandate",
-      "source_url": "https://www.pv-magazine.es/2026/12/15/el-parlamento-europeo-refuerza-el-contenido-europeo-en-las-subastas-renovables-con-el-industrial-accelerator-act/",
+      "what": "The European Parliament's internal market, industry and trade committees adopted their negotiating position on the Industrial Accelerator Act by 106 votes to 54 with 15 abstentions, and voted 114 to 52 with 6 abstentions to open talks with the Council. Only companies from the EU and EFTA would automatically qualify for made-in-EU treatment, with other countries able to opt in on reciprocity; in public tenders for steel, cement and aluminium a 25% Union-made and low-carbon threshold would apply from 2029, rising to 40% by 2036 for steel and cement; the foreign-investment screening threshold drops from the Commission's EUR 100 million to EUR 70 million, and to EUR 30 million for hydrogen. On renewable auctions, both pv magazine Espana and pv-tech (15 December 2026, the latter citing the European Solar Manufacturing Council) report that the mandate makes Union origin a pre-qualification requirement covering at least 40% of each member state's annual auction volume, or alternatively 8 GW a year, and that high-risk suppliers under the forthcoming revised Cybersecurity Act would be excluded from inverters and other critical systems across 100% of auctioned volume. The Parliament's own press release does not state the 40% or 8 GW figure, so those numbers rest on the two trade reports rather than on the published text.",
+      "why": "This is the policy item that could change what a Spanish or Italian auction win is worth to a developer who buys modules outside the EU: origin moves from an award criterion a cheap bid can offset to a condition of entry. The vote itself, the made-in-EU scope and the tender thresholds are confirmed in the Parliament's own release; the 40% and 8 GW auction figures are two independent trade reports and are recorded as reported, not as law. The Council has no common position yet, so nothing here binds a bid in FER X or a Spanish convocatoria.",
+      "source_name": "European Parliament press release, 14 December 2026 (committee vote and made-in-EU scope); pv magazine Espana and pv-tech, 15 December 2026 (the 40% and 8 GW auction figures)",
+      "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/made-in-eu-meps-propose-changes-to-landmark-eu-industry-protection-law",
       "checked": "2026-12-15"
     },
     {
