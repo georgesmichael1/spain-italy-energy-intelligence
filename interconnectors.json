@@ -130,6 +130,17 @@
       "source_name": "InterConnect Malta, projects and IC3 pages; Enemalta interconnector page",
       "source_url": "https://icm.mt/projects/",
       "checked": "2026-12-14"
+    },
+    {
+      "route": "Italy (Sardinia) - France (Corsica), Sa.Co.I.3",
+      "capacity_mw_now": null,
+      "capacity_mw_planned": 400,
+      "status": "under construction; EIB and UniCredit financing signed 2 December 2026",
+      "online": null,
+      "note": "HVDC link between Tuscany, Corsica and Sardinia, replacing and upgrading Sa.Co.I.2, with about 120 km of submarine cable and two converter stations in Italy. Up to 400 MW of transport capacity as Terna states it. 1,050 million euros of loans signed on 2 December 2026 (700 million from the EIB over 22 years, 350 million from UniCredit) plus 200 million of non-repayable PNRR-REPowerEU funding. A Project of Common Interest. The existing capacity of Sa.Co.I.2 is not in the store yet, so the present figure is left blank rather than guessed.",
+      "source_name": "Terna, press release, 2 December 2026, EIB and UniCredit financing for Sa.Co.I.3",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/bei-unicredit-finanziamento-sacoi3",
+      "checked": "2026-12-15"
     }
   ]
 }
