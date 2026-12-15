@@ -121,8 +121,9 @@ function diverge(pts,opts={}){
   const w=opts.w||860,h=opts.h||220,pad={t:16,r:14,b:44,l:70};
   const vals=pts.map(p=>p.v);
   const max=Math.max(...vals.map(Math.abs),1);
-  const zero=pad.t+(h-pad.t-pad.b)/2;
-  const scale=(h-pad.t-pad.b)/2/max;
+  const allNeg=vals.every(v=>v<=0), allPos=vals.every(v=>v>=0);
+  const zero=allNeg?pad.t:(allPos?h-pad.b:pad.t+(h-pad.t-pad.b)/2);
+  const scale=(allNeg||allPos)?(h-pad.t-pad.b)/max:(h-pad.t-pad.b)/2/max;
   const bw=(w-pad.l-pad.r)/pts.length;
   let s=`<svg class="chart" viewBox="0 0 ${w} ${h}" width="100%" height="${h}">`;
   s+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${zero}" y2="${zero}" stroke="#c9d2db"/>`;
