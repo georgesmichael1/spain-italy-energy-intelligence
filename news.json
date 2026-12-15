@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T13:55+02:00",
+    "updated": "2026-12-15T17:20+02:00",
     "pass_no": 75,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50
@@ -554,6 +554,28 @@
       "why": "This is the grid answer to the queue: Puglia and Sicilia hold the largest unauthorised connection requests in the country and the least local demand, and a 600 km HVDC corridor to the Centre-North is what would make that output deliverable. It is still a consultation, with no capacity figure and no commissioning date published, so it is a direction rather than a plan, and the store says so.",
       "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
       "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-ep-iaa-auction-origin",
+      "date": "2026-12-15",
+      "country": "EU",
+      "theme": "policy",
+      "what": "The European Parliament's industry, internal market and trade committees (ITRE, IMCO, INTA) approved their negotiating mandate on the Industrial Accelerator Act. European origin becomes a pre-qualification condition for renewable auctions rather than only an award criterion, and per pv magazine's report it would apply to at least 40% of the volume each member state auctions annually, or 8 GW a year. For solar the origin conditions phase in: after two years the inverter and at least one other main component, after three years polysilicon and cells.",
+      "why": "This is the single policy item that could change what a Spanish or Italian auction win is worth to a developer who buys modules outside the EU. The 40% and 8 GW figures are pv magazine's reading of the committee mandate, not the text of a law in force: I could not open the committee's own document from here to confirm them, so they are recorded as reported, not as law.",
+      "source_name": "pv magazine España, 15 December 2026, reporting the ITRE/IMCO/INTA mandate",
+      "source_url": "https://www.pv-magazine.es/2026/12/15/el-parlamento-europeo-refuerza-el-contenido-europeo-en-las-subastas-renovables-con-el-industrial-accelerator-act/",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-it-ppa-market-rules",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "policy",
+      "what": "MASE approved, by direttorial decree 154 of 15 December 2026, the GSE's operating rules for qualifying sellers and buyers on the PPA market. Qualification runs through the GSE customer portal, needs at least 0.1 MW of capacity, lasts a year, costs an administrative fee capped at 2,300 EUR, and takes up to 60 days; GSE then acts as guarantor of last resort through a fund of 45 million EUR a year to 2027. Trading itself happens on GME's Mppa platform.",
+      "why": "Italy is building the plumbing for an actual PPA market, which is the offtake route a merchant-averse IPP would want. The 45 million EUR a year guarantee fund and the 0.1 MW floor decide who can use it, and the credit-rating and market-operator requirements decide whether a small developer can.",
+      "source_name": "pv magazine Italia, 15 December 2026, on MASE direttorial decree 154/2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/15/mercato-ppa-approvate-le-regole-operative/",
       "checked": "2026-12-15"
     }
   ]
