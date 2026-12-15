@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T12:15+02:00",
-    "pass_no": 72,
+    "updated": "2026-12-15T12:50+02:00",
+    "pass_no": 73,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 48
+    "count": 49
   },
   "news": [
     {
@@ -532,6 +532,17 @@
       "why": "A guarantee of origin is issued per MWh, so the base price puts a ceiling of 20 cents per MWh on that revenue line before the auction even clears. For a development case that is the difference between a rounding error and a revenue stream, and it is worth stating because the certificate is often mentioned as an add-on to a solar project. It is a base price, not a clearing price, and the store says so.",
       "source_name": "GSE, notice of 11 December 2026 on quantities and auction base prices for the guarantees of origin session of 21 December 2026",
       "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/Garanzie-d-Origine-(GO)-quantità-e-prezzo-a-base-d-asta-per-la-sessione-del-21-dicembre-2026.aspx",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-14-it-pv-sicilia-overtakes-puglia",
+      "date": "2026-12-14",
+      "country": "IT",
+      "theme": "market",
+      "what": "From GSE's new monthly solar report, as the trade press reads it: Sicilia added 702 MW in the first ten months of 2026 and reached 4,399 MW, overtaking Puglia at 4,373 MW, a reversal of the order at the end of 2025. Sicilia grew 19%, Calabria 18.6%, while Puglia grew 7.1% and Sardegna 3.5%. Lombardia added the most capacity of any region at 757 MW and remains the largest by total. Plants above 1 MW, 647 of them net, account for 2,536 MW, or 46% of the 5.5 GW added, while plants up to 10 kW are 78% of the growth in numbers but 14% of the new capacity.",
+      "why": "This is the build side of the same story the queue tells, and it has moved: the south is no longer led by Puglia but by Sicilia, which is also where the connection queue and the storage auctions concentrate. The concentration in plants above 1 MW is the segment an IPP of this shape competes in, and the average new plant at 35 kW against 22 kW in the existing fleet says the market is moving that way on its own.",
+      "source_name": "pv magazine Italia, 14 December 2026, on GSE's InFotovoltaico report with data at 31 October 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/14/al-via-infotovoltaico-il-report-mensile-del-gse-nel-2026-la-lombardia-ha-installato-piu-potenza-ma-la-sicilia-cresce-di-piu/",
       "checked": "2026-12-15"
     }
   ]
