@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T12:50+02:00",
-    "pass_no": 73,
+    "updated": "2026-12-15T13:55+02:00",
+    "pass_no": 75,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 49
+    "count": 50
   },
   "news": [
     {
@@ -543,6 +543,17 @@
       "why": "This is the build side of the same story the queue tells, and it has moved: the south is no longer led by Puglia but by Sicilia, which is also where the connection queue and the storage auctions concentrate. The concentration in plants above 1 MW is the segment an IPP of this shape competes in, and the average new plant at 35 kW against 22 kW in the existing fleet says the market is moving that way on its own.",
       "source_name": "pv magazine Italia, 14 December 2026, on GSE's InFotovoltaico report with data at 31 October 2026",
       "source_url": "https://www.pv-magazine.it/2026/12/14/al-via-infotovoltaico-il-report-mensile-del-gse-nel-2026-la-lombardia-ha-installato-piu-potenza-ma-la-sicilia-cresce-di-piu/",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-11-17-it-dorsale-adriatica-consultation",
+      "date": "2026-11-17",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna moved the public consultation on the Dorsale Adriatica Foggia-Forli link into its concluding phase, with online sessions on 24 and 25 November and a fresh 10-day window for observations on three alternative sites for the Emilia-Romagna converter station. The link is HVDC, about 600 km of cable of which 540 km submarine, between Puglia and Emilia-Romagna, with converter stations at the existing Foggia and Forli substations, and Terna presents it as a building block of the future Hypergrid. No capacity and no date are stated.",
+      "why": "This is the grid answer to the queue: Puglia and Sicilia hold the largest unauthorised connection requests in the country and the least local demand, and a 600 km HVDC corridor to the Centre-North is what would make that output deliverable. It is still a consultation, with no capacity figure and no commissioning date published, so it is a direction rather than a plan, and the store says so.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
       "checked": "2026-12-15"
     }
   ]
