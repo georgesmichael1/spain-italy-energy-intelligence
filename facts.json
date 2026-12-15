@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T11:15+02:00",
-    "pass_no": 70,
+    "updated": "2026-12-15T11:45+02:00",
+    "pass_no": 71,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 358
+    "count": 364
   },
   "facts": [
     {
@@ -5017,6 +5017,90 @@
       "source_name": "Terna, press release, 2 December 2026, on the EIB and UniCredit financing for Sa.Co.I.3",
       "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/bei-unicredit-finanziamento-sacoi3",
       "published": "2026-12-02",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-plants-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Solar plants in operation in Italy at 31 October 2026",
+      "value": 2250000,
+      "unit": "plants",
+      "period": "data at 31 October 2026, against end-2025",
+      "note": "GSE states 2.25 million plants, almost 160,000 more than at the end of 2025, an increase of 8%. Preliminary data from the first edition of its monthly solar report; the report itself is in GSE's statistics section and is not in this store.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-capacity-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Installed solar capacity in Italy at 31 October 2026",
+      "value": 49.2,
+      "unit": "GW",
+      "period": "data at 31 October 2026, against end-2025",
+      "note": "Up 5.5 GW, or 13%, on the end of 2025. This is GSE's count of plants in operation, which is a different measure from Terna's capacity statistics and is kept beside them rather than reconciled.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-capacity-growth-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Growth in Italian solar capacity since end-2025",
+      "value": 13,
+      "unit": "%",
+      "period": "1 January to 31 October 2026",
+      "note": "The same increase stated as a percentage: 5.5 GW on a base of 43.7 GW at the end of 2025, as the release gives both figures.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-growth-sicilia-calabria-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Fastest regional growth in Italian solar capacity, January to October 2026",
+      "value": 19,
+      "unit": "%",
+      "period": "Sicilia and Calabria, data at 31 October 2026",
+      "note": "GSE names Sicilia and Calabria as the regions with the sharpest percentage increase in installed capacity. The same two regions lead the connection queue and the storage auctions, which is the point for the third answer.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-growth-over-1mw-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Growth in Italian solar capacity in plants above 1 MW, January to October 2026",
+      "value": 19,
+      "unit": "%",
+      "period": "data at 31 October 2026",
+      "note": "The strongest growth by size class, which is where the utility-scale pipeline sits.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-pv-growth-services-2026-10",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Growth in Italian solar capacity in the services sector, January to October 2026",
+      "value": 20,
+      "unit": "%",
+      "period": "data at 31 October 2026",
+      "note": "Stated as almost 20%, the largest increase by economic activity sector in the release.",
+      "source_name": "GSE, news release, 14 December 2026, launching InFotovoltaico, its monthly solar report, with data at 31 October 2026",
+      "source_url": "https://www.gse.it/servizi-per-te_site/news_site/Pagine/STATISTICHE-DA-OGGI-ONLINE-INFOTOVOLTAICO-IL-RAPPORTO-FOTOVOLTAICO-MENSILE-DEL-GSE.aspx",
+      "published": "2026-12-14",
       "checked": "2026-12-15"
     }
   ],
