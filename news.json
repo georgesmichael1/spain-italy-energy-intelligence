@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T07:40+02:00",
-    "pass_no": 63,
+    "updated": "2026-12-15T08:20+02:00",
+    "pass_no": 64,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 42
+    "count": 43
   },
   "news": [
     {
@@ -466,6 +466,17 @@
       "why": "This is the volume and the price ceiling of the Italian revenue contract a solar project can win in the next five years, and it is the number a development case in Italy has to be built on. The objective for solar, 350 MW, is small against a queue of 449,255 MW waiting for authorisation, so the contract is scarce and the competition for it is on price; the maximum of 3,500 MW shows how far the curve can stretch if bids come in cheap. The quotas also differ by zone, which is where the choice of region starts to have a price.",
       "source_name": "GSE, Bando pubblico per la partecipazione alla procedura competitiva, impianti fotovoltaici, codice PC_FTV_2026_01",
       "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTV_2026_01.pdf",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-15-ferx-operative-rules",
+      "date": "2026-12-15",
+      "country": "IT",
+      "theme": "market",
+      "what": "The operative rules that govern FER X Definitivo's competitive procedures were approved by director's decree on 11 November 2026, and article 1 states they integrate and replace the rules approved on 2 October 2026 n. 93. They set how the auction actually works: the bid is a percentage discount on the upper exercise price, each winner is paid its own bid rather than a clearing price, the ranking adds a zonal coefficient capped at 30% of the upper price, the dearest offers are cut by 5% of submitted power if the objective quota is not covered, and the contract settles the difference between the awarded price and the zonal price in both directions.",
+      "why": "The bandi fix the volume and the price ceiling; these rules fix what a bid is worth and how it is paid. For a development case in Italy the two facts that change the arithmetic are that the awarded price is bid-specific, so the bid has to be built from the project's own cost, and that the settlement is two-way against the zonal price, so a zone with low prices is a zone where the contract pays more and a zone with high prices is one where it can claw money back.",
+      "source_name": "MASE, Decreto Direttoriale 11 novembre 2026, and GSE, Regole operative del DM FER X Definitivo, Parte A",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Regole%20operative%20DM%20FERX%20Definitivo%20-%20Parte%20A.pdf",
       "checked": "2026-12-15"
     }
   ]
