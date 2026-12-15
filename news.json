@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated": "2026-12-15T10:20+02:00",
-    "pass_no": 68,
+    "updated": "2026-12-15T10:50+02:00",
+    "pass_no": 69,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-    "count": 44
+    "count": 45
   },
   "news": [
     {
@@ -488,6 +488,17 @@
       "why": "This prices the export valve. The whole Spanish system earns 92.9 million euros a year from selling the right to use its borders, against a wholesale market measured in tens of billions, which is the clearest number yet for the second answer: the cables are worth owning and using, but they are not where an IPP's revenue comes from. The asymmetry also shows where the congestion is: 660 MW into Spain from France is what buyers pay for, and the Portuguese border now clears at a record because the new line added capacity.",
       "source_name": "Red Electrica, press note, 11 December 2026, on the annual interconnection capacity auctions for 2027",
       "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/12/el-sistema-electrico-espanol-ingresara-929",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-11-26-es-srad-auction-2027h1",
+      "date": "2026-11-26",
+      "country": "ES",
+      "theme": "market",
+      "what": "Red Electrica's auction for the active demand response service (SRAD) assigned 2,068 MW for the first half of 2027, 86% of the 2,405 MW the specification asked for and above the 1,725 MW assigned for the same period a year earlier. Awarded providers receive a marginal price of 53 euros per MW per hour of availability, down 18.5% on the year, plus the tertiary regulation energy price on each activation. Offers can be as small as 1 MW, individually or aggregated.",
+      "why": "This is a published price for flexibility in Spain, which is exactly what the fourth test needs. It is small money per megawatt next to a capacity payment, and it is falling, so a battery case that leans on demand-response-style ancillary revenue is leaning on a shrinking line. It also shows demand response clearing at 86% of requirement, so the product is not scarce in the way grid access is.",
+      "source_name": "Red Electrica, press note, 26 November 2026, on the SRAD auction for the first half of 2027",
+      "source_url": "https://www.ree.es/es/nota-de-prensa/2026/11/subasta-srad-asigna-2068-mw-potencia-primer-semestre-2027",
       "checked": "2026-12-15"
     }
   ]
