@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-15T12:50+02:00",
-    "pass_no": 73,
+    "updated": "2026-12-15T13:55+02:00",
+    "pass_no": 75,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 380
+    "count": 385
   },
   "facts": [
     {
@@ -5325,6 +5325,76 @@
       "source_name": "pv magazine Italia, 14 December 2026, on GSE's InFotovoltaico report with data at 31 October 2026",
       "source_url": "https://www.pv-magazine.it/2026/12/14/al-via-infotovoltaico-il-report-mensile-del-gse-nel-2026-la-lombardia-ha-installato-piu-potenza-ma-la-sicilia-cresce-di-piu/",
       "published": "2026-12-14",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-dorsale-adriatica-length",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Length of the Dorsale Adriatica Foggia-Forli link",
+      "value": 600,
+      "unit": "km",
+      "period": "project as described in the consultation",
+      "note": "Entirely in cable, as Terna describes it, between Puglia and Emilia-Romagna. The release states no transport capacity and no commissioning date, so neither is in the store.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "published": "2026-11-17",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-dorsale-adriatica-submarine",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Submarine length of the Dorsale Adriatica link",
+      "value": 540,
+      "unit": "km",
+      "period": "project as described in the consultation",
+      "note": "Of the roughly 600 km, Terna states 540 km run under water.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "published": "2026-11-17",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-dorsale-adriatica-technology",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Technology of the Dorsale Adriatica link",
+      "value": "HVDC",
+      "unit": "technology",
+      "period": "project as described in the consultation",
+      "note": "High-voltage direct current, with two new converter stations connected to the existing substations at Foggia and Forli. Terna presents it as a building block of the future Hypergrid.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "published": "2026-11-17",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-dorsale-adriatica-route",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Route of the Dorsale Adriatica link",
+      "value": "Foggia to Forli",
+      "unit": "route",
+      "period": "project as described in the consultation",
+      "note": "From Puglia to Emilia-Romagna. Terna states the purpose as strengthening the Adriatic corridor and increasing the capacity to exchange energy between the South and the Centre-North, which is the constraint the connection queue runs into.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "published": "2026-11-17",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "it-dorsale-adriatica-status",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Status of the Dorsale Adriatica project",
+      "value": "public consultation, concluding phase",
+      "unit": "status",
+      "period": "November 2026",
+      "note": "Two online sessions on 24 and 25 November 2026 closed the consultation, with a fresh 10-day window for observations on three alternative sites for the Emilia-Romagna converter station: Forli, Ravenna A and Ravenna B. No authorisation and no construction date are stated.",
+      "source_name": "Terna, press release, 17 November 2026, on the public consultation for the Dorsale Adriatica Foggia-Forli link",
+      "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/prosegue-consultazione-pubblica-dorsale-adriatica-foggia-forli",
+      "published": "2026-11-17",
       "checked": "2026-12-15"
     }
   ],
