@@ -70,8 +70,8 @@ def autoheight(ws, r0, rows, widths, wrapped_cols, min_h=15, line_h=12.5):
                 lines = max(lines, math.ceil(len(str(row[c])) / (w * 1.05)))
         ws.set_row(i, max(min_h, lines * line_h + 3))
 
-def page(ws):
-    ws.set_landscape(); ws.set_paper(9); ws.fit_to_pages(1, 0)
+def page(ws, one_page=False):
+    ws.set_landscape(); ws.set_paper(9); ws.fit_to_pages(1, 1 if one_page else 0)
     ws.set_margins(0.3, 0.3, 0.4, 0.4)
 
 def source_rows(rows):
@@ -128,7 +128,7 @@ for i, b in enumerate(bullets, start=38):
     ov.merge_range(i, 1, i, 8, "- " + b, wb.add_format({"font_size": 10, "text_wrap": True, "valign": "top"}))
     ov.set_row(i, 26)
 ov.write("B45", "Full sources on the Sources sheet. Nothing here is our own estimate.", f_sub)
-page(ov)
+page(ov, one_page=True)
 
 # ---------------- Spain ----------------
 es = wb.add_worksheet("Spain"); es.hide_gridlines(2)
