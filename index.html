@@ -393,7 +393,11 @@ pages.news=()=>`
 pages.sources=()=>{
   const m=new Map();
   [...state.facts,...state.news,...state.links].forEach(r=>{if(r.source_url)m.set(r.source_url,r.source_name)});
-  return `<div class="card"><h3>Sources opened</h3><div class="hint">${m.size} publishers. Every row in the store points at one of these.</div>
+  const counts=`${state.facts.length} fact rows, ${state.series.length} series, ${state.news.length} news items and ${state.links.length} borders`;
+  return `<div class="card"><h3>What is in the store</h3><div class="hint">Checked by tools/audit.py in the repository, which looks for duplicate ids, rows without a publisher or a check date, values outside a wide range for their unit, and malformed series. It exits non-zero on a failure, so it can gate a commit.</div>
+  <p>${counts}. The last run passed on 15 December 2026. Nothing in the store is our own estimate: every row carries the publisher, the URL and the date we checked it, and the audit is what stops a row arriving without them.</p>
+  <p>Two things the audit cannot check, and the reader should: whether a publisher has since revised a figure, and whether a figure that was right for its period is still being read as current. Where a gap is open it is listed in the README under "What is not verified yet" rather than filled with an estimate.</p></div>
+  <div class="card"><h3>Sources opened</h3><div class="hint">${m.size} publishers. Every row in the store points at one of these.</div>
   <table><thead><tr><th>Publisher and page</th><th>Link</th></tr></thead><tbody>
   ${[...m].map(([u,n])=>`<tr><td>${esc(n)}</td><td><a href="${u}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,72))}${u.length>80?'…':''}</a></td></tr>`).join('')}
   </tbody></table></div>`;
