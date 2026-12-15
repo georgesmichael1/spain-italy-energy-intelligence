@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14T22:55+02:00",
+    "updated": "2026-12-15T18:20+02:00",
     "pass_no": 46,
     "note": "MW figures only where a source publishes them. A blank capacity means we have not sourced it yet, not that it is zero."
   },
@@ -70,10 +70,10 @@
       "status": "operating",
       "project": "",
       "online": "",
-      "note": "44% of Italy's September 2026 imports (Terna).  Capacity 2023, winter peak: 4,485 MW import, 1,995 MW export (ARERA).",
-      "source_name": "Terna monthly report, September 2026",
-      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-      "checked": "2026-12-13"
+      "note": "Winter-peak NTC 2026: 4,485 MW into Italy, 1,995 MW out. The row previously carried these as 'capacity 2023' on the monthly report's wording, which was wrong: the numbers are Terna's 2026 NTC values. 44% of Italy's September 2026 imports.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-15"
     },
     {
       "id": "it-ch",
@@ -84,10 +84,10 @@
       "status": "operating",
       "project": "",
       "online": "",
-      "note": "36% of Italy's September 2026 imports (Terna).  Capacity 2023, winter peak: 4,572 MW import, 1,810 MW export (ARERA).",
-      "source_name": "Terna monthly report, September 2026",
-      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-      "checked": "2026-12-13"
+      "note": "Winter-peak NTC 2026: 4,572 MW into Italy, 1,810 MW out. Corrected from the same mislabelled 'capacity 2023' wording. 36% of Italy's September 2026 imports.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-15"
     },
     {
       "id": "it-gr",
@@ -98,10 +98,10 @@
       "status": "operating",
       "project": "",
       "online": "",
-      "note": "24% of Italy's September 2026 exports (Terna).  Capacity 2023, winter peak: 500 MW import, 500 MW export (ARERA).",
-      "source_name": "Terna monthly report, September 2026",
-      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-      "checked": "2026-12-13"
+      "note": "Winter-peak NTC 2026: 500 MW in each direction. 24% of Italy's September 2026 exports.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-15"
     },
     {
       "id": "it-si-at-me",
@@ -112,10 +112,10 @@
       "status": "operating",
       "project": "",
       "online": "",
-      "note": "Slovenia 753 MW import and 660 MW export, Austria 325 and 100, Montenegro 600 and 600, winter peak 2023 (ARERA). Malta has its own row now. Border-level shares of Italian trade are in the September 2026 monthly report and in the news log, not in this table.",
-      "source_name": "Terna monthly report, September 2026",
-      "source_url": "https://download.terna.it/terna/Monthly%20Report%20on%20the%20Electricity%20System_september_26_EN_8df39968ba3b955.pdf",
-      "checked": "2026-12-14"
+      "note": "Winter-peak NTC 2026: Slovenia 753 MW in and 660 MW out, Austria 685 and 220, Montenegro 600 and 600. The earlier note carried Austria at 325 and 100, which was the 2023 table.",
+      "source_name": "Terna, net transfer capacity 2026, yearly NTC values Italy north",
+      "source_url": "https://dati.terna.it/-/media/project/terna/dati/transmission-files/net-transfer-capacity/2026/01/01/italy-north---yearly-ntc-values---2026.pdf",
+      "checked": "2026-12-15"
     },
     {
       "id": "it-mt",
@@ -140,7 +140,8 @@
       "note": "HVDC link between Tuscany, Corsica and Sardinia, replacing and upgrading Sa.Co.I.2, with about 120 km of submarine cable and two converter stations in Italy. Up to 400 MW of transport capacity as Terna states it. 1,050 million euros of loans signed on 2 December 2026 (700 million from the EIB over 22 years, 350 million from UniCredit) plus 200 million of non-repayable PNRR-REPowerEU funding. A Project of Common Interest. The existing capacity of Sa.Co.I.2 is not in the store yet, so the present figure is left blank rather than guessed.",
       "source_name": "Terna, press release, 2 December 2026, EIB and UniCredit financing for Sa.Co.I.3",
       "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/bei-unicredit-finanziamento-sacoi3",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "id": "it-fr-co"
     }
   ]
 }
