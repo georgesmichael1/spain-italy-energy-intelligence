@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-16T11:20+02:00",
+    "updated": "2026-12-16T11:25+02:00",
     "pass_no": 119,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
     "count": 593
@@ -8300,10 +8300,10 @@
       "country": "ES",
       "theme": "market",
       "metric": "What the auction resolution must define",
-      "value": "fourteen items, including the auction date, the firm power curve, any new-investment quota, the auction type, the service start date, the maximum price and any reserve price floor, the firmness coefficients, the flexibility threshold, the service periods per technology, the auction rules, the cost per MW of firm power awarded, the unit investment values per technology, the hybridisation new-investment threshold, and any percentages under article 15.8",
+      "value": "fourteen items, from the auction date and the firm power curve to the firmness coefficients and the reserve price floor",
       "unit": "rule",
       "period": "Orden TED/966/2026, article 12, checked 16 December 2026",
-      "note": "Several of these may be declared confidential: the firm power curve, any new-investment quota, and the maximum price and floor. The auction itself is sealed-bid and paid as bid, with the offer expressed in EUR per MW of firm power and year without decimals, and in main auctions the same bid value applies to every year of the service period (article 15.2).",
+      "note": "The fourteen: the auction date and calendar; the required firm power curve, which may be confidential; any quota for new investment; the auction type; the date service starts; the maximum price of the curve and any reserve price floor; the firmness coefficients per technology; the flexibility threshold; the service periods per technology; the auction rules; the cost per MW of firm power awarded that each winner pays to cover the auction; the unit investment values per technology; the hybridisation new-investment threshold; and any percentages under article 15.8. Several may be declared confidential. The auction is sealed-bid and paid as bid, the offer in EUR per MW of firm power and year without decimals, and in a main auction the same bid value applies to every year of the service period (article 15.2).",
       "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
       "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
       "published": "2026-09-17",
