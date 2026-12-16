@@ -28,6 +28,12 @@ Two practical readings. First, a new-build battery can in principle bid before i
 - The service period the technology is allowed, and whether to take the lead time.
 - Which auction to enter: transitional for existing plant, main for new build, adjustment auctions later.
 
+## Who sets the coefficients, and what caps the firm power
+
+Firm power is not a property of the plant; it is installed power times a coefficient that does not exist yet. The order sets the procedure, not the numbers. At the request of the energy policy directorate the system operator sends a report proposing the technical conditions for participation, including the firmness coefficients per reference technology, the firm power curve and the flexibility coefficients (article 10.1). The CNMC then proposes the coefficients within ten days, under article 25.4 of Regulation (EU) 2019/943, and the Secretary of State fixes them in the resolution that convokes the auction (article 10.4). A coefficient is a value between 0 and 1 measuring how much firm power a technology contributes to the peninsular system (article 3(g)), and a technology without a published coefficient cannot bid at all (article 10.2).
+
+Two consequences for a solar or hybrid developer. The gate opens when the resolution publishes the coefficient, not when an auction date is announced, so the resolution is the milestone to watch. And article 3(f) states that an installation's firm power may never exceed the access capacity it holds. Since a hybrid's firm power is the sum over its modules of installed power times coefficient, storage bolted onto an existing connection raises firm power only up to that connection. The capacity market therefore cannot justify oversizing storage relative to the access a project already has; it prices what the access can carry.
+
 ## How this fits the access freeze
 
 The access freeze runs to 27 January 2027: capacities at transmission nodes calculated on the previous planning scenarios ceased to be valid with the Horizonte 2030 approval of 20 November 2026, and admission of applications and issuance of permits are suspended for two months (Red Eléctrica). A capacity-market bid under the main auction's lead time is the one route that does not need a permit at the moment of bidding. But the convocatoria is not out, so nothing can be bid yet, and the freeze lifts before any auction could plausibly be held. The realistic sequence for a developer is therefore: buy or hold an access permit, add storage under article 33.12, sign the PPA, and then bid firm power once the convocatoria appears.
@@ -43,4 +49,5 @@ This is not a subsidy and it does not replace the energy market. It pays for bei
 - Energía Estratégica, 4 June 2026, interview with Roger Pasola Dolader (SSE Spain), for the auction types and the mechanics as the draft stood.
 - Red Eléctrica, Conoce la capacidad de acceso, for the suspension and the 27 January 2027 resumption.
 - Law 24/2013, article 33.12, for adding storage at an existing connection point.
+- BOE, Orden TED/966/2026 consolidated text, articles 3(f), 3(g) and 10.1 to 10.4, read 16 December 2026, for the firmness-coefficient procedure and the access-capacity ceiling on firm power.
 - BOE daily indexes for 14, 15 and 16 December 2026, and MITECO's electricity-markets page, checked for a convocatoria: none published.
