@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-16T09:45+02:00",
-    "pass_no": 116,
+    "updated": "2026-12-16T10:20+02:00",
+    "pass_no": 117,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 585
+    "count": 590
   },
   "facts": [
     {
@@ -8195,6 +8195,76 @@
       "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
       "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
       "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-weekly-avg-dec-w2-2026",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Weekly average day-ahead price, second week of December 2026",
+      "value": 235.79,
+      "unit": "EUR/MWh",
+      "period": "second week of December 2026",
+      "note": "The highest weekly average among the markets AleaSoft tracks that week, after what the report calls a couple of anomalous weeks. The same week's Nordic average was the lowest at 150.85 EUR/MWh.",
+      "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-weekly-avg-dec-w2-2026",
+      "country": "ES",
+      "theme": "price",
+      "metric": "Weekly average day-ahead price, second week of December 2026",
+      "value": 209.26,
+      "unit": "EUR/MWh",
+      "period": "second week of December 2026",
+      "note": "The low end of the range AleaSoft reports for the week, with France at 217.94 EUR/MWh and Italy at 235.79.",
+      "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "fr-weekly-avg-dec-w2-2026",
+      "country": "FR",
+      "theme": "price",
+      "metric": "Weekly average day-ahead price, second week of December 2026",
+      "value": 217.94,
+      "unit": "EUR/MWh",
+      "period": "second week of December 2026",
+      "note": "Reported as the upper end of the range across the markets AleaSoft lists besides Italy, which is why the Spain-France spread the store carries for September 2026 has narrowed in the weekly data for December.",
+      "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-daily-max-dec8-2026",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Highest daily average price in the week of 7 December 2026",
+      "value": 254.13,
+      "unit": "EUR/MWh",
+      "period": "Tuesday 8 December 2026",
+      "note": "Italy's own weekly maximum. On the Monday of the same week the German daily average reached 352.60 EUR/MWh, the highest single daily figure among the markets analysed, with Belgium at 335.72, the Netherlands at 333.67, France at 317.44 and Britain at 301.82.",
+      "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-output-change-week-dec7-2026",
+      "country": "IT",
+      "theme": "price",
+      "metric": "Change in Italian photovoltaic production, week of 7 December 2026",
+      "value": -19,
+      "unit": "%",
+      "period": "week of 7 December 2026 against the previous week",
+      "note": "AleaSoft's week-on-week change, published in the same report. Production rose in Spain and Portugal that week and fell in the other main European markets.",
+      "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "published": "2026-12-16",
       "checked": "2026-12-16"
     }
   ],
