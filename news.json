@@ -621,6 +621,17 @@
       "source_name": "pv magazine Italia, 15 December 2026, on Marche regional bill 73",
       "source_url": "https://www.pv-magazine.it/2026/12/15/le-aree-idonee-per-le-energie-rinnovabili-nelle-marche-un-approccio-conservativo-soprattutto-sul-suolo-agricolo/",
       "checked": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-16-it-cer-prosumer-sizing",
+      "date": "2026-12-16",
+      "country": "IT",
+      "theme": "market",
+      "what": "A Politecnico di Bari study, published in Renewable Energy on 23 November 2026, finds the net present value of an Italian residential prosumer's own solar tends to flatten or fall beyond about 3 kW, while inside an energy community it beats the individual case from about 5-6 kW, and only on the assumption that the surplus is shared in full.",
+      "why": "Italy's small-scale segment is where the community incentive is meant to work, and this says the economics of a single roof stop improving at a size most roofs can already carry. The authors describe full surplus sharing as generally unrealistic, and report correcting errors in their own net-present-value code during the review, so the result is a direction rather than a number to build on.",
+      "source_name": "pv magazine Italia, 16 December 2026, reporting Berardi et al., Renewable Energy, 23 November 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/cer-le-sfide-del-prosumer-italiano/",
+      "checked": "2026-12-16"
     }
   ]
 }
