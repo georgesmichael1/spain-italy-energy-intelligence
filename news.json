@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-16T16:30+02:00",
-    "pass_no": 124,
+    "updated": "2026-12-16T18:30+02:00",
+    "pass_no": 125,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-16-it-ferx-closing",
+      "date": "2026-12-16",
+      "country": "IT",
+      "theme": "policy",
+      "what": "The first FER X Definitivo photovoltaic procedure closes at 12:00 on 17 December 2026. Felice Lucia of FER X Lab told pv magazine Italia he had identified 1,047 possible bidders from public authorisation acts, starting from 2,635 projects and excluding those already awarded support in the two 2025 procedures, and said the maximum contingent for the procedure fell from 8,000 to 3,500 MW. He also said the way capacity is counted changed: the 2025 procedures counted the lower of the plant's direct-current capacity and its inverters' capacity, while this one counts direct-current capacity, so the same plant counts for more megawatts. GSE has not published the list of bidders.",
+      "why": "If the candidate count is anywhere near right, the photovoltaic procedure is heavily oversubscribed against 3,500 MW, and in a pay-as-bid auction with a sealed envelope that means the discount offered decides everything: the winner is not paid a clearing price but its own bid. The counting change cuts the other way and is easy to miss, because a plant that counted for less last year now counts for more against the same ceiling.",
+      "source_name": "pv magazine Italia, 16 December 2026, interview with Felice Lucia of FER X Lab",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/asta-fer-x-in-chiusura-domani-prezzi-in-discesa/",
+      "checked": "2026-12-16"
+    },
     {
       "id": "n-2026-12-16-it-pv-6gw-ytd",
       "date": "2026-12-16",
