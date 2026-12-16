@@ -396,12 +396,12 @@ pages.borders=()=>`
   <div class="card"><h3>October 2026: how often each Spanish border was congested</h3><div class="hint">Share of the month's quarter-hours, Red Electrica's own congestion indicators. A border that is congested most of the time cannot be planned on; one that is almost never congested can.</div><table><thead><tr><th>Border</th><th>Congested into Spain</th><th>Congested out of Spain</th><th>Uncongested</th></tr></thead><tbody><tr><td><b>France</b></td><td>${fmt(fact('es-cong-fr-es-oct2026').value)}%</td><td>${fmt(fact('es-cong-es-fr-oct2026').value)}%</td><td>${fmt(fact('es-cong-none-fr-oct2026').value)}%</td></tr><tr><td><b>Portugal</b></td><td>${fmt(fact('es-cong-pt-es-oct2026').value)}%</td><td>${fmt(fact('es-cong-es-pt-oct2026').value)}%</td><td>${fmt(fact('es-cong-none-pt-oct2026').value)}%</td></tr></tbody></table><div class="src"><a href="https://www.ree.es/sites/default/files/11_PUBLICACIONES/Documentos/04-intercambios-internacionales-octubre-2026.xlsx" target="_blank" rel="noopener">Red Electrica, monthly international exchange bulletin, October 2026</a></div></div>`;
 
 pages.news=()=>`
-  <div class="card"><h3>News log</h3><div class="hint">Newest first. Each item in our words, with the publisher and the date we checked it.</div>
+  <div class="card"><h3>News log</h3><div class="hint">Newest first. 'What happened' summarises the publisher's report and links it; 'Our reading' is ours, not theirs. Date checked beside each source.</div>
   ${state.news.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(n=>`
     <div style="padding:10px 0;border-bottom:1px solid var(--line)">
       <div><span class="pill ${n.country==='ES'?'es':'it'}">${n.country}</span> <b>${esc(n.date)}</b></div>
       <div style="margin:4px 0">${esc(n.what)}</div>
-      <div style="color:#44505e"><b>Why it matters:</b> ${esc(n.why)}</div>
+      <div style="color:#44505e"><b>Our reading, not the publisher's:</b> ${esc(n.our_reading || n.why || '')}</div>
       <div class="src"><a href="${n.source_url}" target="_blank" rel="noopener">${esc(n.source_name)}</a></div>
     </div>`).join('')}</div>`;
 
