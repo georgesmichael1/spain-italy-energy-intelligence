@@ -138,7 +138,7 @@ es.set_column("A:A", 34); es.set_column("B:B", 14); es.set_column("C:C", 20); es
 es.set_column("E:E", 58); es.set_column("F:F", 44); es.set_column("G:G", 11)
 esrows = source_rows([f for f in F if f["country"] == "ES"])
 r = write_table(es, 4, esrows, HEAD, WID, num_cols=(1,), dec_cols=(1,))
-autoheight(es, 4, esrows, WID, (0, 4, 5))
+autoheight(es, 4, esrows, WID, (0, 1, 4, 5))
 es.freeze_panes(5, 0)
 page(es)
 # chart block
@@ -246,7 +246,7 @@ it.set_column("A:A", 34); it.set_column("B:B", 14); it.set_column("C:C", 20); it
 it.set_column("E:E", 58); it.set_column("F:F", 44); it.set_column("G:G", 11)
 itrows = source_rows([f for f in F if f["country"] == "IT"])
 r = write_table(it, 4, itrows, HEAD, WID, num_cols=(1,), dec_cols=(1,))
-autoheight(it, 4, itrows, WID, (0, 4, 5))
+autoheight(it, 4, itrows, WID, (0, 1, 4, 5))
 it.freeze_panes(5, 0)
 page(it)
 base = r + 2
