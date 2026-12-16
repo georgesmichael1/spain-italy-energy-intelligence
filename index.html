@@ -88,7 +88,7 @@ async function load(){
   const [f,n,l]=await Promise.all(['facts.json','news.json','interconnectors.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.json())));
   state.facts=f.facts; state.series=f.series||[]; state.news=n.news; state.links=l.interconnectors; state.meta=f.meta;
   {const mUp=f.meta&&f.meta.updated?new Date(f.meta.updated).getTime():0;
-   const nUp=(f.news||[]).reduce((a,x)=>Math.max(a,new Date(x.date+'T12:00:00').getTime()),0);
+   const nUp=(state.news||[]).reduce((a,x)=>Math.max(a,new Date(x.date+'T12:00:00').getTime()),0);
    const tUp=Math.max(mUp,nUp);
    $('#updated').textContent='updated '+(nUp>mUp?new Date(tUp).toLocaleDateString('en-GB',{day:'2-digit',month:'short'}):new Date(tUp).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}));}
 }
