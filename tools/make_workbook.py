@@ -419,14 +419,14 @@ page(sq)
 # ---------------- News ----------------
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
-nw.write("A2", "Newest first. In our words, with the publisher and the date we checked it.", f_sub)
-head = ["Date", "Country", "What happened", "Why it matters", "Source", "Checked"]
+nw.write("A2", "Newest first. 'What happened' summarises the publisher's report and cites it; 'Our reading' is ours, not theirs, and is never the publisher's words.", f_sub)
+head = ["Date", "Country", "What happened (the publisher's report)", "Our reading (not the publisher's)", "Source", "Checked"]
 wid = [11, 9, 74, 58, 40, 11]
 for c, h in enumerate(head): nw.write(4, c, h, f_h)
 for i, w in enumerate(wid): nw.set_column(i, i, w)
 for i, n in enumerate(sorted(N, key=lambda x: x["date"], reverse=True), start=5):
     nw.write(i, 0, n["date"], f_txt); nw.write(i, 1, n["country"], f_txt)
-    nw.write(i, 2, n["what"], f_txt); nw.write(i, 3, n["why"], f_txt)
+    nw.write(i, 2, n["what"], f_txt); nw.write(i, 3, n.get("our_reading") or n.get("why") or "", f_txt)
     nw.write(i, 4, n["source_name"], f_small); nw.write(i, 5, n["checked"], f_txt)
     nw.set_row(i, 48)
 nw.freeze_panes(5, 0)
