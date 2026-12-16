@@ -1,0 +1,39 @@
+# What actually pays a plant: Italy's contracts against Spain's market
+
+Written 16 December 2026. Our reading, not a publisher's. Every figure is the publisher's own, named beside it, and sits in the store with its URL and check date.
+
+The ranking in `where-the-gain-is.md` says Italian solar with storage comes first and Spanish standalone solar comes last. This brief is the argument behind that ordering, and it turns on one thing: in Italy a plant can be built against a contract, and in Spain it cannot.
+
+## Italy: two contracts, both auctioned
+
+Italian solar has a contract for difference available before construction. The FER X Definitivo procedure awards an exercise price reduced by the discount the bidder offers, and the rules settle the difference as the awarded price times the gradation coefficient, minus the larger of zero and the zonal price (GSE, Regole operative del DM FER X Definitivo, Parte A). It is paid on net energy fed into the grid for 20 years (GSE, awarded prices page). In the first competitive procedure the photovoltaic band runs from 68.47 to 100.071 EUR/MWh, with an exercise price of 84.271 and the discount applied to the upper price (GSE, bandi); the decree's own reference prices are 80 EUR/MWh with an upper price of 95 and a lower bound of 65 (GSE, awarded prices page).
+
+Storage has a second contract, separate from the energy one. MACSE pays a premium per MWh of usable capacity per year for 15 years, awarded by auction against a cap ARERA sets; the 2029 auction cleared at 10,716 to 12,792 EUR/MWh per year across the four areas and the 2028 one at 14,800 to 18,816 (Terna, Rendiconto degli esiti). ARERA's parameters behind the cap are an investment cost of 189,790 EUR/MWh, fixed operating costs of 4,486 EUR/MWh per year and a WACC of 8.2% for the 2029 auction (ARERA, deliberazione 332/2026/R/eel).
+
+Two details in that structure matter more than they look. The contract difference settles against the zonal price, not the national one, so a plant's basis risk is zonal: Sicily traded 18.4 EUR/MWh above the PUN in September 2026 (Terna), which is worth having if you are there and a cost if you are not. And the ranking applies a zonal coefficient capped at 30% of the upper exercise price, with gradation coefficients of 0.9 for existing mounting structures and 0.95 where capacity rises by at least 20% (GSE, rules), which means the same plant can rank differently depending on how it is built.
+
+## Spain: the market, plus two payments that are not yet defined
+
+Spain has no equivalent award in the store: the Spanish revenue lines documented here are the day-ahead market, the capacity market that starts in 2027, and adjustment services. Nothing in the file gives a Spanish solar plant a 20-year price before it is built.
+
+The market line is the one that decides, and the market already says what it thinks of a standalone solar hour: the P25 PPA for standalone solar was 30.93 EUR/MWh in the third quarter of 2026 against 48.00 for the hybrid in the same index (LevelTen). The gap is not a rounding difference, and it is the market's own verdict on the shape of Spanish solar output.
+
+The capacity market would add a second payment, but three of its parameters are unpublished: the firmness coefficients, the reserve price floor and the hybridisation threshold. Until the resolution appears, a Spanish hybrid cannot know whether it is bidding above a floor, and article 3(f) caps its firm power at the access capacity it already holds.
+
+Adjustment services are real money in aggregate, 4,770 EUR million to generators between January and November 2026 (Red Eléctrica), but that is a system total, not a per-megawatt rate a developer can underwrite, and the demand-side version of the same idea, SRAD, pays 53 EUR/MW per hour for being ready to cut consumption (Red Eléctrica, 26 November 2026).
+
+## The trade-off, stated honestly
+
+The Italian advantage is not that the money is bigger. It is that the money is contractable: a 20-year price and a 15-year capacity premium are what a lender needs, and neither exists in the Spanish file. A developer who can win an Italian award can finance a project that a Spanish merchant project of the same size would struggle to finance.
+
+The counterweight is that the Italian contract is only as good as winning it. The first FER X procedure's photovoltaic quotas run from a minimum of 210 MW to a maximum of 3,500 MW (GSE, bandi), against a queue where Terna's microzone map showed 449.25 GW of requests and 97.76 GW in operation (19 November 2026). The odds of an award are the constraint, not the price.
+
+Spain's advantage is the mirror image: no auction to win, and access that is comparatively available, at the cost of selling into a capture price the PPA market already discounts. That is a merchant business, and merchant businesses are for developers with a balance sheet and a trading view, not for a developer who needs a contract to reach financial close.
+
+Our reading, stated as ours: for an early-to-mid development IPP, the Italian route is worth the lower probability of award because the award is what makes the asset bankable; the Spanish route is worth taking only as a hybrid behind access already held, where the contract market pays nearly half again and the capacity market may add a third line once its parameters exist. Standalone Spanish solar is a merchant bet on a price the market has already marked down.
+
+## What would change this
+
+- The FER X photovoltaic ranking, once published: if the awarded prices come in at the bottom of the band, the Italian contract is worth less than the structure suggests.
+- The Spanish capacity resolution: published coefficients and a floor that a hybrid can clear would give Spain the contract-like line it lacks.
+- Any Spanish CfD or PPA-backed auction appearing in the file, which would change the comparison at its root.
