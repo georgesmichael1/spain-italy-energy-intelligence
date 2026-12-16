@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-16T10:20+02:00",
-    "pass_no": 117,
+    "updated": "2026-12-16T11:20+02:00",
+    "pass_no": 119,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 590
+    "count": 593
   },
   "facts": [
     {
@@ -8265,6 +8265,48 @@
       "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 16 December 2026",
       "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
       "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-reserve-floor",
+      "country": "ES",
+      "theme": "market",
+      "metric": "The reserve price floor in a capacity auction",
+      "value": "a price below the maximum of the firm power curve, set in the auction resolution, confidential, in EUR per MW of firm power and year, for main auctions and for existing installations other than demand",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 15.3, checked 16 December 2026",
+      "note": "Article 15.3 lets the resolution set both a fixed maximum for the firm power curve and, below it, a floor that applies to existing installations. An existing installation planning new investment may ask for the floor not to apply, supplying evidence that the system operator passes to the energy policy directorate, which decides. Both prices may be declared confidential, which means a bidder may not know the floor before bidding.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-hybridisation-threshold",
+      "country": "ES",
+      "theme": "market",
+      "metric": "When a hybrid installation escapes the reserve price floor",
+      "value": "when the value of the new investment divided by the value of the existing installation exceeds the hybridisation threshold set in the resolution",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, articles 3(m) and 15.3, checked 16 December 2026",
+      "note": "By default the floor applies to the whole hybrid installation where one module is existing and another is new investment. The escape depends on a ratio of two investment values, each of them the unit investment value per technology in EUR per MW of firm power times the module's firm power, so the threshold and the unit values both have to be published before a developer can tell whether its hybrid is capped.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-resolution-contents",
+      "country": "ES",
+      "theme": "market",
+      "metric": "What the auction resolution must define",
+      "value": "fourteen items, including the auction date, the firm power curve, any new-investment quota, the auction type, the service start date, the maximum price and any reserve price floor, the firmness coefficients, the flexibility threshold, the service periods per technology, the auction rules, the cost per MW of firm power awarded, the unit investment values per technology, the hybridisation new-investment threshold, and any percentages under article 15.8",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 12, checked 16 December 2026",
+      "note": "Several of these may be declared confidential: the firm power curve, any new-investment quota, and the maximum price and floor. The auction itself is sealed-bid and paid as bid, with the offer expressed in EUR per MW of firm power and year without decimals, and in main auctions the same bid value applies to every year of the service period (article 15.2).",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
       "checked": "2026-12-16"
     }
   ],
