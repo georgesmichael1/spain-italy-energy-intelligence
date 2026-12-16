@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-16T14:30+02:00",
-    "pass_no": 123,
+    "updated": "2026-12-16T16:30+02:00",
+    "pass_no": 124,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-16-it-pv-6gw-ytd",
+      "date": "2026-12-16",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Terna's installed-capacity portal shows Italy adding 624.09 MW of photovoltaic in November 2026 from 19,973 new plants, taking the year to 6,322.87 MW by 30 November, a change of +14.5% on the capacity in place at the start of the year and close to the whole of 2025's 6.4 GW. The number of new installations reached 183,110, and the country now has 2,275,198 photovoltaic plants holding 49,835.94 MW, 55.15% of renewable capacity. Storage integrated with renewables reached 6,626.64 MW and 13,074.51 MWh across 1,021,008 systems.",
+      "why": "Italy is installing about as much in eleven months as it did in the whole of last year, and it is doing it in small pieces: 183,110 installations carrying 6,322.87 MW is a distributed market, not a utility-scale one. That matters for the queue argument, because the megawatts landing are not the megawatts waiting: the 449.25 GW of connection requests are project positions, while the growth is rooftops and small ground mounts.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "checked": "2026-12-16"
+    },
     {
       "id": "n-2026-12-16-it-marche-aree-idonee",
       "date": "2026-12-16",
