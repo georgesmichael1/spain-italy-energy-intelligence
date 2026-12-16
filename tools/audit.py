@@ -49,9 +49,11 @@ def main():
 
     # Ranges are deliberately wide: this catches a unit mix-up or a stray digit,
     # not economic plausibility. MW covers national queue aggregates, and EUR/MWh
-    # covers capital costs per MWh of storage as well as market prices.
+    # covers capital costs per MWh of storage as well as market prices. The floor
+    # is -1000 because the Single Day-Ahead Coupling's harmonised minimum clearing
+    # price is -600 EUR/MWh, a published price a row may legitimately carry.
     ranges = {"MW": (0, 600000), "GWh": (-50000, 400000), "MWh": (-1e9, 5e8),
-              "EUR/MWh": (-500, 500000), "%": (-100, 100)}
+              "EUR/MWh": (-1000, 500000), "%": (-100, 100)}
     for row in facts:
         value, unit = row.get("value"), row.get("unit")
         if isinstance(value, (int, float)) and unit in ranges:
