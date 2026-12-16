@@ -1,11 +1,22 @@
 {
   "meta": {
-    "updated": "2026-12-15T21:25+02:00",
-    "pass_no": 75,
+    "updated": "2026-12-16T10:20+02:00",
+    "pass_no": 117,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50
   },
   "news": [
+    {
+      "id": "n-2026-12-16-it-most-expensive-week",
+      "date": "2026-12-16",
+      "country": "IT",
+      "theme": "price",
+      "what": "In the second week of December 2026 Italy's weekly average day-ahead price was the highest among the markets AleaSoft tracks, at 235.79 EUR/MWh, against 150.85 in the Nordic market, 209.26 in Spain and 217.94 in France. Italy's highest daily average of that week was 254.13 EUR/MWh on Tuesday 8 December, while the German market's Monday reached 352.60 EUR/MWh.",
+      "why": "Italy is back at the top of the European price table after a couple of anomalous weeks, which is the mirror image of the Spanish position: the same gas-set marginal hours, with a higher national average. For a developer weighing the two, the revenue per MWh is better in Italy and the connection queue is the constraint, while in Spain the permits are the surplus and the capture price is the problem.",
+      "source_name": "pv magazine Italia, 16 December 2026, reporting AleaSoft Energy Forecasting",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/mercato-italiano-torna-il-piu-caro-in-europa/",
+      "checked": "2026-12-16"
+    },
     {
       "id": "n-2026-12-02-ma-third-link-study",
       "date": "2026-12-02",
