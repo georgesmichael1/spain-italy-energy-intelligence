@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-16T14:30+02:00",
-    "pass_no": 123,
+    "updated": "2026-12-16T16:30+02:00",
+    "pass_no": 124,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 596
+    "count": 602
   },
   "facts": [
     {
@@ -8348,6 +8348,90 @@
       "note": "Stated in the article as the remainder after the 1.5 GW already covered. The law opens industrial-crisis areas, excludes agricultural land within them, caps residential and tourist zones at 50 kW, and allows rooftops on active farms only where the capacity is proportional to the farm's highest consumption over five years or to a renewable energy community's consumption.",
       "source_name": "pv magazine Italia, 16 December 2026, on the Marche regional law on suitable areas",
       "source_url": "https://www.pv-magazine.it/2026/12/16/marche-approvata-la-legge-sulle-aree-idonee/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-added-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic capacity added in November 2026",
+      "value": 624.09,
+      "unit": "MW",
+      "period": "November 2026",
+      "note": "From 19,973 new plants registered that month. October's additions were 864.66 MW from 25,026 plants.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-added-ytd-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic capacity added from 1 January to 30 November 2026",
+      "value": 6322.87,
+      "unit": "MW",
+      "period": "1 January to 30 November 2026",
+      "note": "Stated as a change of +14.5% on the capacity in place at the start of the year, and as close to the whole of 2025's additions, which the article puts at 6.4 GW.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-new-plants-ytd-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "New photovoltaic installations registered from 1 January to 30 November 2026",
+      "value": 183110,
+      "unit": "plants",
+      "period": "1 January to 30 November 2026",
+      "note": "Stated as +8.75% on the year. The count is plants, not capacity, which is why the Italian market reads as a small-scale one: many installations carrying comparatively little megawattage.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-plants-total-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic plants in operation in Italy",
+      "value": 2275198,
+      "unit": "plants",
+      "period": "at 30 November 2026",
+      "note": "Stated as 99.4% of all renewable plants in the country.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-pv-capacity-total-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic capacity in operation in Italy",
+      "value": 49835.94,
+      "unit": "MW",
+      "period": "at 30 November 2026",
+      "note": "Stated as 55.15% of total renewable capacity. Terna's separate national figure for all renewables and storage was 91,762 MW at 30 November, a different cut that includes hydro, wind, geothermal and storage.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
+      "published": "2026-12-16",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "it-storage-integrated-total-nov2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Storage systems integrated with renewables in Italy",
+      "value": 6626.64,
+      "unit": "MW",
+      "period": "at 30 November 2026",
+      "note": "1,021,008 systems holding 13,074.51 MWh of capacity. November alone added 106.36 MW and 185.44 MWh from 13,837 new systems.",
+      "source_name": "pv magazine Italia, 16 December 2026, reading Terna's installed generation capacity portal",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
       "published": "2026-12-16",
       "checked": "2026-12-16"
     }
