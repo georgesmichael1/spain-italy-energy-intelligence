@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-16T09:15+02:00",
-    "pass_no": 115,
+    "updated": "2026-12-16T09:45+02:00",
+    "pass_no": 116,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 580
+    "count": 585
   },
   "facts": [
     {
@@ -8125,6 +8125,76 @@
       "source_name": "OMIE, Electricity market page (structure, price limits and notification thresholds)",
       "source_url": "https://www.omie.es/en/mercado-de-electricidad",
       "published": "",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-firm-power-cap",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Ceiling on an installation's firm power",
+      "value": "the access capacity granted to the installation",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 3(f), checked 16 December 2026",
+      "note": "Article 3(f) defines firm power as installed power times the firmness coefficient and states that in no case may it exceed the access capacity the installation holds. For hybrid installations the order sums each module's installed power times that module's coefficient, so a battery added behind an existing connection can raise firm power only up to the connection already granted.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-coef-setter",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Who fixes the firmness coefficients",
+      "value": "the Secretary of State for Energy, in the resolution that convokes the auction, on a proposal from the CNMC",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 10.4, checked 16 December 2026",
+      "note": "The CNMC has a maximum of ten days from receiving the system operator's report on the technical conditions for participation. The order ties the proposal to article 25.4 of Regulation (EU) 2019/943. The system operator's report, requested by the energy policy directorate, also proposes the firm power curve and the flexibility coefficients per technology (article 10.1).",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-coef-range",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Range of a firmness coefficient",
+      "value": "a value between 0 and 1",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 3(g), checked 16 December 2026",
+      "note": "Defined as measuring the degree to which each reference technology contributes firm power to the peninsular system, in accordance with article 10. Article 10.3 says the determination may take into account intrinsic and extrinsic elements, past performance, and future capability under climatic or hydraulic conditions, and that the capacity service's operation procedure will set the calculation method.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-coef-gate",
+      "country": "ES",
+      "theme": "market",
+      "metric": "Which technologies may take part",
+      "value": "only those for which a firmness coefficient has been defined beforehand",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 10.2, checked 16 December 2026",
+      "note": "A technology without a published coefficient cannot bid at all, so the coefficient is the gate as well as the multiplier on the payment.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "es-capmarket-cnmc-conditions",
+      "country": "ES",
+      "theme": "market",
+      "metric": "What the CNMC's proposal carries besides the coefficients",
+      "value": "service periods per technology, reserve price floor, unit investment values per technology, and the hybridisation new-investment threshold",
+      "unit": "rule",
+      "period": "Orden TED/966/2026, article 10.4, checked 16 December 2026",
+      "note": "The order names them as the minimum content of the technical conditions for the auction resolution, alongside the coefficients. The reserve price floor is the order's precio inferior de reserva, which sits under a pay-as-bid auction rather than a clearing price.",
+      "source_name": "BOE, Orden TED/966/2026, consolidated text (BOE-A-2026-19329)",
+      "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+      "published": "2026-09-17",
       "checked": "2026-12-16"
     }
   ],
