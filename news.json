@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-16T10:25+02:00",
-    "pass_no": 117,
+    "updated": "2026-12-16T14:30+02:00",
+    "pass_no": 123,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-16-it-marche-aree-idonee",
+      "date": "2026-12-16",
+      "country": "IT",
+      "theme": "policy",
+      "what": "The Marche regional council approved on 15 December 2026, by delibera 41/2026, the law identifying further suitable areas for renewables. Of the 2.3 GW the region must add by 2030 against 2020, about 1.5 GW is already covered by plant built, authorised or under construction, which the article puts at 63% of the objective, leaving about 870 MW. The law enters into force the day after publication in the regional bulletin, opens industrial-crisis areas while excluding agricultural land inside them, caps residential and tourist zones at 50 kW, and allows rooftops on active farms only where capacity is proportional to the farm's highest consumption in five years or to a renewable energy community's consumption.",
+      "why": "A region that is already at 63% of its 2030 burden has little reason to open land, and this law does not: it concentrates on already-urbanised surfaces and small rooftops, which is the shape Italian regional permitting has taken since the suitable-areas framework started to bite. For a developer it narrows the search rather than widening it, and the 50 kW cap in residential and tourist zones closes the small-ground-mount route in exactly the places a tourist region would want it.",
+      "source_name": "pv magazine Italia, 16 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/16/marche-approvata-la-legge-sulle-aree-idonee/",
+      "checked": "2026-12-16"
+    },
     {
       "id": "n-2026-12-16-it-most-expensive-week",
       "date": "2026-12-16",
