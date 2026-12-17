@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-17T10:40+02:00",
-    "pass_no": 133,
+    "updated": "2026-12-17T12:40+02:00",
+    "pass_no": 135,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 605
+    "count": 607
   },
   "facts": [
     {
@@ -8474,6 +8474,34 @@
       "note": "AESS puts 3,400 MW on roofs producing 4,250 GWh a year, plus 101 MW on car-park canopies, for about 4,400 GWh in total, which it states as 48% of 2023 grid electricity consumption. It starts from a local GIS database, splits buildings by use, calibrates occupancy on 30 buildings with existing plant, and excludes historic, monumental, abandoned and UNESCO-perimeter buildings.",
       "source_name": "pv magazine Italia, 17 December 2026, on two rooftop-potential studies for Rome",
       "source_url": "https://www.pv-magazine.it/2026/12/17/quanto-produrrebbero-i-tetti-della-capitale-con-il-fotovoltaico-due-studi-a-confronto/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-veneto-pizat-status",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Status of the Veneto acceleration-zone plan",
+      "value": "approved by the regional Giunta on 16 December 2026, now before the regional council",
+      "unit": "status",
+      "period": "16 December 2026",
+      "note": "The Pizat, the plan identifying onshore acceleration zones, is the implementing act of the regional energy plan. It started in November 2025, was adopted by the executive on 28 July 2026, went to public consultation in August under the strategic environmental assessment, and drew 101 observations and 34 opinions, all analysed and adopted where consistent.",
+      "source_name": "pv magazine Italia, 17 December 2026, on the Veneto acceleration zones",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/zone-di-accelerazione-la-giunta-del-veneto-approva-la-proposta-di-piano/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-veneto-pizat-effect",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "What an acceleration zone changes for a project",
+      "value": "simplified procedures, and projects authorised by autorizzazione unica are exempt from environmental assessment provided the project carries the mitigation measures",
+      "unit": "rule",
+      "period": "as proposed in the Pizat, December 2026",
+      "note": "The regional councillor's statement is that the plan concentrates on photovoltaics and storage, only within the areas national law already defines as suitable, favouring already urbanised or serviced land and minimising agricultural land take.",
+      "source_name": "pv magazine Italia, 17 December 2026, on the Veneto acceleration zones",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/zone-di-accelerazione-la-giunta-del-veneto-approva-la-proposta-di-piano/",
       "published": "2026-12-17",
       "checked": "2026-12-17"
     }
