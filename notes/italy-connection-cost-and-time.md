@@ -1,0 +1,59 @@
+# What a Terna connection costs and how long it takes at 30-100 MW
+
+Written 17 December 2026. Our reading, not a publisher's. Every figure is the publisher's own, named beside it. Where a figure rests on a secondary source, it says so.
+
+## Who you deal with
+
+Terna is the connection operator for plants of 10 MW and above connected at high or very high voltage (dati.terna.it, Connessioni). A 30-100 MW project is therefore always Terna's customer, never the distributor's, and the steps, the charge and the unit costs below are the ones that apply.
+
+## What it costs
+
+The cost is not a market price. Terna's Rapporto sui costi medi degli impianti di rete publishes unit reference values (valori unitari di riferimento) for the elements a connection is made of, and Terna's own calculation table (Allegato 2, Tabella A) combines them: a length of line multiplied by its kilometre value, plus the station elements, for each conventional solution, whether antenna, entra-esce, derivazione or doppia antenna.
+
+Lines, in thousand euro per kilometre: 132-150 kV at 270 single circuit and 410 double; 220 kV at 350 and 450; 380 kV at 500 and 760. Cables are an order higher: 150 kV at 1,600 (aluminium) to 1,800 (copper), 220 kV at 1,950 to 2,850, 380 kV at 3,250.
+
+Stations, in thousand euro: a 132-150 kV line bay is 450 in the normal air-insulated version and 236 in the reduced one, 950 and 507 gas-insulated; a new 132-150 kV double-busbar switchyard is 2,350 air-insulated and 3,280 gas-insulated. The 220 kV equivalents are 650 and 336 for a bay, 2,550 for a switchyard.
+
+Three rules sit on top of the table, from the same Terna report and the TICA:
+
+- the detail solution may not raise the cost by more than 20% above the average given with the general solution;
+- site remediation, and the conditions imposed in the environmental procedure, are added to the network works (TICA art. 22, commi 2 and 3, cited by the report);
+- these are Terna's works. The applicant's own connection works, the impianto di utenza, are the applicant's to build and pay for.
+
+I have not put a total on a 30-100 MW connection and will not: the length of line and the number of bays are site facts, and the point of a unit-value table is that the reader puts their own site into it.
+
+## How long it takes, as far as the documents publish
+
+Terna publishes the clock for its own steps (terna.it, La procedura di connessione):
+
+- 90 calendar days from confirmation of the request to the connection proposal, which carries the general technical solution, the connection charge and the list of obligations for authorising the network works;
+- 120 calendar days to accept the proposal, with payment of part of the charge;
+- 60 working days for Terna's benestare where the applicant designs the network works;
+- the authorisation request must be filed within 120 working days for a high-voltage connection, or 180 for very high voltage, counted from acceptance of the proposal;
+- 90 calendar days for the detail solution, then 60 days to accept it;
+- works on the plant must start within 18 months of accepting the proposal, with quarterly updates in between.
+
+What that clock does not contain is the time to authorise and build the network works, which is where the years go. Terna publishes no average elapsed time from request to energisation that I have found, so there is no single "how long" figure here: any such figure would be ours.
+
+## What changed on 9 September 2026, and it changes the answer
+
+Decreto MASE n. 291 of 8 September 2026, in force 9 September, implements article 7 of DL 21/2026, converted by law 49/2026, which inserted article 10-bis into the TUFER (D.Lgs. 190/2024). Read from the decree itself:
+
+- Terna divides the transmission grid into microzones and publishes, for each, the additional capacity that can be accepted, updated at least quarterly (art. 3, art. 4.4);
+- that capacity must be at least 150% of the 2030 renewable and storage targets in Table 1 of Annex C-bis of D.Lgs. 190/2024, net of what is expected to connect on distribution networks (art. 4.1.b);
+- at least thirty days before an Open Season opens, Terna publishes the additional capacity and the Offer point by point, separating capacity available with no further network works from capacity that becomes available once Terna builds them, with the state of each work (art. 5.1);
+- after the Open Season Terna issues an attestation of the selected connection solution (art. 7), and that attestation is what allows the authorisation applications to be filed;
+- capacity is reserved when the applicant tells Terna the authorisation has been published, and Terna reserves it in chronological order of that publication date (art. 9.1);
+- connection solutions already issued lose effect fifteen days after ARERA publishes its implementing rules, except those whose network works Terna has already validated or which are already authorised or existing (art. 10.1).
+
+Terna published the microzones for the first time on 19 November 2026 (terna.it, operator news).
+
+## What this means for a 30-100 MW ticket
+
+Our reading: the connection has stopped being a queue position and become a race. A connection solution no longer holds capacity by itself; what holds capacity is a published authorisation, and the reservation is granted in the order authorisations are published. For an early-to-mid development IPP that inverts the usual order of work: the authorisation is the asset, and the connection is what you claim with it.
+
+The queue that made this necessary is Terna's own number: more than 600 GW of connection requests from renewable plants and batteries across almost 10,000 projects on the transmission grid alone (Terna, audizione at ARERA, 10-11 September 2026), against 304.89 GW of renewable and 282.89 GW of storage requests on its portal at 31 October 2026 (dati.terna.it).
+
+## What I could not confirm
+
+ARERA's implementing rules under article 10-bis had not been adopted as of mid-November 2026, and the date of the first Open Season is disputed: one reading says the end of 2026 or early 2027, another the end of 2027 (assosolare, 2 December 2026, secondary). No Open Season date is stated here, and nothing here implies a window is open. Whether the 150% test produces usable capacity in Puglia, Sicilia and Sardegna, where the queue is concentrated, is a question for Terna's microzone data, which I have not read yet.
