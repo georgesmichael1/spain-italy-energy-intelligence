@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-17T20:39+02:00",
-  "pass_no": 140,
+  "updated": "2026-12-17T22:37+02:00",
+  "pass_no": 141,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 641
+  "count": 643
  },
  "facts": [
   {
@@ -8979,6 +8979,34 @@
    "source_name": "Terna, Dati - Connessioni, TE.R.R.A.",
    "source_url": "https://dati.terna.it/connessioni/terra",
    "published": "2026-11-30",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "it-open-season-active-session",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Open season session active on Terna's connection portal",
+   "value": "none",
+   "unit": "status",
+   "period": "at 17 December 2026",
+   "note": "The five session fields on Terna's Open Season page (active session, qualification deadline, last date to aggregate, opening, closing) all show a dash, and the link to the map of the offer points to a placeholder address.",
+   "source_name": "Terna, My Terna - Connessioni, Open Season",
+   "source_url": "https://myterna-conn-sit-cr.powerappsportals.com/it-IT/",
+   "published": "2026-12-17",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "it-arera-connection-rules-check",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "ARERA provisions on the new connection regime in its electricity list, 27 November to 16 December 2026",
+   "value": "none",
+   "unit": "status",
+   "period": "23 items checked 17 December 2026",
+   "note": "ARERA's electricity latest-news list carries no provision on connections, the TICA revision or open seasons across the 23 items from 27 November to 16 December 2026. Article 10-bis, comma 1 of D.Lgs. 190/2024 sets a term of 180 days from entry into force for those provisions, which ran out in August 2026.",
+   "source_name": "ARERA, Elettricita - ultime novita",
+   "source_url": "https://www.arera.it/en/operatore-elettricita",
+   "published": "2026-12-16",
    "checked": "2026-12-17"
   }
  ],
