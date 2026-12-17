@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-17T12:45+02:00",
-    "pass_no": 135,
+    "updated": "2026-12-17T14:40+02:00",
+    "pass_no": 136,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 607
+    "count": 611
   },
   "facts": [
     {
@@ -8502,6 +8502,62 @@
       "note": "As proposed in the Pizat, December 2026, provided the project carries its mitigation measures. The regional councillor says the plan concentrates on photovoltaics and storage, only inside the areas national law already defines as suitable, favouring urbanised or serviced land.",
       "source_name": "pv magazine Italia, 17 December 2026, on the Veneto acceleration zones",
       "source_url": "https://www.pv-magazine.it/2026/12/17/zone-di-accelerazione-la-giunta-del-veneto-approva-la-proposta-di-piano/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-cacer-granted-total",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Grants conceded under the CACER facility to date",
+      "value": 1041.3,
+      "unit": "EUR million",
+      "period": "at the tenth concession act, December 2026",
+      "note": "Cumulative grants to 39,186 beneficiaries under the facility for renewable energy communities and self-consumption set up by the PNRR decree.",
+      "source_name": "pv magazine Italia, 17 December 2026, on GSE's tenth concession act for the CACER facility",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-cacer-resources-total",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Total resources of the CACER facility",
+      "value": 1041.5,
+      "unit": "EUR million",
+      "period": "after law 152/2026, December 2026",
+      "note": "Law 152/2026 raised the endowment by 246 EUR million to this total. Against 1,041.3 EUR million conceded, the article states 200,000 EUR remains unspent, so the facility is effectively exhausted.",
+      "source_name": "pv magazine Italia, 17 December 2026, on GSE's tenth concession act for the CACER facility",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-cacer-tenth-act",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Tenth CACER concession act",
+      "value": 291,
+      "unit": "beneficiaries",
+      "period": "published December 2026",
+      "note": "Awarding 23.4 MW of capacity and 10.1 EUR million in grants. The ninth act, published in October, carried 505 beneficiaries, 37.6 MW and 16.7 EUR million. Lombardia had 35 of the new beneficiaries, Campania and Veneto 32 each, Sicilia 30 and Piemonte 24.",
+      "source_name": "pv magazine Italia, 17 December 2026, on GSE's tenth concession act for the CACER facility",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
+      "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-cacer-max-grant-tenth",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Largest single grant in the tenth CACER act",
+      "value": 419995.8,
+      "unit": "EUR",
+      "period": "published December 2026",
+      "note": "Awarded to Villa Bucher Srl for a 999.99 kW project at San Venanzo in the province of Terni, which is also the largest plant in the act.",
+      "source_name": "pv magazine Italia, 17 December 2026, on GSE's tenth concession act for the CACER facility",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
       "published": "2026-12-17",
       "checked": "2026-12-17"
     }
