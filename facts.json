@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-17T14:40+02:00",
-    "pass_no": 136,
+    "updated": "2026-12-17T16:45+02:00",
+    "pass_no": 137,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 611
+    "count": 616
   },
   "facts": [
     {
@@ -8559,6 +8559,76 @@
       "source_name": "pv magazine Italia, 17 December 2026, on GSE's tenth concession act for the CACER facility",
       "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
       "published": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-ferx-calendar-ordinary",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Calendar of the ordinary FER X procedures",
+      "value": "seven procedures, quarterly, December 2026 to June 2028",
+      "unit": "calendar",
+      "period": "December 2026 to June 2028",
+      "note": "December 2026, March 2027, June 2027, September 2027, December 2027, March 2028, June 2028, each open to photovoltaics, wind, hydro and gas residues from water treatment (article 2, Table 1, under article 5 of the DM of 18 June 2026).",
+      "source_name": "MASE, Decreto Direttoriale n. 82 of 7 August 2026, article 2 (progression of the FER X procedures)",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/DecretoDirettoriale_82_7_agosto_2026-pdf.pdf",
+      "published": "2026-08-07",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-ferx-calendar-nzia",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Calendar of the NZIA FER X procedures",
+      "value": "four procedures: December 2026, June 2027, December 2027, March 2028",
+      "unit": "calendar",
+      "period": "December 2026 to March 2028",
+      "note": "Photovoltaics and wind in December 2026, June 2027 and March 2028; wind only in December 2027 (article 2, Table 2, under article 6 of the DM of 18 June 2026).",
+      "source_name": "MASE, Decreto Direttoriale n. 82 of 7 August 2026, article 2 (progression of the FER X procedures)",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/DecretoDirettoriale_82_7_agosto_2026-pdf.pdf",
+      "published": "2026-08-07",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-ferx-calendar-changeable",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Can the FER X calendar change",
+      "value": "yes, by MASE decree on the results of earlier procedures and on contingents running out",
+      "unit": "rule",
+      "period": "article 2.2, in force",
+      "note": "Article 2.2 of the same decree. The calendar is a plan rather than a commitment, which matters for a project timing its qualification against a window two or three rounds out.",
+      "source_name": "MASE, Decreto Direttoriale n. 82 of 7 August 2026, article 2 (progression of the FER X procedures)",
+      "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/DecretoDirettoriale_82_7_agosto_2026-pdf.pdf",
+      "published": "2026-08-07",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-ferx-pv-conventional-cost",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Conventional investment cost per kW of photovoltaic used to size the FER X bond",
+      "value": 900,
+      "unit": "EUR/kW",
+      "period": "as reported 7 December 2026",
+      "note": "Secondary source: pmi.it, reading Table 2 of Annex 1 to the DM of 18 June 2026 and the operating rules. The same article gives the provisional bond as 5% of the conventional investment, the admissible quota as at most 95% of nominal power, and minimum capitalisation as 10% of the conventional investment up to 100 million EUR, 5% up to 200 million and 2% above. To be confirmed against the decree itself.",
+      "source_name": "pmi.it, 7 December 2026 (secondary source; article states it was generated with artificial intelligence)",
+      "source_url": "https://www.pmi.it/economia/green-economy/498764/calendario-aste-fer-x-qualifica-preliminare.html",
+      "published": "2026-12-07",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "it-ferx-second-qualification-deadline",
+      "country": "IT",
+      "theme": "policy",
+      "metric": "Deadline to request preliminary qualification for the March 2027 FER X procedure",
+      "value": "2027-01-07",
+      "unit": "date",
+      "period": "for the procedure of March 2027",
+      "note": "Secondary source: pmi.it, 7 December 2026, on GSE's indication. Expressions of interest for that procedure are expected in the last ten days of January and the first days of February, subject to the next bando.",
+      "source_name": "pmi.it, 7 December 2026 (secondary source; article states it was generated with artificial intelligence)",
+      "source_url": "https://www.pmi.it/economia/green-economy/498764/calendario-aste-fer-x-qualifica-preliminare.html",
+      "published": "2026-12-07",
       "checked": "2026-12-17"
     }
   ],
