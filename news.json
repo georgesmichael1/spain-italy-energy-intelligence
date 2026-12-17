@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-16T18:30+02:00",
-    "pass_no": 125,
+    "updated": "2026-12-17T10:40+02:00",
+    "pass_no": 133,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-17-it-rome-rooftops",
+      "date": "2026-12-17",
+      "country": "IT",
+      "theme": "grid",
+      "what": "Two studies put Rome's rooftop photovoltaic potential at very different sizes. A paper in Energy by researchers at the National and Kapodistrian University of Athens and the Athens National Observatory puts it at 1,420.5 MW and 2,035 GWh a year from 29.1 square kilometres of compatible roof, equal to 68.72% of domestic electricity consumption and about 9% of total consumption, gross of plant already installed. AESS, in Rome's Climate City Contract presented on 3 March 2026, puts 3,400 MW on roofs for 4,250 GWh a year, plus 101 MW on car-park canopies, about 4,400 GWh in total or 48% of 2023 grid consumption.",
+      "why": "The gap between the two is methodology, not measurement: the Greek study applies Copernicus data and coefficients calibrated in Athens uniformly across 27 capitals, while AESS works from a local GIS database, splits buildings by use, calibrates occupancy on thirty buildings with existing plant and excludes historic, monumental and UNESCO-perimeter buildings. Two numbers this far apart on the same city are a reminder that a rooftop-potential figure is a statement about assumptions, and the one to trust for a project decision is the one whose exclusions match the local planning rules.",
+      "source_name": "pv magazine Italia, 17 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/quanto-produrrebbero-i-tetti-della-capitale-con-il-fotovoltaico-due-studi-a-confronto/",
+      "checked": "2026-12-17"
+    },
     {
       "id": "n-2026-12-16-it-ferx-closing",
       "date": "2026-12-16",
