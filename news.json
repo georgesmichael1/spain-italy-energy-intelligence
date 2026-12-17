@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-17T10:40+02:00",
-    "pass_no": 133,
+    "updated": "2026-12-17T12:40+02:00",
+    "pass_no": 135,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-17-it-veneto-acceleration-zones",
+      "date": "2026-12-17",
+      "country": "IT",
+      "theme": "policy",
+      "what": "Veneto's regional Giunta approved on 16 December 2026 the proposal for its Pizat, the plan identifying onshore acceleration zones, sending it to the regional council. The plan concentrates on photovoltaics and storage, only within the areas national law already defines as suitable, favouring urbanised or serviced land; projects authorised through the single authorisation are to be exempt from environmental assessment provided they carry the mitigation measures. The consultation drew 101 observations and 34 opinions.",
+      "why": "Acceleration zones are the one part of the Italian permitting framework that changes the timeline rather than the paperwork: an exemption from environmental assessment is worth months on a project schedule, and months are what a queue position is made of. The catch is the same one the Marche law showed yesterday, that the zones are drawn only inside areas already deemed suitable, so a region that has been restrictive about suitable areas will be restrictive about acceleration zones too.",
+      "source_name": "pv magazine Italia, 17 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/zone-di-accelerazione-la-giunta-del-veneto-approva-la-proposta-di-piano/",
+      "checked": "2026-12-17"
+    },
     {
       "id": "n-2026-12-17-it-rome-rooftops",
       "date": "2026-12-17",
