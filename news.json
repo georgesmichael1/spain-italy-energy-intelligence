@@ -1,12 +1,23 @@
 {
   "meta": {
-    "updated": "2026-12-17T12:40+02:00",
-    "pass_no": 135,
+    "updated": "2026-12-17T14:40+02:00",
+    "pass_no": 136,
     "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
     "count": 50,
     "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
   },
   "news": [
+    {
+      "id": "n-2026-12-17-it-cacer-exhausted",
+      "date": "2026-12-17",
+      "country": "IT",
+      "theme": "policy",
+      "what": "GSE published the tenth concession act under the CACER facility for renewable energy communities and self-consumption: 291 new beneficiaries, 23.4 MW of capacity and 10.1 EUR million in grants, taking the cumulative total to 39,186 beneficiaries and 1,041.3 EUR million. Total resources are 1,041.5 EUR million after law 152/2026 added 246 EUR million, which leaves 200,000 EUR unspent. The largest single grant in the act was 419,995.80 EUR, for a 999.99 kW project at San Venanzo in the province of Terni.",
+      "why": "The facility is effectively closed: 200,000 EUR left against a 1,041.5 EUR million endowment means no new applicant can count on it. For anyone whose Italian small-scale case rested on the CACER grant, that revenue line is now a question of timing rather than design, and the fallback is the FER X route or the market. The geographic spread is also worth noting, Lombardia, Campania, Veneto and Sicilia taking most of this act, because it says where the small-project pipeline is actually being built.",
+      "source_name": "pv magazine Italia, 17 December 2026",
+      "source_url": "https://www.pv-magazine.it/2026/12/17/facility-cacer-assegnata-la-quasi-totalita-delle-risorse/",
+      "checked": "2026-12-17"
+    },
     {
       "id": "n-2026-12-17-it-veneto-acceleration-zones",
       "date": "2026-12-17",
