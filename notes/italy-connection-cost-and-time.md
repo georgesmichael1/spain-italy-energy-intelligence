@@ -54,6 +54,16 @@ Our reading: the connection has stopped being a queue position and become a race
 
 The queue that made this necessary is Terna's own number: more than 600 GW of connection requests from renewable plants and batteries across almost 10,000 projects on the transmission grid alone (Terna, audizione at ARERA, 10-11 September 2026), against 304.89 GW of renewable and 282.89 GW of storage requests on its portal at 31 October 2026 (dati.terna.it).
 
+## Where the queue sits, now by microzone
+
+Terna's microzone file is published, 77 rows with three columns each in MW: plant in operation, requests already authorised, requests still to be authorised. At 30 November 2026 the extremes are the argument.
+
+PUGLIA 02 holds 44,655.45 MW of requests still to be authorised against 2,406.88 MW in operation and 3,767.66 MW already authorised. BASILICATA 02 holds 19,343.67 against 1,435.29 in operation. SICILIA 01 holds 19,397.27 against 1,117.57, SICILIA 04 19,292.56 against 1,646.09, SICILIA 06 17,893.74 against 2,103.91, SARDEGNA 03 17,812.82 against 1,922.53, PUGLIA 06 17,948.27 against 1,253.46.
+
+LOMBARDIA 01 is the mirror image: 13,074.70 MW in operation, 1,181.80 authorised and 16,156.66 waiting. The queue there is smaller than the fleet already built, which is not true anywhere in the south.
+
+Our reading: at microzone level the question stops being "is there capacity in Italy" and becomes "which microzone, and can I be the project that gets authorised first in it". That is the same test the decree sets, and the numbers above are what it looks like on the map.
+
 ## What I could not confirm
 
-ARERA's implementing rules under article 10-bis had not been adopted as of mid-November 2026, and the date of the first Open Season is disputed: one reading says the end of 2026 or early 2027, another the end of 2027 (assosolare, 2 December 2026, secondary). No Open Season date is stated here, and nothing here implies a window is open. Whether the 150% test produces usable capacity in Puglia, Sicilia and Sardegna, where the queue is concentrated, is a question for Terna's microzone data, which I have not read yet.
+ARERA's implementing rules under article 10-bis had not been adopted as of mid-November 2026, and the date of the first Open Season is disputed: one reading says the end of 2026 or early 2027, another the end of 2027 (assosolare, 2 December 2026, secondary). No Open Season date is stated here, and nothing here implies a window is open. Whether the 150% test produces usable capacity in Puglia, Sicilia and Sardegna is still open: Terna has published the queue by microzone, which is above, but not yet the additional capacity it will offer per microzone, which is the figure that decides whether an open season means anything in the south. The file carries no date of its own; the 30 November 2026 date comes from the TE.R.R.A. page that serves it.
