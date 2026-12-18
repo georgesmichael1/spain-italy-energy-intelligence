@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-18T00:39+02:00",
-  "pass_no": 142,
+  "updated": "2026-12-18T02:38+02:00",
+  "pass_no": 143,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 647
+  "count": 650
  },
  "facts": [
   {
@@ -9064,6 +9064,48 @@
    "source_url": "https://www.miteco.gob.es/es/energia/energia-electrica/electricidad/acceso-conexion.html",
    "published": "2026-12",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "es-concurso-access-injection-deadline",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Deadline to inject energy for a winning installation under the draft concursos order",
+   "value": "the article 1.1.b) deadline of Real Decreto-ley 23/2020, or an earlier date the bidder commits to",
+   "unit": "rule",
+   "period": "draft order in public hearing",
+   "note": "Article 9 of the draft. The committed date is understood as the date the definitive operating authorisation is obtained.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, article 9",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "es-concurso-access-guarantees",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Guarantees a bidder must lodge in an access-capacity concurso",
+   "value": "two: one for the injection commitment where earlier injection is offered, one mandatory for the socio-economic, environmental and demographic commitments",
+   "unit": "rule",
+   "period": "draft order in public hearing",
+   "note": "Article 10 of the draft, lodged with the Caja General de Depositos; amounts set in Annex IV, penalties in Annex V.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, article 10",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-second-bando-status",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Status of the bando for the second FER X procedure",
+   "value": "not published; the bandi page lists the first procedure only",
+   "unit": "status",
+   "period": "checked 18 December 2026",
+   "note": "GSE's bandi page carries the expression-of-interest bandi and the participation bandi for the first competitive procedure only, codes PC_EOL_2026_01, PC_EOLNZIA_2026_01, PC_FTV_2026_01, PC_FTVNZIA_2026_01 and PC_IDR_2026_01. No bando for the March 2027 procedure appears.",
+   "source_name": "GSE, FER X Definitivo - Bandi",
+   "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/bandi",
+   "published": "2026-12-18",
+   "checked": "2026-12-18"
   }
  ],
  "series": [
