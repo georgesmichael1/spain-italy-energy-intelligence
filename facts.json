@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-18T14:42+02:00",
-  "pass_no": 149,
+  "updated": "2026-12-18T22:48+02:00",
+  "pass_no": 154,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 668
  },
@@ -505,11 +505,11 @@
    "value": "4,200 MW Spain to Portugal; 3,500 MW Portugal to Spain",
    "unit": "MW",
    "period": "from 2 July 2026",
-   "note": "The new 400 kV Pontevedra-Viana do Castelo link added about 1,000 MW. Beariz and Fontefría substations on the Spanish side.",
-   "source_name": "Red Eléctrica press release, 2 July 2026",
-   "source_url": "https://www.ree.es/en/press-office/news/press-release/2026/07/spain-and-portugal-inaugurate-the-new-400-kv-northern-electricity-interconnection-a-strategic-project-for-the-european-union",
+   "note": "The release states the link raises exchange capacity by about 1,000 MW to 4,200 MW from Spain to Portugal and 3,500 MW from Portugal to Spain. Re-checked 18 December 2026 against the release and its PDF at ree.es/sites/default/files/2026-07/NP_Interconexion-ESP-PT-Finalizacion.pdf, after the English address previously cited was found dead.",
+   "source_name": "Red Eléctrica, press release of 2 July 2026 on the new northern 400 kV interconnection (Spanish version; the English address cited until 18 December 2026 now returns 404)",
+   "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/07/espana-y-portugal-inauguran-la-nueva-interconexion",
    "published": "2026-07-02",
-   "checked": "2026-12-13"
+   "checked": "2026-12-18"
   },
   {
    "id": "it-import-capacity-2023",
@@ -8835,11 +8835,11 @@
    "value": "2026-09-08",
    "unit": "date",
    "period": "in force 9 September 2026",
-   "note": "MASE Decreto n. 291, implementing article 7 of DL 21/2026 converted by law 49/2026, which inserted article 10-bis into D.Lgs. 190/2024.",
+   "note": "MASE Decreto n. 291, implementing article 7 of DL 21/2026 converted by law 49/2026, which inserted article 10-bis into D.Lgs. 190/2024. The decree states it enters into force the day after publication on the ministry's site and prints no publication date, so 9 September 2026 is the reported publication date plus one day, not a date the decree itself carries. Re-checked 18 December 2026.",
    "source_name": "MASE, Decreto n. 291 of 8 September 2026 (full text)",
    "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
    "published": "2026-09-08",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   {
    "id": "it-conn-microzone-capacity-150",
