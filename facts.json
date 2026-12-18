@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-18T06:41+02:00",
-  "pass_no": 145,
+  "updated": "2026-12-18T10:43+02:00",
+  "pass_no": 147,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 660
+  "count": 664
  },
  "facts": [
   {
@@ -8610,12 +8610,12 @@
    "metric": "Conventional investment cost per kW of photovoltaic used to size the FER X bond",
    "value": 900,
    "unit": "EUR/kW",
-   "period": "as reported 7 December 2026",
-   "note": "Secondary source: pmi.it, reading Table 2 of Annex 1 to the DM of 18 June 2026 and the operating rules. The same article gives the provisional bond as 5% of the conventional investment, the admissible quota as at most 95% of nominal power, and minimum capitalisation as 10% of the conventional investment up to 100 million EUR, 5% up to 200 million and 2% above. To be confirmed against the decree itself.",
-   "source_name": "pmi.it, 7 December 2026 (secondary source; article states it was generated with artificial intelligence)",
-   "source_url": "https://www.pmi.it/economia/green-economy/498764/calendario-aste-fer-x-qualifica-preliminare.html",
-   "published": "2026-12-07",
-   "checked": "2026-12-17"
+   "period": "as stated in the operating rules",
+   "note": "Table 3 of the operating rules gives the specific investment cost per technology: photovoltaics 900 EUR/kW, wind 1,420, hydro 3,160, gas residues from water treatment 3,500. The provisional bond is 5% of the investment so calculated. This row previously rested on a secondary article and is now read from the rules themselves.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
   },
   {
    "id": "it-ferx-second-qualification-deadline",
@@ -9245,6 +9245,62 @@
    "source_name": "Terna, operator news, 26 November 2026",
    "source_url": "https://www.terna.it/en/electric-system/publications/operators-news/detail/pubblicazione-esiti-definitivi-asta",
    "published": "2026-11-26",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-provisional-bond-rate",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Provisional bond as a share of the conventional investment in FER X",
+   "value": 5,
+   "unit": "%",
+   "period": "current rules",
+   "note": "The rules compute the investment as the requested power quota multiplied by the specific investment cost of Table 3, and the bond as 5% of that. Read from the rules' own text, not from the secondary article that first carried it.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-admissible-quota",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Admissible power quota in a FER X procedure",
+   "value": "the minimum of the requested quota, 95% of nominal power, the power implied by the bond lodged and the power for which financial solidity is shown",
+   "unit": "rule",
+   "period": "current rules",
+   "note": "The rules state the admissible quota is the minimum of those four values, with the bond-implied power computed as the bond amount divided by 5% of the specific investment cost.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-capitalisation-bands",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Minimum capitalisation to show financial solidity in FER X",
+   "value": "10% up to 100 million EUR of investment, 5% on the part to 200 million, 2% above",
+   "unit": "rule",
+   "period": "current rules",
+   "note": "The rules state the capitalisation cannot be extended to the wider corporate group, unlike the bank declaration.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-investment-cost-wind",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Specific investment cost per kW of wind used to size the FER X bond",
+   "value": 1420,
+   "unit": "EUR/kW",
+   "period": "current rules",
+   "note": "Table 3 of the operating rules: wind 1,420 EUR/kW, hydro 3,160, gas residues from water treatment 3,500, against photovoltaics at 900.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
    "checked": "2026-12-18"
   }
  ],
