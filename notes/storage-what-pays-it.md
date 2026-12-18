@@ -30,6 +30,19 @@ That is the whole of it: the two countries differ less in the price of electrici
 
 Our reading, stated as ours: for an early-to-mid development IPP, stand-alone storage belongs in Italy behind a MACSE award, and in Spain only as the second module of a hybrid that already holds access.
 
+## What the definitive 2029 results add
+
+Terna confirmed the MACSE 2029 results as definitive on 26 November 2026, two days after the auction, and the rendiconto carries the detail the announcement did not. Per area, the marginal premium and the weighted average of the selected offers:
+
+- Centro Sud: 10,716 and 10,716 EUR/MWh-year, 2,800 MWh selected.
+- Sardegna: 10,925 and 10,925, 531 MWh selected.
+- Sicilia: 12,145 marginal against 11,467 weighted, 3,068 MWh selected.
+- Sud e Calabria: 12,792 marginal against 11,575 weighted, 9,601 MWh selected.
+
+Across all areas 16,000 MWh of capacity and 16,409.208 MWh of energy were selected, with 2,532.017 MW of withdrawal power and 2,534.035 MW of injection power.
+
+Our reading: the gap between the marginal and the average premium is where the auction's discipline shows. In Centro Sud and Sardegna every selected offer was paid the clearing price; in Sicilia and Sud e Calabria the clearing price sits well above what the selected projects on average asked, which means the marginal bid set the price for a queue of cheaper ones. That is the same mechanism a developer is bidding into, and it is the reason a marginal bid at the reserve price does not get paid the reserve price.
+
 ## What would change this
 
 - The Spanish capacity resolution, if its coefficients and floor let a battery clear a payment worth having. That is the one publication that could turn Spain from a gamble into a business.
