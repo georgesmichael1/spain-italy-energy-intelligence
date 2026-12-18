@@ -29,7 +29,7 @@ Since 27 November 2026 MITECO has had a draft ministerial order in public hearin
 
 The mechanism behind it, from Real Decreto 1183/2020 as recited in the State Secretariat's resolution of 19 July 2024: a node qualifies when the capacity freed is at least 100 MW on the peninsula or 50 MW off it; the system operator reports qualifying nodes on the first working day of each month; the State Secretariat may agree a concurso within two months, and if it does not, no concurso is held at those nodes; the convocatoria follows by ministerial order within twelve months; and capacity freed at a node with an agreed concurso is reserved for it and cannot be granted under the ordinary chronological rule.
 
-Our reading: this is the Spanish answer to whether a new project can get a connection, and it is that node capacity is allocated by auction, with the first auction written for wind. A solar developer's route is no longer a queue position; it is a policy decision that has gone the other way.
+Our reading, and it needs its limits stated: what the draft does is take node capacity that would otherwise be granted by the chronological rule and put it into a scored competition written for wind. It does not say that photovoltaics is excluded from the Spanish grid, and it should not be read that way. The capacity studies suspended in November 2026 affect nodes, not a technology; 27 January 2027 is the date the analysis of suspended procedures is due to resume, not a statement that capacity exists at any particular node; and the capacity market is a revenue route rather than a connection permit. What a solar developer has lost in Spain, so far, is the assumption that the queue is the only door.
 
 ## How a wind concurso would be decided, from the draft's scoring annex
 
