@@ -31,6 +31,16 @@ The mechanism behind it, from Real Decreto 1183/2020 as recited in the State Sec
 
 Our reading: this is the Spanish answer to whether a new project can get a connection, and it is that node capacity is allocated by auction, with the first auction written for wind. A solar developer's route is no longer a queue position; it is a policy decision that has gone the other way.
 
+## How a wind concurso would be decided, from the draft's scoring annex
+
+Annex III of the draft ranks applications on 100 points and there is no price bid among them. The split is 4 points for timing, 20 for technology, 36 for socio-economic and demographic impact and 40 for environmental effect, so three quarters of the score sit in criteria a developer cannot buy, only design for.
+
+The timing block is small but sharp: 0.1 point for each complete month the applicant commits to inject before the fifth milestone of Real Decreto-ley 23/2020 falls due, capped at 3 points, with the commitment applying to the whole installation including any storage; and one extra point where the application is for capacity reached through the distribution network below the concurso node, was requested before 1 January 2026 and was notified a suspension.
+
+The technology block, capped at 20 points, pays for storage: the ratio of storage power to requested access capacity scores 0 at 5 per cent, 1 point at 5 to 15 per cent, 2 at 15 to 30, 3 at 30 to 45, 4 at 45 to 60 and 5 at 60 per cent or more, with further points for the hours of storage.
+
+Our reading: this is a beauty contest, not an auction. In a price auction the cheapest developer wins; here the wind project that brings a battery, hires in the right places and sites itself away from environmental sensitivity wins. For a solar developer watching from outside it also explains the design: the order is not just closed to photovoltaics, it is written to pay for the things a wind project needs.
+
 ## The caveat that dates all of it
 
 Every one of those figures is base data at 27 October 2026, which is before the 20 November approval voided the node capacities calculated on the previous scenarios. The report itself says so in the rows that carry it. The auction map therefore describes the old plan, and the blocks above have to be re-read after 27 January 2027 on the newly calculated capacities. The CNMC's own description of these capacities is that they are informative and cannot be totalled across nodes, because some nodes influence others.
