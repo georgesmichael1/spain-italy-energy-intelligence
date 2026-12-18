@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-18T02:38+02:00",
-  "pass_no": 143,
+  "updated": "2026-12-18T04:39+02:00",
+  "pass_no": 144,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 650
+  "count": 654
  },
  "facts": [
   {
@@ -9105,6 +9105,62 @@
    "source_name": "GSE, FER X Definitivo - Bandi",
    "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/bandi",
    "published": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "es-concurso-scoring-total",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Points on which access-capacity concurso applications are ranked, and how they split",
+   "value": "100 in total: 4 temporal, 20 technology, 36 socio-economic and demographic, 40 environmental",
+   "unit": "points",
+   "period": "draft order in public hearing",
+   "note": "Annex III of the draft. The ranking is by score; there is no price bid among the criteria.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, Annex III",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "es-concurso-scoring-early-injection",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Score for committing to inject before the fifth milestone of Real Decreto-ley 23/2020",
+   "value": 0.1,
+   "unit": "points per complete month",
+   "period": "draft order in public hearing",
+   "note": "Annex III, criterion Temp_01: 0.1 point for each complete calendar month before the milestone falls due, capped at 3 points, and the commitment applies to the whole installation including storage.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, Annex III",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "es-concurso-scoring-suspended-distribution",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Additional score for a distribution-connected application suspended before 1 January 2026",
+   "value": 1,
+   "unit": "points",
+   "period": "draft order in public hearing",
+   "note": "Annex III, criterion Temp_02: one extra point where the applicant can show it requested access on the distribution network below the concurso node before 1 January 2026 and the network operator notified a suspension under article 20.1 of Real Decreto 1183/2020.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, Annex III",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "es-concurso-scoring-storage",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Score for storage added to a wind project, by storage power against requested access capacity",
+   "value": "0 to 5",
+   "unit": "points",
+   "period": "draft order in public hearing",
+   "note": "Annex III, criterion Tec_01: bands at 5, 15, 30, 45 and 60 per cent of requested capacity scoring 0, 1, 2, 3, 4 and 5 points, with further points for the hours of storage. The technology block is capped at 20 points.",
+   "source_name": "MITECO, Propuesta de Orden de concursos de acceso eolicos, Annex III",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-concurso-acceso-eolicos/Propuesta%20de%20Orden%20de%20Concursos%20de%20Acceso%20Eolicos.pdf",
+   "published": "2026-11-27",
    "checked": "2026-12-18"
   }
  ],
