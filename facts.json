@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-18T10:43+02:00",
-  "pass_no": 147,
+  "updated": "2026-12-18T12:42+02:00",
+  "pass_no": 148,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 664
+  "count": 666
  },
  "facts": [
   {
@@ -9299,6 +9299,34 @@
    "period": "current rules",
    "note": "Table 3 of the operating rules: wind 1,420 EUR/kW, hydro 3,160, gas residues from water treatment 3,500, against photovoltaics at 900.",
    "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, published 12 November 2026; read from the lavoripubblici mirror because gse.it refuses the file)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-pv-nominal-power",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "How a photovoltaic plant's nominal power is counted for FER X",
+   "value": "the sum of the nominal power of each module in the plant, measured at Standard Test Conditions",
+   "unit": "rule",
+   "period": "current rules",
+   "note": "Point iv of the rules' definitions. The rules give the worked example that matters: where the authorisation states only 4 MW of injection but the project installs 9,000 modules of 500 W each, the nominal power to declare at qualification is 4,500 kW. So the plant is counted on its direct-current module power, not its inverter or injection capacity.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, 12 November 2026; read from the lavoripubblici mirror)",
+   "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
+   "published": "2026-11-12",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "it-ferx-power-source-document",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Document from which the plant's nominal power is read at qualification",
+   "value": "the technical data of the components named in the enabling title, or the authorised project where the title does not state it",
+   "unit": "rule",
+   "period": "current rules",
+   "note": "The rules say the figure must come from the components in the title, and only where the title is silent may the authorised project be used, with evidence that the document was filed with the administration.",
+   "source_name": "GSE, Regole operative DM FER-X Definitivo (text of the rules, 42 pages, 12 November 2026; read from the lavoripubblici mirror)",
    "source_url": "https://www.lavoripubblici.it/documenti2026/lvpb3/regole-operative-fer-x-definitivo.pdf",
    "published": "2026-11-12",
    "checked": "2026-12-18"
