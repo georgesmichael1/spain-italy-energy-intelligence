@@ -22,6 +22,29 @@ Three rules sit on top of the table, from the same Terna report and the TICA:
 
 I have not put a total on a 30-100 MW connection and will not: the length of line and the number of bays are site facts, and the point of a unit-value table is that the reader puts their own site into it.
 
+## The full unit-value table, verified at source on 19 December 2026
+
+The values quoted above were taken from Terna's report on the average cost of network installations (Rapporto sui costi medi degli impianti di rete), Allegato 1, and re-read there on 19 December 2026. Every figure reproduced. The whole of Tabella 1S, the station elements, in thousand euro:
+
+| Element | AIS normal | AIS reduced | GIS normal | GIS reduced |
+| --- | --- | --- | --- | --- |
+| Line bay 380 kV | 980 | 468 | 2,250 | 1,093 |
+| Line bay 220 kV | 650 | 336 | 1,300 | 681 |
+| Line bay 132-150 kV | 450 | 236 | 950 | 507 |
+| Line bay 36 kV | 153 | - | 172 | - |
+
+| Switchyard, double busbar with coupler | AIS | GIS |
+| --- | --- | --- |
+| 380 kV | 3,200 | 4,850 |
+| 220 kV | 2,550 | 3,450 |
+| 132-150 kV | 2,350 | 3,280 |
+
+And the line values, in thousand euro per kilometre: 380 kV at 500 single circuit and 760 double; 220 kV at 350 and 450; 132-150 kV at 270 and 410. Cables, per kilometre: 380 kV extruded at 3,250; 220 kV at 2,850 (extruded 550 MVA), 2,050 (copper) and 1,950 (aluminium); 150 kV at 1,800 (copper) and 1,600 (aluminium).
+
+The 20% rule is in the same document: where a detail solution (STMD) updates the cost of the network works, it may not exceed by more than 20% the average cost given with the general solution (STMG).
+
+Our reading, unchanged by the check: a 30-100 MW ticket at 132-150 kV is buying a line bay at 450 thousand euro in the normal air-insulated version, or 950 gas-insulated, plus whatever length of line the site needs at 270 thousand euro a kilometre single circuit, plus a share of a switchyard if there is no existing one to connect into. Those are the numbers to carry into a site visit, and the file still does not turn them into a total, because the length of the line is a fact about the place.
+
 ## How long it takes, as far as the documents publish
 
 Terna publishes the clock for its own steps (terna.it, La procedura di connessione):
