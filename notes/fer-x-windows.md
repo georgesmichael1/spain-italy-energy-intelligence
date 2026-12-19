@@ -48,6 +48,28 @@ The rules settle a question the file had been carrying since 16 December, when F
 
 So a plant is counted on its module power, and a project can carry more megawatts into the auction than its connection would suggest. What caps it is the admissible quota, at most 95 per cent of that nominal power, and the bond, which is sized on the same nominal figure. The practical effect for a 30-100 MW ticket is that the number that matters in the application is the DC module total, not the inverter or the injection capacity.
 
+## The zonal coefficients are published, and they move the ranking without touching the price
+
+A correction to this file's own earlier caution, and it matters for the answer. The locational coefficients of the photovoltaic procedures are not an unpublished quantity: they are printed in Table 1 of the director's decree of 2 October 2026 n. 93, in EUR/MWh, by market zone and by band of capacity increase S.
+
+| Market zone | ≤ 1 GW | 1-2 | 2-3 | 3-4 | 4-5 | 5-6 | 6-7 GW |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sardegna | 8,7 | 21,4 | 28,5 | 28,5 | 28,5 | 28,5 | 28,5 |
+| Sicilia | 6,2 | 7,8 | 11,9 | 28,5 | 28,5 | 28,5 | 28,5 |
+| Calabria | 2,5 | 2,6 | 3,5 | 6,1 | 8,7 | 13,2 | 24,3 |
+| Sud | 2,1 | 2,2 | 2,4 | 3,2 | 4,1 | 5,5 | 8,5 |
+| Centro-Sud | 1,0 | 1,2 | 1,3 | 1,5 | 1,7 | 1,8 | 1,9 |
+| Nord | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Centro Nord | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Two rules sit on the table, from the same article 3, and they are what makes it a ranking instrument rather than a subsidy.
+
+First, the coefficient is added to the offer for the ranking only. The awarded price remains the upper exercise price less the reduction offered, so a zone bonus cannot buy a project a higher price, only a better position (art. 3.3).
+
+Second, whether a zone's offers get the coefficient at all depends on a gap the decree does not print: the difference between renewable capacity installed in the zone since 2021 and that zone's burden-sharing target for 2030. Where the zone is already at or above target, the coefficient applies to all its offers, in the band set by the gap plus the zone's offered power. Where the zone is below target, GSE sets a quota for the zone and the coefficient applies only to offers beyond the one that crosses that quota; below it the coefficient is zero (arts. 3.4 to 3.7). The zone quotas are published with the bando (art. 3.8), and the whole mechanism is to be updated at least every two years (art. 3.9).
+
+Our reading: for a 30-100 MW ticket the coefficient is the one part of the auction that can be read before bidding, because the table is public and the bands are wide. In Sardegna and Sicilia a project can be carrying 28,5 EUR/MWh of ranking advantage while bidding the same price as a competitor in the Nord, where the coefficient is zero. What cannot be read in advance is whether the zone is over or under its target, because that depends on the monitoring data at the close of the expressions of interest, and in an under-target zone it depends on where the zone quota falls. So the coefficient narrows the field of places worth bidding from, but it does not by itself decide the winner: the reduction offered still does.
+
 ## What I could not confirm
 
 The bond and the capitalisation bands are no longer secondary. The operating rules, read in full on 18 December 2026, state them directly: Table 3 gives the specific investment cost per technology, 900 EUR/kW for photovoltaics, 1,420 for wind, 3,160 for hydro and 3,500 for gas residues from water treatment; the investment is the requested power quota multiplied by that figure; the provisional bond is 5% of it; and the admissible quota is the minimum of the requested quota, 95% of nominal power, the power implied by the bond lodged and the power for which financial solidity is shown. The capitalisation bands are 10% of the investment up to 100 million EUR, 5% on the part to 200 million and 2% above, and the rules say it cannot be extended to the wider corporate group. The 7 January qualification deadline is no longer secondary either: GSE's own notice of 1 December 2026 states that the second procedure is expected in March 2027 and that, to receive the qualification outcome in time, the request must be sent by 7 January 2027, adding that it does not guarantee a timely outcome for requests sent later or where the procedure is suspended for document requests. Expressions of interest are expected indicatively between the last ten days of January and early February, with exact dates in the bando. Everything about the calendar and the quotas is from the ministry's decree and GSE's own bandi.
