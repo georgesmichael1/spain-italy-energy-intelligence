@@ -38,9 +38,21 @@ Three candidates, in the order we would rank them.
 
 Our reading, stated as ours: the highest gain for an early-to-mid development IPP in these two markets is Italian solar with storage behind a connection that is already secured, contracted through FER X for the energy and MACSE for the storage. Second is the Spanish hybrid behind existing access. Third, and clearly behind both, is Spanish standalone solar.
 
+## What has been added since 16 December, and whether it moves the ranking
+
+Four things have come into the file since this brief was written, and none of them changes the order. One of them narrows where in Italy the first route should be aimed, which is why it is written down here rather than left in the store.
+
+**The Italian locational coefficients are published.** They were not when this brief was drafted. Table 1 of the director's decree of 2 October 2026 n. 93 prints them in EUR per MWh by market zone and by band of capacity increase: Sardegna 8,7 to 28,5, Sicilia 6,2 to 28,5, Calabria 2,5 to 24,3, Sud 2,1 to 8,5, Centro-Sud 1,0 to 1,9, and zero in the Nord and Centro Nord. They apply to the ranking only and never change the awarded price, and they only apply at all where the zone is already at or above its 2030 burden-sharing target, or beyond a zone quota where it is below. So the brief's phrase "in the south" was right and can now be sharpened: the ranking gives a Sardinian or Sicilian offer a head start of up to 28,5 EUR/MWh over an identical offer in the north, and a project in Calabria or the Sud a smaller one. That is an argument about which zone to bid in, not about which country to build in.
+
+**The Spanish connection has a price, and it is a rate rather than a total.** Real Decreto 1183/2020 puts a guarantee of 40 EUR per kW installed in front of the request, cancels it only when the plant has its exploitation authorisation, and executes it if the permits lapse, with a five-year life for the permits and no published unit cost for the network works. That does not change the ranking, but it changes what the Spanish routes cost to hold: a Spanish permit is an option with a premium and a five-year expiry, which is consistent with the file's reading that permits are the abundant thing there.
+
+**The FER X numbers now rest on GSE's own bandos.** Photovoltaic 210, 350 and 3,500 MW, NZIA 90, 150 and 252.412, wind 100 and 1,400.399, with exercise prices of 68.470, 84.271 and 100.071 EUR/MWh for photovoltaics and 73.737, 89.538 and 100.071 for wind, all read from the bandos on 19 December. Nothing moved; the figures the brief quotes are the ones GSE printed.
+
+**The first procedure has closed and the ranking has not appeared.** It closed on 17 December at noon, GSE has ten working days to publish the ranking, and it publishes no aggregate of the expressions of interest, so how contested the round was is not knowable until the ranking appears. The brief's warning that the contract is only as good as winning it stands, and the answer to "what did Italian solar actually clear at" is now a dated wait rather than an open question.
+
 ## What would change that ranking
 
-- The Spanish capacity resolution, when it appears: the coefficients and the floor decide whether a Spanish hybrid gets a second revenue line at all. The first FER X procedure closes on 17 December 2026 at 12:00, and its result will say what Italian solar actually cleared at, rather than what the band allowed.
+- The Spanish capacity resolution, when it appears: the coefficients and the floor decide whether a Spanish hybrid gets a second revenue line at all. The first FER X procedure closed on 17 December 2026 at 12:00 and its ranking is due within ten working days; that ranking will say what Italian solar actually cleared at, rather than what the band allowed.
 - The 2028 Bay of Biscay link, if it slips again, removes any Spanish export case for the rest of the decade.
 - Italian open seasons under the microzone regime, which Terna says will run at least quarterly, are where an Italian position is actually won or lost.
 
