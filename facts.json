@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-19T14:55+02:00",
-    "pass_no": 162,
+    "updated": "2026-12-19T20:56+02:00",
+    "pass_no": 165,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 691
+    "count": 692
   },
   "facts": [
     {
@@ -9679,6 +9679,20 @@
       "source_name": "Terna, Rapporto sui costi medi degli impianti di rete, Allegato 1, Tabella 1S (valori unitari di riferimento), read from Terna's own file",
       "source_url": "https://my.terna.it/_api/knowledgearticles(42b8393a-388f-f111-8076-3833c5bffef3)/terna_file/$value",
       "published": null,
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "it-macse-premium-notice-rule",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Notice the MACSE maximum premium must be given before an auction",
+      "value": "at least 60 days before the auction",
+      "unit": "rule",
+      "period": "second batteries auction, delivery year 2029",
+      "note": "ARERA deliberazione 332/2026/R/eel of 24 September 2026: the maximum premium, together with the other technical and economic parameters, must be made known to operators at least 60 days before the auction, which is also why the Authority declined to index the premium to lithium carbonate prices. The same deliberation fixes the parameters behind the cap: investment cost 189,790 EUR per MWh with a 12% oversizing coefficient, opex 4,486 EUR per MWh per year at 3% of battery capex, WACC 8.2%, and a maximum premium of 27,000 EUR per MWh per year, rounded up to the nearest thousand.",
+      "source_name": "ARERA, deliberazione 24 settembre 2026, 332/2026/R/eel, massimo premio per l'asta con anno di consegna 2029",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/332-2026-R-eel.pdf",
+      "published": "2026-09-24",
       "checked": "2026-12-19"
     }
   ],
