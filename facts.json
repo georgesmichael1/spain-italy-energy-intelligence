@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-19T12:55+02:00",
-    "pass_no": 161,
+    "updated": "2026-12-19T14:55+02:00",
+    "pass_no": 162,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 687
+    "count": 691
   },
   "facts": [
     {
@@ -9623,6 +9623,62 @@
       "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, Decreto Direttoriale 2 October 2026 n. 93, published on gse.it",
       "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/DECRETO%20DIRETTORIALE_93_02-10-2026.pdf",
       "published": "2026-10-02",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "it-conn-vur-bay-220",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Unit reference value for a 220 kV line bay",
+      "value": "650 normal AIS; 336 reduced AIS; 1,300 normal GIS; 681 reduced GIS thousand EUR",
+      "unit": "thousand EUR",
+      "period": "current Terna reference values",
+      "note": "Table 1S of Terna's report on the average cost of network installations, which is the table Terna's own connection proposal is built from. AIS is air-insulated, GIS gas-insulated, nrm normal and rid reduced. The values are per element, so a connection's cost is the length of line plus the number of bays and any switchyard, which is a site calculation and not one this file performs.",
+      "source_name": "Terna, Rapporto sui costi medi degli impianti di rete, Allegato 1, Tabella 1S (valori unitari di riferimento), read from Terna's own file",
+      "source_url": "https://my.terna.it/_api/knowledgearticles(42b8393a-388f-f111-8076-3833c5bffef3)/terna_file/$value",
+      "published": null,
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "it-conn-vur-switchyard-220",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Unit reference value for a new 220 kV double-busbar switchyard",
+      "value": "2,550 AIS; 3,450 GIS thousand EUR",
+      "unit": "thousand EUR",
+      "period": "current Terna reference values",
+      "note": "Table 1S of Terna's report on the average cost of network installations, which is the table Terna's own connection proposal is built from. AIS is air-insulated, GIS gas-insulated, nrm normal and rid reduced. The values are per element, so a connection's cost is the length of line plus the number of bays and any switchyard, which is a site calculation and not one this file performs.",
+      "source_name": "Terna, Rapporto sui costi medi degli impianti di rete, Allegato 1, Tabella 1S (valori unitari di riferimento), read from Terna's own file",
+      "source_url": "https://my.terna.it/_api/knowledgearticles(42b8393a-388f-f111-8076-3833c5bffef3)/terna_file/$value",
+      "published": null,
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "it-conn-vur-bay-380",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Unit reference value for a 380 kV line bay",
+      "value": "980 normal AIS; 468 reduced AIS; 2,250 normal GIS; 1,093 reduced GIS thousand EUR",
+      "unit": "thousand EUR",
+      "period": "current Terna reference values",
+      "note": "Table 1S of Terna's report on the average cost of network installations, which is the table Terna's own connection proposal is built from. AIS is air-insulated, GIS gas-insulated, nrm normal and rid reduced. The values are per element, so a connection's cost is the length of line plus the number of bays and any switchyard, which is a site calculation and not one this file performs.",
+      "source_name": "Terna, Rapporto sui costi medi degli impianti di rete, Allegato 1, Tabella 1S (valori unitari di riferimento), read from Terna's own file",
+      "source_url": "https://my.terna.it/_api/knowledgearticles(42b8393a-388f-f111-8076-3833c5bffef3)/terna_file/$value",
+      "published": null,
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "it-conn-vur-switchyard-380",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Unit reference value for a new 380 kV double-busbar switchyard",
+      "value": "3,200 AIS; 4,850 GIS thousand EUR",
+      "unit": "thousand EUR",
+      "period": "current Terna reference values",
+      "note": "Table 1S of Terna's report on the average cost of network installations, which is the table Terna's own connection proposal is built from. AIS is air-insulated, GIS gas-insulated, nrm normal and rid reduced. The values are per element, so a connection's cost is the length of line plus the number of bays and any switchyard, which is a site calculation and not one this file performs.",
+      "source_name": "Terna, Rapporto sui costi medi degli impianti di rete, Allegato 1, Tabella 1S (valori unitari di riferimento), read from Terna's own file",
+      "source_url": "https://my.terna.it/_api/knowledgearticles(42b8393a-388f-f111-8076-3833c5bffef3)/terna_file/$value",
+      "published": null,
       "checked": "2026-12-19"
     }
   ],
