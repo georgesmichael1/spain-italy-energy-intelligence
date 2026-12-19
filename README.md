@@ -57,6 +57,27 @@ Working answer, to be tested as the store grows:
 
 ## What is not verified yet
 
+### Open now, as at 19 December 2026
+
+| Open item | What closes it | Last checked |
+| --- | --- | --- |
+| FER X first-procedure ranking: what Italian solar actually cleared at | GSE publishes the ranking within ten working days of the 17 December close | 19 Dec |
+| FER X second-procedure bando, and the zone quotas that come with it | GSE's bandi page | 19 Dec |
+| How contested the first FER X procedure was (eligible capacity behind the offers) | only the ranking: GSE publishes each applicant's result in the portal and no aggregate | 19 Dec |
+| ARERA's revision of the TICA under article 10-bis, which starts the fifteen-day clock that voids existing connection solutions | an ARERA deliberation | 19 Dec |
+| Terna's additional capacity per microzone, and the first open season | Terna's portal: the session fields are empty and the offer map link still points at google.it | 19 Dec |
+| Spain's post-Horizonte-2030 access picture, node by node | MITECO's December operator report: still the 46,788-byte error page behind a browser user agent | 19 Dec |
+| The Spanish capacity-market convocatoria: coefficients, floor, quotas, date | a BOE resolution | 19 Dec |
+| Spain's November day-ahead average | Red Electrica's November bulletin (file returns 404) or OMIE's monthly file | 19 Dec |
+| Italy's November PUN and monthly demand | Terna's monthly report: the listing still stops at 31 October 2026 | 19 Dec |
+| December's Italian band prices | GME's listing: newest entry is November 2026 | 19 Dec |
+| The Spanish concursos draft order becoming an order in force | MITECO, hearing closed 22 December 2026 | 19 Dec |
+| A published unit cost for Spanish network works | structural: the Spanish framework sets who pays, not how much | 19 Dec |
+| The twenty-one Italian regional queue figures re-checked at source | structural: no file route, only the TE.R.R.A. map card | 19 Dec |
+
+### How each item was closed, or what trap it left behind
+
+
 - Closed in pass 65: the FER X payment period. It is 20 years, stated twice on GSE's awarded-prices page, once for the all-inclusive tariff and once for the two-way contract for difference. The scanned decree of 18 June 2026 is no longer needed for it. Recorded honestly: the dashboard had carried the 20-year figure without a source, pass 64 removed it for that reason, and pass 65 put it back with the page behind it.
 - Closed in pass 64: the FER X operative rules, which return 403 to a plain request but open in a browser. They are the rules approved by director's decree on 11 November 2026, and they replace the ones approved on 2 October 2026 n. 93. What is still open on this file is one number: the length of the payment period, which the rules refer to as a period without stating how many years and which is set in the decree of 18 June 2026, a scanned PDF with no text layer that would need OCR or a page-by-page read.
 - Closed in pass 63: the FER X first-procedure capacity quotas, which pass 54 recorded as sitting behind the FER-X portal. They are in the participation bandi, published on gse.it's public Bandi page: solar PV 210 minimum, 350 objective, 3,500 maximum MW; NZIA solar 90, 150 and 252.412 MW; wind 100 and 1,400.399 MW. The same bandi carry the procedure's indexated exercise prices and the quota each market zone is allowed. What was left open there is now closed for the coefficients and corrected in pass 161: Table 1 of the director's decree of 2 October 2026 n. 93 does print them, in EUR/MWh, by market zone and by band of capacity increase, from 8,7 to 28,5 in Sardegna and Sicilia down to zero in the Nord and Centro Nord, and the rows are in the store. What depends on the offers is not the table but whether a zone's offers get it at all: the coefficient applies where the zone is already at or above its 2030 burden-sharing target, and where it is below, only to offers beyond a zone quota that GSE publishes with the bando (arts. 3.4 to 3.8). The Regole Operative are readable too, from the lavoripubblici mirror, since pass 153.
@@ -78,6 +99,8 @@ Working answer, to be tested as the store grows:
 - Italian monthly demand for November 2026: Terna's download centre carries Fabbisogno Italia as a live chart rather than a file, so there is no published monthly total to read and the figure will arrive with the monthly report. Checked on 15 December 2026. Checked again on 16 December 2026 by working the Download Center's own demand section by hand: Fabbisogno, then Statistiche, then Domanda, which serves an annual table of demand coverage by region and source whose newest year is 2024, with a Scarico File link. The records endpoint behind it is alive, because the microzone file still downloads from the same endpoint today, so the limit is the dataset rather than access, and November's monthly total is not in a downloadable dataset at all.
 
 ## Log
+
+- **Pass 166, 19 December 2026, 22:56 Cairo.** A pass on the file rather than on the world, and it was overdue. The open-items section had grown to fourteen thousand characters of history in which the things actually open could hide, and two stale claims were found in it today alone: the coefficients that turned out to be published, and the bandos that turned out to be readable. It now opens with a register of the thirteen items that are genuinely open as at 19 December, each with what would close it and the date it was last checked, and the history of closures and traps follows below it. No rows changed, workbook unchanged.
 
 - **Pass 165, 19 December 2026, 20:56 Cairo.** The MACSE parameters taken back to ARERA's deliberation, and all four reproduce: investment cost 189.790 EUR per MWh with the 12% oversizing coefficient, opex 4.486 EUR per MWh per year at 3% of battery capex, WACC 8,2%, and a maximum premium of 27.000 EUR per MWh per year for the 2029 auction. The deliberation also carries a rule the store did not: the maximum premium must be published at least sixty days before the auction, which is why ARERA refused to index it to lithium carbonate prices, and that is now a row. One row added, 692 facts, audit passing, workbook rebuilt at 169.732 bytes. The check is in notes/source-check-2026-12-19-macse.md.
 
