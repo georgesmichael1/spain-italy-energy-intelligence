@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-19T20:56+02:00",
-    "pass_no": 165,
+    "updated": "2026-12-20T01:00+02:00",
+    "pass_no": 167,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 692
+    "count": 694
   },
   "facts": [
     {
@@ -9694,6 +9694,34 @@
       "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/332-2026-R-eel.pdf",
       "published": "2026-09-24",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "it-pv-rtb-median-q3-2026",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Median value of an Italian ready-to-build photovoltaic project, third quarter 2026",
+      "value": 109300,
+      "unit": "EUR per MWp",
+      "period": "July to September 2026",
+      "note": "nTeaser's transaction values on its own platform, reported to pv magazine Italia: transactions ranged from 70,000 to 145,000 EUR per MWp with this median. The same source puts the value a FER X contract adds at up to 20,000 EUR per MWp. Platform data from one marketplace, not a regulator's figure.",
+      "source_name": "pv magazine Italia, 18 December 2026, nTeaser third-quarter data",
+      "source_url": "https://www.pv-magazine.it/2026/12/18/nteaser-contratto-fer-x-aggiunge-fino-a-20-000-e-mwp-per-progetti-fotovoltaici-in-sviluppo/",
+      "published": "2026-12-18",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-bess-rtb-median-q3-2026",
+      "country": "IT",
+      "theme": "market",
+      "metric": "Median value of an Italian ready-to-build battery project, third quarter 2026",
+      "value": 40200,
+      "unit": "EUR per MW",
+      "period": "July to September 2026",
+      "note": "nTeaser's transaction values on its own platform, reported to pv magazine Italia: battery projects traded between 21,000 and 52,000 EUR per MW with this median, against a median of 34,000 EUR per MW in the second quarter. Platform data from one marketplace, not a regulator's figure.",
+      "source_name": "pv magazine Italia, 18 December 2026, nTeaser third-quarter data",
+      "source_url": "https://www.pv-magazine.it/2026/12/18/nteaser-contratto-fer-x-aggiunge-fino-a-20-000-e-mwp-per-progetti-fotovoltaici-in-sviluppo/",
+      "published": "2026-12-18",
+      "checked": "2026-12-20"
     }
   ],
   "series": [
