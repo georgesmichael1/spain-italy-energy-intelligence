@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-20T19:05+02:00",
-  "pass_no": 176,
+  "updated": "2026-12-21T01:10+02:00",
+  "pass_no": 179,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 700
+  "count": 703
  },
  "facts": [
   {
@@ -9806,6 +9806,48 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
    "published": "2026-08-06",
    "checked": "2026-12-20"
+  },
+  {
+   "id": "eu-tyndp-grid-cost-benefit",
+   "country": "EU",
+   "theme": "grid",
+   "metric": "What additional European grid investment buys by 2040",
+   "value": "up to 4 billion EUR a year of investment against up to 8 billion EUR a year of system cost saved",
+   "unit": "EUR per year, two published figures side by side",
+   "period": "by 2040",
+   "note": "ENTSO-E states it as a pair, not as a ratio: additional grid investments of up to 4 billion EUR annually could reduce Europe's electricity system costs by up to 8 billion EUR annually, and summarises that as every euro invested saving two in system costs. The two figures are kept side by side here because the ratio is the publisher's own summary and not something this file computes.",
+   "source_name": "ENTSO-E, Draft TYNDP 2026, news release of 18 December 2026",
+   "source_url": "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/",
+   "published": "2026-12-18",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "eu-tyndp-curtailment-avoided",
+   "country": "EU",
+   "theme": "grid",
+   "metric": "Renewable output that additional interconnections could keep from being wasted",
+   "value": "up to 61",
+   "unit": "TWh per year",
+   "period": "by 2040",
+   "note": "ENTSO-E's words: additional interconnections could prevent up to 61 TWh of renewable electricity from being wasted annually by 2040, meaning output that is curtailed today because the network cannot carry it.",
+   "source_name": "ENTSO-E, Draft TYNDP 2026, news release of 18 December 2026",
+   "source_url": "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/",
+   "published": "2026-12-18",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "eu-tyndp-marginal-cost-gap",
+   "country": "EU",
+   "theme": "market",
+   "metric": "Narrowing of marginal cost differences between neighbouring countries from more interconnection",
+   "value": "approximately 10",
+   "unit": "EUR per MWh, average",
+   "period": "by 2040",
+   "note": "ENTSO-E states that additional interconnections could reduce differences in electricity marginal costs between neighbouring countries by approximately 10 EUR/MWh on average by 2040.",
+   "source_name": "ENTSO-E, Draft TYNDP 2026, news release of 18 December 2026",
+   "source_url": "https://www.entsoe.eu/news/2026/12/18/draft-tyndp-2026-electricity-grid-investment-creates-value-far-beyond-infrastructure/",
+   "published": "2026-12-18",
+   "checked": "2026-12-21"
   }
  ],
  "series": [

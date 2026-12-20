@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-20T13:05+02:00",
-  "pass_no": 173,
+  "updated": "2026-12-21T01:10+02:00",
+  "pass_no": 179,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 68,
+  "count": 69,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-20-tyndp-spain-congestion",
+   "date": "2026-12-20",
+   "country": "ES",
+   "theme": "grid",
+   "what": "El Economista reported on 20 December 2026 that ENTSO-E's draft TYNDP 2026, published on 18 December, places Spain among five countries where growing international exchanges will worsen congestion on the internal transmission network unless further investment is made, the others being Germany, France, Poland and Belgium; the same analysis is said to find no such aggravation in Portugal, the Netherlands, Austria, Switzerland, Greece, Romania and the Czech Republic. The newspaper adds that the TYNDP sees the Iberian-French corridor as one of the largest opportunities to expand exchange capacity to 2040, that project costs are up 31 per cent, and that it puts the saving from the interconnection programme at 8 billion EUR a year.",
+   "why": "This is the European frame for the second question, and it cuts against the simple version of the export route: an interconnector does not by itself give a Spanish plant a buyer, because the flows it creates have to cross the Spanish network first. The file already records the same tension from the Spanish side, with the Horizonte 2030 plan splitting 2,010 million EUR for international links against 15,133 million EUR for the domestic network.",
+   "source_name": "El Economista, 20 December 2026, reporting ENTSO-E's draft TYNDP 2026 of 18 December 2026",
+   "source_url": "https://www.eleconomista.es/energia/noticias/14038111/12/26/europa-advierte-de-que-las-interconexiones-saturaran-el-transporte-electrico-espanol-si-no-se-modernizan-las-infraestructuras-nacionales.html",
+   "checked": "2026-12-21",
+   "our_reading": "The country list is the newspaper's reading of the TYNDP and not something this file has verified in ENTSO-E's own text, so it is kept as reported. What is verified from ENTSO-E directly, and now in the fact table, is the European arithmetic behind it: 4 billion EUR a year of investment against 8 billion of system cost saved, up to 61 TWh a year of renewable output no longer wasted, and a 10 EUR/MWh narrowing of marginal cost gaps between neighbours by 2040."
+  },
   {
    "id": "n-2026-12-19-it-storage-market",
    "date": "2026-12-19",
