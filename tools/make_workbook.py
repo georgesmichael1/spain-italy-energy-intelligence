@@ -417,6 +417,20 @@ sq.freeze_panes(5, 0)
 page(sq)
 
 # ---------------- News ----------------
+# ---------------- Europe ----------------
+eurows_src = [f for f in F if f["country"] not in ("ES", "IT")]
+if eurows_src:
+    eu = wb.add_worksheet("Europe"); eu.hide_gridlines(2)
+    eu.write("A1", "Europe and the wider frame", f_title)
+    eu.write("A2", "Rows that belong to neither country on its own: the European network plan, and anything else that sets the frame for both.", f_sub)
+    eu.set_column("A:A", 34); eu.set_column("B:B", 14); eu.set_column("C:C", 20); eu.set_column("D:D", 16)
+    eu.set_column("E:E", 58); eu.set_column("F:F", 44); eu.set_column("G:G", 11)
+    eur = source_rows(eurows_src)
+    write_table(eu, 4, eur, HEAD, WID, num_cols=(1,), dec_cols=(1,))
+    autoheight(eu, 4, eur, WID, (0, 1, 4, 5))
+    eu.freeze_panes(5, 0)
+    page(eu)
+
 nw = wb.add_worksheet("News"); nw.hide_gridlines(2)
 nw.write("A1", "News log", f_title)
 nw.write("A2", "Newest first. 'What happened' summarises the publisher's report and cites it; 'Our reading' is ours, not theirs, and is never the publisher's words.", f_sub)
