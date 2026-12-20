@@ -42,3 +42,13 @@ What to do about it: open GSE's Parte A PDF in a browser, find the three passage
 ## The rest of the register, checked the same day
 
 The FER X first-procedure ranking is not published: GSE's bandi page lists the three participation bandi of the first procedure and no ranking, and the ten-working-day window from the 17 December close runs to about 31 December. No second-procedure bando. MITECO's December operator report still answers with the 46,788-byte error page behind a browser user agent. The BOE for 18 and 19 December carries nothing on the capacity market or on the access concursos. GME's band-price listing still stops at November 2026. Terna's own listing of its monthly reports, read in the browser, gives 31 October 2026 as the newest, so November's PUN and demand stay open. None of these moved.
+
+## Resolved the same evening, pass 175
+
+The second finding above is closed and the rows were right. The lavoripubblici file read since pass 153 is a draft of the operative rules dated 7 August 2026 on its cover. The annex approved with director's decree n. 119 of 11 November 2026 sits at a different address on the same site, https://www.lavoripubblici.it/documenti2026/lvpb4/dd-mase-11112026-119-allegato-1.pdf, 114 pages, cover dated 3 November 2026. In it:
+
+- page 57 writes the ranking price for the ordinary procedure as POC = POF + min(0,3 x PES; CZM), and for the NZIA procedure as POC,NZIA = POF + min(0,2 x PES; CZM) - 0,05 x POF x CAFLEX - 0,05 x POF x CAVETT;
+- page 85 defines the differential as the difference between the awarded price and the zonal price of the energy (PZ);
+- page 15 carries the worked example behind the nominal-power definition, 9.000 modules of 500 W counting as 4.500,000 kW.
+
+With the full annex in hand the other rows taken from the operative rules were re-checked too, and all reproduce: the 0,95, 1 and 0,9 gradation coefficients, the 0,73 for partial hydro refurbishment, the 900 and 1.420 EUR per kW conventional costs, the 5% provisional bond, the 95% admissible quota and the capitalisation bands. Thirteen rows in all. The lesson is the one worth keeping: a mirror is not a source, and the date on its cover is the tell.
