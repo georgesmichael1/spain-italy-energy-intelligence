@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-20T17:05+02:00",
-  "pass_no": 175,
+  "updated": "2026-12-20T19:05+02:00",
+  "pass_no": 176,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 700
  },
@@ -9199,11 +9199,11 @@
    "value": "2026-11-26",
    "unit": "date",
    "period": "two days after the auction",
-   "note": "Terna's operator news of 26 November 2026 states the results published on 24 November are confirmed.",
+   "note": "Terna's operator news of 26 November 2026 states that the results of the MACSE auction for delivery year 2029, published on 24 November 2026, are confirmed, the faculty under article 19.3 of the Disciplina not to assume the capacity commitment in the event of partial acceptance not having been exercised. Confirmed on 20 December 2026 by reading the notice in a browser: the page is rendered by the site's own JavaScript and a script gets only the frame, and the earlier citation was a truncated address that landed on a generic publications page.",
    "source_name": "Terna, operator news, 26 November 2026",
-   "source_url": "https://www.terna.it/en/electric-system/publications/operators-news/detail/pubblicazione-esiti-definitivi-asta",
+   "source_url": "https://www.terna.it/en/electric-system/publications/operators-news/detail/pubblicazione-esiti-definitivi-asta-macse-anno-consegna-2029",
    "published": "2026-11-26",
-   "checked": "2026-12-18"
+   "checked": "2026-12-20"
   },
   {
    "id": "it-ferx-provisional-bond-rate",
