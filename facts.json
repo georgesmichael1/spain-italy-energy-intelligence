@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Spain and Italy: grid, market and news facts",
-    "updated": "2026-12-20T01:00+02:00",
-    "pass_no": 167,
+    "updated": "2026-12-20T07:02+02:00",
+    "pass_no": 170,
     "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-    "count": 694
+    "count": 700
   },
   "facts": [
     {
@@ -9721,6 +9721,90 @@
       "source_name": "pv magazine Italia, 18 December 2026, nTeaser third-quarter data",
       "source_url": "https://www.pv-magazine.it/2026/12/18/nteaser-contratto-fer-x-aggiunge-fino-a-20-000-e-mwp-per-progetti-fotovoltaici-in-sviluppo/",
       "published": "2026-12-18",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-pv-2025",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic output lost to Terna's extraordinary downward modulation orders, high and very high voltage",
+      "value": "162",
+      "unit": "GWh",
+      "period": "2025",
+      "note": "The report puts it at about 162 GWh, caused mainly by excess generation against absorption capacity (64 GWh), congestion (58 GWh) and scheduled network works (38 GWh). 2024 was 7,5 GWh.",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-wind-2025",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Wind output lost to Terna's extraordinary downward modulation orders, high and very high voltage",
+      "value": "640",
+      "unit": "GWh",
+      "period": "2025",
+      "note": "About 640 GWh, against 347,5 GWh in 2024, caused by congestion (223 GWh), scheduled network works (148 GWh) and excess generation against absorption capacity (188 GWh).",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-hydro-2025",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Run-of-river hydro output lost to Terna's extraordinary downward modulation orders",
+      "value": "52",
+      "unit": "GWh",
+      "period": "2025",
+      "note": "About 52 GWh against 33 GWh in 2024, essentially all from excess generation against absorption capacity (48 GWh).",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-pv-spring-2026",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Photovoltaic output lost in spring 2026, preliminary estimate",
+      "value": "182",
+      "unit": "GWh",
+      "period": "spring 2026, holidays and weekends",
+      "note": "Preliminary data in the same report: about 182 GWh from photovoltaics, 224 GWh from wind and 5 GWh from hydro, all in holidays or weekends. This is not a full-year figure and the report calls it preliminary.",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-mv-2025",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Distributed generation disconnected on medium voltage in spring 2025",
+      "value": "52",
+      "unit": "GWh",
+      "period": "8 spring days between 25 April and 1 June 2025",
+      "note": "Terna's disconnection of distributed generation on the medium-voltage network was activated on 8 spring days in 2025, with about 52 GWh of lost output. In spring 2026 the preliminary estimate is about 107 GWh, of which 25 GWh on 1 May and 20 GWh on Easter Sunday 5 April.",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "it-curtail-compensation-rule",
+      "country": "IT",
+      "theme": "grid",
+      "metric": "Which technologies are compensated for output cut by Terna",
+      "value": "all non-programmable renewables from 1 April 2025",
+      "unit": "rule",
+      "period": "from 1 April 2025",
+      "note": "ARERA deliberazione 128/2025/R/efr extended compensation for lost production from wind to all non-programmable renewable sources from 1 April 2025; before that, for sources other than wind, no compensation mechanism was defined.",
+      "source_name": "ARERA, relazione 301/2026/I/EFR, 6 August 2026, on the costs of the electricity system",
+      "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/301-2026-I-efr.pdf",
+      "published": "2026-08-06",
       "checked": "2026-12-20"
     }
   ],
