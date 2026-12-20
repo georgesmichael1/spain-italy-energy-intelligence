@@ -32,6 +32,14 @@ If the business is **develop to ready-to-build and sell**, the evidence points n
 
 A developer who intends to do both in sequence has a real problem here rather than a preference: the zone that wins the auction is the zone that sells at a discount.
 
+## What Spain publishes that Italy does not
+
+Worth knowing before the same question is asked of Spain, because the answer there is better served. Red Eléctrica publishes the non-integrable renewable energy, ERNI, as a monthly document by node: the edition read on 20 December 2026 covers January 2026 and breaks the total down node by node, with the split by type of limitation, 108,7 GWh under real-time technical restrictions and 19,6 GWh under day-ahead ones. So in Spain a buyer can look at curtailment at the node before committing, and the concentration is visible on the page rather than inferred.
+
+The route to it is worth recording because it is not the obvious one: the document sits behind ESIOS, Red Eléctrica's transparency platform, at a document download address that answers without credentials, while the index that would list the newest edition requires a token. The January edition was reachable by address; a later one needs the platform's own page opened in a browser. That is a task for a pass with time in it, not a blocker.
+
+Italy has no equivalent. Its curtailment is published by technology and by cause, from ARERA, and not by zone, which is why this brief's southern argument rests on the market's discount rather than on a published map of where the output is being cut.
+
 ## What would settle it
 
 - The FER X ranking, due within ten working days of the 17 December close: it will show which zones actually won and at what reduction, which is the first evidence on whether the coefficient did what the decree intends.
