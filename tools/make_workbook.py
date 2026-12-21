@@ -416,6 +416,47 @@ for p in ser5.get("es-access-reserved-nodes", {}).get("points", []):
 sq.freeze_panes(5, 0)
 page(sq)
 
+# ---------------- Entry routes ----------------
+er = wb.add_worksheet("Entry routes"); er.hide_gridlines(2)
+er.write("A1", "Two countries, two routes: what each is actually building", f_title)
+er.write("A2", "One column per country. The evidence is the publisher's; the reading of what it means for an entrant is ours, and says so.", f_sub)
+er.set_column("A:A", 26); er.set_column("B:B", 62); er.set_column("C:C", 62); er.set_column("D:D", 40)
+_er = [
+ ("What the pipeline is doing",
+  "Hybridising at connections that already exist. Three FRV photovoltaic plants at Merida went out to public information in one week to add a " + str(fact("es-hybrid-servan-3")["value"]) + " battery each, on execution budgets of about 19 million EUR per module, with the objection periods running to 4 February 2027.",
+  "Building new agrovoltaic capacity and clearing environmental review. MASE published " + str(fact("it-via-dec2026-week")["value"]) + " in the week of 7 December 2026, and the only plant in that week authorised with storage written into the decree is PV Borgo Schirò at " + str(fact("it-via-borgo-schiro")["value"]) + ".",
+  "Spain: BoletinBien, 21 December 2026. Italy: pv magazine Italia, 11 December 2026, on MASE decrees 781 to 791 of 2026."),
+ ("The rule that shapes it",
+  "Article 33.12 of Law 24/2013: the holder of an access permit may add storage at the same connection, update the permits, pay half the guarantees, and keep the original technology at no less than 40 per cent of granted access. Storage is capped at six tenths of the connection.",
+  "Ground-mounted solar on agricultural land is restricted, so what clears review is agrovoltaic. Above 1 MW, access to the support scheme runs through a competitive procedure rather than direct access, which puts the auction, not the permit, in front of the project.",
+  "Spain: MITECO's access and connection FAQ. Italy: the land restriction as reported by pv magazine Italia on 18 December 2026 from nTeaser; the 1 MW threshold from GSE's FER X page."),
+ ("Where the capacity comes from",
+  "Existing connections, because new ones are shut: access applications were suspended for two months after the Horizonte 2030 plan was approved and analysis resumes on " + str(fact("es-access-resume-date")["value"]) + ". Under the old plan only " + str(fact("es-acc-nodes-available")["value"]) + " had capacity available by priority order.",
+  "The queue, by microzone: " + str(fact("it-microzones-national-requests")["value"]) + " GW of requests at 19 November 2026, against microzone capacities Terna has not yet published and an open season whose fields are still empty.",
+  "Spain: Red Electrica, Conoce la capacidad de acceso, and its RD 1183/2020 report. Italy: Terna's microzone file and connection portal."),
+ ("What pays the output",
+  "The market, and the contract that makes it bankable: hybrid solar-plus-storage was quoted at " + str(fact("es-ppa-hybrid")["value"]) + " EUR/MWh on the P25 in the third quarter of 2026 against " + str(fact("es-ppa-solar")["value"]) + " for standalone solar. The capacity market is in force and its convocatoria is not published.",
+  "A support auction and a storage auction: FER X pays the awarded price less the zonal price, and the second MACSE auction cleared " + str(fact("it-macse-2nd-auction")["value"]) + ".",
+  "Spain: LevelTen PPA Price Index, 22 October 2026; Orden TED/966/2026. Italy: GSE's FER X rules, and Terna's MACSE results report."),
+ ("What an entrant has to bring",
+  "As equity IPP: a connection to hybridise, or a permitted project to buy, because the queue is shut until January and the access concurso is wind-only. As EPC: the hybridisation works, which are modules of containers, inverters and transformers behind an existing plant. As supplier: the cable and transformer content of the connection upgrade, which is the smaller half of the job.",
+  "As equity IPP: a project that has cleared VIA and can qualify for FER X, in a microzone whose open season has not yet opened, or an agrovoltaic site that clears review. As EPC: the plant itself, which is the larger civil job of the two. As supplier: the same cable and transformer content, and the medium-voltage connection works.",
+  "Our reading, drawn from the rows above. No figure here is ours."),
+ ("How to read this",
+  "Three projects from one promoter at one site. A public information period is not an authorisation. Read as a signal and a cost benchmark.",
+  "Seven decrees in five days is a cadence, not a trend, and a positive environmental opinion is one gate of several. The file has no earlier week to compare against.",
+  "Our reading."),
+]
+er.write(4, 0, "Question", f_h); er.write(4, 1, "Spain", f_h); er.write(4, 2, "Italy", f_h); er.write(4, 3, "Sources", f_h)
+for i, (q, sp, it, src) in enumerate(_er, start=5):
+    er.write(i, 0, q, wb.add_format({"font_size": 10, "bold": True, "text_wrap": True, "valign": "top", "border": 1, "border_color": LINE}))
+    er.write(i, 1, sp, f_txt); er.write(i, 2, it, f_txt); er.write(i, 3, src, f_small)
+    import math as _m
+    _lines = max(_m.ceil(len(sp) / 64), _m.ceil(len(it) / 64), _m.ceil(len(src) / 42), 2)
+    er.set_row(i, max(34, _lines * 12.6 + 6))
+er.write(len(_er) + 7, 0, "Every figure on this sheet is also a row in the Spain, Italy or Europe sheets, with its URL and check date.", f_sub)
+page(er)
+
 # ---------------- News ----------------
 # ---------------- Europe ----------------
 eurows_src = [f for f in F if f["country"] not in ("ES", "IT")]
