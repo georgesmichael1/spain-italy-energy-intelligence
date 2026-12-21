@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T09:15+02:00",
-  "pass_no": 183,
+  "updated": "2026-12-21T11:15+02:00",
+  "pass_no": 184,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 705
+  "count": 708
  },
  "facts": [
   {
@@ -9875,6 +9875,48 @@
    "source_name": "BoletinBien, 21 December 2026, reporting the Extremadura industry department's public information period",
    "source_url": "https://boletinbien.com/extremadura/anuncios/industria-energia-ciencia-territorio/ampliacion-fotovoltaica-servan-merida",
    "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-via-borgo-schiro",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Largest solar project to get a positive environmental opinion in the week of 7 December 2026",
+   "value": "134,9 MW photovoltaic with 148,6 MWh of integrated storage",
+   "unit": "MW and MWh",
+   "period": "decreto 789/2026, published 7 to 11 December 2026",
+   "note": "PV Borgo Schirò, an agrovoltaic plant at Monreale (PA), proposed by Dren Solare 16 Srl, controlled by Decal Renewables of Milan. MASE's decree 789/2026 gave it a positive opinion of environmental compatibility. It is the only project in the week with storage written into the decree.",
+   "source_name": "pv magazine Italia, 11 December 2026, reading MASE's VIA decrees",
+   "source_url": "https://www.pv-magazine.it/2026/12/11/pareri-ambientali-dal-mase-via-positiva-a-135-mw-di-fotovoltaico-con-149-mwh-di-accumulo-integrato/",
+   "published": "2026-12-11",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-via-dec2026-week",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Solar projects given a positive environmental opinion in the week of 7 December 2026",
+   "value": "7 projects, 326",
+   "unit": "projects and MW",
+   "period": "7 to 11 December 2026",
+   "note": "Seven positive VIA opinions for solar published on MASE's portal between Monday 7 December and 11 December 2026, 326 MW in total as the publisher counts them. The decrees are 781, 784, 785, 788, 789, 790 and 791 of 2026, and most of them are agrovoltaic rather than ordinary ground-mounted plants.",
+   "source_name": "pv magazine Italia, 11 December 2026, reading MASE's VIA decrees",
+   "source_url": "https://www.pv-magazine.it/2026/12/11/pareri-ambientali-dal-mase-via-positiva-a-135-mw-di-fotovoltaico-con-149-mwh-di-accumulo-integrato/",
+   "published": "2026-12-11",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-via-dec2026-negative",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Solar projects refused a positive environmental opinion in December 2026",
+   "value": "2 projects, 102",
+   "unit": "projects and MW",
+   "period": "1 to 11 December 2026",
+   "note": "Two negative VIA opinions for 102 MW published by MASE in the first part of December 2026, against five positive ones for 224 MW in the same stretch before the week of 7 December.",
+   "source_name": "pv magazine Italia, 11 December 2026, reading MASE's VIA decrees",
+   "source_url": "https://www.pv-magazine.it/2026/12/11/pareri-ambientali-dal-mase-via-positiva-a-135-mw-di-fotovoltaico-con-149-mwh-di-accumulo-integrato/",
+   "published": "2026-12-11",
    "checked": "2026-12-21"
   }
  ],

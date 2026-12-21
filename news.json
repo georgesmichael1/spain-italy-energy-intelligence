@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-21T09:15+02:00",
-  "pass_no": 183,
+  "updated": "2026-12-21T11:15+02:00",
+  "pass_no": 184,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 70,
+  "count": 71,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-11-it-via-week",
+   "date": "2026-12-11",
+   "country": "IT",
+   "theme": "grid",
+   "what": "MASE published seven positive environmental opinions for solar between 7 and 11 December 2026, 326 MW in total: Demetra-Kore at Carlentini and Melilli (SR), 60,3 MW agrivoltaic, RWE Renewables Italia, decree 781/2026; an unnamed 41,6 MW plant at Tarquinia (VT), Rosa del Deserto 1 for Byom, 784/2026; Casaccia at Rome, 31,9 MW, SPV Tech for Reden, 785/2026; Manimuzzi at Collepasso and Casarano (LE), 19,8 MW agrivoltaic, EG Etruria for Enfinity Global, 788/2026; PV Borgo Schirò at Monreale (PA), 134,9 MW agrovoltaic with 148,6 MWh of integrated storage, Dren Solare 16 for Decal Renewables, 789/2026; Mezzaricotta at Crotone and Scandale (KR), 18 MW, Stern Energy, 790/2026; and 19,5 MW agrivoltaic at Venosa (PZ), MYT Renewables Development 5 for Metlen, 791/2026. In the earlier part of December the ministry published five positive opinions for 224 MW and two negative ones for 102 MW.",
+   "why": "This is the Italian counterpart to the Mérida hybrid applications, and it says something the file did not: the projects clearing environmental review are mostly agrovoltaic, which is what a developer does when ground-mounted solar on agricultural land is restricted. It also puts a name and a decree number against the hybrid pattern in Italy, PV Borgo Schirò being the one plant authorised with storage written into the decree. Read as a week, not a trend: seven decrees in five days is a cadence, not a volume, and a positive environmental opinion is one gate of several.",
+   "source_name": "pv magazine Italia, 11 December 2026, reading MASE's VIA decrees 781 to 791 of 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/11/pareri-ambientali-dal-mase-via-positiva-a-135-mw-di-fotovoltaico-con-149-mwh-di-accumulo-integrato/",
+   "checked": "2026-12-21",
+   "our_reading": "Worth watching as a rate rather than a total: if most of what clears MASE is agrovoltaic, then the land restriction has already reshaped the pipeline and the ordinary ground-mounted project is the exception. The file holds no earlier week to compare against, so the first useful comparison is the next roundup."
+  },
   {
    "id": "n-2026-12-21-es-frv-servan-hybrids",
    "date": "2026-12-21",
