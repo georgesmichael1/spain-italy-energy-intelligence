@@ -276,7 +276,7 @@ it.insert_chart(base + 6, 0, c4)
 
 if len(ser) > 2:
     q = ser[2]["points"]
-    q0 = base + 14
+    q0 = base + 20
     it.write(q0, 0, "Italy: average purchase price by band (EUR/MWh)", f_section)
     for j, h in enumerate(["Month", "F1 peak", "F2 mid", "F3 off-peak"]):
         it.write(q0 + 1, j, h, f_h)
@@ -295,6 +295,29 @@ if len(ser) > 2:
     c7.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
     c7.set_y_axis({"num_format": "0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     it.insert_chart(q0, 5, c7)
+    via = next((s for s in ser if s["id"] == "it-via-weekly-2026"), None)
+    if via:
+        v0 = q0 + 17
+        it.write(v0, 0, "Italy: solar MW given a positive environmental opinion, week by week", f_section)
+        for j, h in enumerate(["Week ending", "MASE positive", "MASE negative", "CdM positive", "CdM negative"]):
+            it.write(v0 + 1, j, h, f_h)
+        for i, p_ in enumerate(via["points"]):
+            it.write(v0 + 2 + i, 0, p_["period"], f_txt)
+            for j, k in [(1, "mase_pos_mw"), (2, "mase_neg_mw"), (3, "cdm_pos_mw"), (4, "cdm_neg_mw")]:
+                if p_.get(k) is None:
+                    it.write_string(v0 + 2 + i, j, "-", f_txt)
+                else:
+                    it.write_number(v0 + 2 + i, j, p_[k], f_dec)
+        c10 = wb.add_chart({"type": "column"})
+        for j, col, nm in [(1, "#1D4E80", "MASE positive"), (3, "#63B3ED", "Council of Ministers positive")]:
+            c10.add_series({"name": nm,
+                            "categories": ["Italy", v0 + 2, 0, v0 + 1 + len(via["points"]), 0],
+                            "values": ["Italy", v0 + 2, j, v0 + 1 + len(via["points"]), j], "fill": {"color": col}})
+        c10.set_title({"name": "Solar MW given a positive environmental opinion, by week", "name_font": {"size": 10}})
+        c10.set_size({"width": 820, "height": 300}); c10.set_legend({"position": "bottom"})
+        c10.set_x_axis({"num_font": {"rotation": -90, "size": 8}})
+        c10.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+        it.insert_chart(v0, 5, c10)
 it.set_h_pagebreaks([base - 2] + ([q0 - 2] if len(ser) > 2 else []))
 
 # ---------------- Borders ----------------
