@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-21T15:20+02:00",
-  "pass_no": 187,
+  "updated": "2026-12-21T17:20+02:00",
+  "pass_no": 188,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 72,
+  "count": 73,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-21-it-mcd-2028-auction",
+   "date": "2026-12-21",
+   "country": "IT",
+   "theme": "market",
+   "what": "The Italian capacity market's asta madre for the 2028 delivery year was held on 21 December 2026 from 10:00, as Terna's notice of 19 October 2026 set out, with participation requests taken between 20 October and 3 November. The reference prices are the previous auction's, which Terna's rendiconto states in terms: for the 2027 delivery year, 38.047 MW of existing capacity and 594 MW of new authorised capacity were both assigned at a premium of 47.000 EUR per MW per year, against 7.199 EUR per MW per year for 4.200 MW of foreign capacity at the northern border, 5.579 for 113 MW at the centre-south border and 6.500 for 52 MW at the southern one. The total cost of that auction was 1.847,3 million EUR.",
+   "why": "The file had the storage auction and the support scheme but not the capacity market's own price, which is the other per-megawatt revenue line an Italian battery or hybrid can hold. Two things follow. First, 47.000 EUR per MW per year is the scale of it, which is worth setting beside the MACSE premiums of roughly 11.000 to 16.000 EUR per MWh-year rather than converting one into the other. Second, the gap between the domestic premium and the 5.579 to 7.199 paid to foreign capacity is the value of being inside the Italian grid rather than at its edge, and it is the same asymmetry the export note found in the physical flows.",
+   "source_name": "Terna, operator news of 19 October 2026 setting the 2028 auction date; Terna, rendiconto degli esiti, asta madre 2027",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/asta-madre-mercato-capacita-periodo-consegna-2028",
+   "checked": "2026-12-21",
+   "our_reading": "The 2028 results are the number to watch, not the 2027 ones: the auction ran today and Terna publishes a rendiconto within days, so the next pass or two should carry the actual clearing premium for a delivery year in which batteries can compete. Until then the 2027 figures are a reference point from an auction held in February 2025, and the market has moved since."
+  },
   {
    "id": "n-2026-12-17-es-asset-repricing",
    "date": "2026-12-17",

@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T15:20+02:00",
-  "pass_no": 187,
+  "updated": "2026-12-21T17:20+02:00",
+  "pass_no": 188,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 715
+  "count": 719
  },
  "facts": [
   {
@@ -10015,6 +10015,62 @@
    "source_name": "Real Assets (IPE), 17 December 2026, comment by Ignacio Lopez Martin of Capflex Energia, on OMIE data",
    "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
    "published": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-mcd-2027-existing",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market premium for existing capacity, 2027 delivery year",
+   "value": "47.000",
+   "unit": "EUR per MW per year",
+   "period": "auction held 26 and 27 February 2025, delivery year 2027",
+   "note": "Terna's rendiconto of the asta madre: 38.047 MW of existing capacity assigned at a premium of 47.000 EUR per MW per year. Capacity is counted as capacita disponibile in probabilita, not installed megawatts.",
+   "source_name": "Terna, Mercato della Capacita, rendiconto degli esiti, asta madre 2027",
+   "source_url": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+   "published": "2025-02-27",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-mcd-2027-new",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market premium for new authorised capacity, 2027 delivery year",
+   "value": "47.000",
+   "unit": "EUR per MW per year",
+   "period": "auction held 26 and 27 February 2025, delivery year 2027",
+   "note": "The same auction assigned 594 MW of new authorised capacity at the same premium of 47.000 EUR per MW per year, a cost to the scheme of 27,92 million EUR against 1.788,21 million for existing capacity.",
+   "source_name": "Terna, Mercato della Capacita, rendiconto degli esiti, asta madre 2027",
+   "source_url": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+   "published": "2025-02-27",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-mcd-2027-foreign",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market premium for foreign capacity, 2027 delivery year",
+   "value": "4.200 MW at Estero Nord 7.199; 113 MW at Estero Centro Sud 5.579; 52 MW at Estero Sud 6.500",
+   "unit": "MW and EUR per MW per year",
+   "period": "auction held 26 and 27 February 2025, delivery year 2027",
+   "note": "Foreign capacity cleared far below the domestic premium of 47.000 EUR per MW per year. The three figures are kept side by side rather than as a ratio: what a megawatt outside Italy was paid against what one inside it was paid.",
+   "source_name": "Terna, Mercato della Capacita, rendiconto degli esiti, asta madre 2027",
+   "source_url": "https://download.terna.it/terna/Rendiconto-Esiti-Asta-Madre_2027_8dd97982c75d724.pdf",
+   "published": "2025-02-27",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-mcd-2028-auction-date",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Date of the Italian capacity market asta madre for the 2028 delivery year",
+   "value": "2026-12-21",
+   "unit": "date",
+   "period": "delivery year 2028",
+   "note": "Terna's notice of 19 October 2026 states the auction would be held on 21 December 2026 from 10:00, with participation requests accepted from 20 October to 3 November 2026. The auction therefore ran on the day this row was written; the results are the rendiconto Terna publishes afterwards.",
+   "source_name": "Terna, operator news, 19 October 2026",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/asta-madre-mercato-capacita-periodo-consegna-2028",
+   "published": "2026-10-19",
    "checked": "2026-12-21"
   }
  ],
