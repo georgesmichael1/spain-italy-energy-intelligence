@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-21T17:20+02:00",
-  "pass_no": 188,
+  "updated": "2026-12-21T21:20+02:00",
+  "pass_no": 190,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 73,
+  "count": 74,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-21-es-agere-capacity-view",
+   "date": "2026-12-21",
+   "country": "ES",
+   "theme": "storage",
+   "what": "David Pérez of Agere Energy & Infrastructure Partners, interviewed by Energía Estratégica on 21 December 2026, expects Spain's first capacity-market auctions to clear low because so many companies want the revenue: he doubts the mechanism will be a trigger for project finance. He counts 52 GW of battery projects in development in Spain and expects only about a third to reach ready-to-build, with permits and financing as the obstacles. On the numbers behind the case he is more bullish than on the auction: a battery that reached operation and combined arbitrage with secondary regulation would, at the prices at the time of the interview, show a project return above 25 per cent and pay back in under two years; the differentials that sustain arbitrage closed October 40 per cent higher than a year earlier and could close 2026 near 45 per cent higher; photovoltaic capture went from 21 EUR/MWh at the end of June to around 44 at the interview; and the solar point factor stood at 0,38 at the end of June, meaning plants captured 38 per cent of the average market price. He expects gas prices to halve within a year and the market to normalise by the end of the 2027-28 winter, which would narrow those spreads.",
+   "why": "Two things the file needed. First, a capture rate: 0,38 says what a Spanish solar plant actually earns against the pool, which is the number that makes storage necessary rather than optional, and it sits beside the hourly spread the file took this afternoon. Second, a warning on the Spanish capacity market before its first auction: the analyst closest to the mechanism expects competition to push the clearing price down, which is the opposite of treating capacity revenue as a given in a business case. The 25 per cent return and two-year payback are his projection on his own assumptions and are labelled as such.",
+   "source_name": "Energia Estrategica, 21 December 2026, interview with David Perez of Agere Energy & Infrastructure Partners",
+   "source_url": "https://www.energiaestrategica.com/en/notes/agere-preve-puja-a-la-baja-en-mercado-de-capacidad-espanol-y-apunta-de-52-gw-bess-en-tramitacion-solo-un-tercio-llegara-a-rtb",
+   "checked": "2026-12-21",
+   "our_reading": "A consultant selling project development is not a neutral witness either, and the 52 GW is his count rather than a registry. What makes the interview useful is that it separates the mechanism from the market: he is sceptical about the capacity auction and optimistic about arbitrage, and both cannot be tested until the convocatoria is published and a battery actually runs. The capture factor is the figure to keep, because it is the one that would change the solar case if it moved."
+  },
   {
    "id": "n-2026-12-21-it-mcd-2028-auction",
    "date": "2026-12-21",

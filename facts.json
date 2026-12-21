@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T19:20+02:00",
-  "pass_no": 189,
+  "updated": "2026-12-21T21:20+02:00",
+  "pass_no": 190,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 725
+  "count": 728
  },
  "facts": [
   {
@@ -10154,6 +10154,48 @@
    "note": "Terna's own count from the demand release. The two figures are kept side by side: one month against the year to date, as published.",
    "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
    "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-bess-development-2026",
+   "country": "ES",
+   "theme": "storage",
+   "metric": "Battery projects in development in Spain, as a consultancy counts them",
+   "value": "52",
+   "unit": "GW",
+   "period": "as stated on 21 December 2026",
+   "note": "Agere's count, with its own expectation that only about a third will reach ready-to-build. Not the same measure as Red Electrica's permit counts, which the store carries separately: 35.000 MW of storage holding access and connection permits and 14.700 MW in the authorisation queue. A project can be in development without a permit, and a permit does not mean a project will be built, so the two figures are kept side by side rather than reconciled.",
+   "source_name": "Energia Estrategica, 21 December 2026, interview with David Perez of Agere Energy & Infrastructure Partners",
+   "source_url": "https://www.energiaestrategica.com/en/notes/agere-preve-puja-a-la-baja-en-mercado-de-capacidad-espanol-y-apunta-de-52-gw-bess-en-tramitacion-solo-un-tercio-llegara-a-rtb",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-pv-capture-factor-jun2026",
+   "country": "ES",
+   "theme": "price",
+   "metric": "Share of the average market price captured by Spanish photovoltaics",
+   "value": 0.38,
+   "unit": "ratio, as stated",
+   "period": "end of June 2026",
+   "note": "Agere's point factor: solar plants were capturing on average 38 per cent of the average market price. The same interview puts the price solar captured at 21 EUR/MWh at the end of June against around 44 EUR/MWh at the time of the interview in December.",
+   "source_name": "Energia Estrategica, 21 December 2026, interview with David Perez of Agere Energy & Infrastructure Partners",
+   "source_url": "https://www.energiaestrategica.com/en/notes/agere-preve-puja-a-la-baja-en-mercado-de-capacidad-espanol-y-apunta-de-52-gw-bess-en-tramitacion-solo-un-tercio-llegara-a-rtb",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-arb-spread-growth-2026",
+   "country": "ES",
+   "theme": "price",
+   "metric": "Growth in the price differentials that sustain battery arbitrage",
+   "value": "40 in October; close to 45 for the year as a whole",
+   "unit": "per cent, year on year",
+   "period": "October 2026, and Agere's estimate for 2026",
+   "note": "Agere's figures and estimate, not a published market statistic: differentials closed October 40 per cent higher than the year before, and the firm expected 2026 to close close to 45 per cent higher.",
+   "source_name": "Energia Estrategica, 21 December 2026, interview with David Perez of Agere Energy & Infrastructure Partners",
+   "source_url": "https://www.energiaestrategica.com/en/notes/agere-preve-puja-a-la-baja-en-mercado-de-capacidad-espanol-y-apunta-de-52-gw-bess-en-tramitacion-solo-un-tercio-llegara-a-rtb",
    "published": "2026-12-21",
    "checked": "2026-12-21"
   }
