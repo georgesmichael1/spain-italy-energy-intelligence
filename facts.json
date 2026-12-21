@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T01:10+02:00",
-  "pass_no": 179,
+  "updated": "2026-12-21T05:10+02:00",
+  "pass_no": 181,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 703
+  "count": 702
  },
  "facts": [
   {
@@ -1800,20 +1800,6 @@
    "checked": "2026-12-14"
   },
   {
-   "id": "it-dc-requests-2026-09",
-   "country": "IT",
-   "theme": "system",
-   "metric": "Data centre connection requests held by Terna",
-   "value": 108,
-   "unit": "GW",
-   "period": "at September 2026",
-   "note": "Terna's own figure for data centre requests, against about 2 GW of data centres ready to build in the same column.",
-   "source_name": "Terna, 9M 2026 consolidated results presentation",
-   "source_url": "https://download.terna.it/terna/Terna_9M_2026_Consolidated_Results_Presentation_8df40c85fce1506.pdf",
-   "published": "2026-11",
-   "checked": "2026-12-14"
-  },
-  {
    "id": "it-dc-demand-2040",
    "country": "IT",
    "theme": "system",
@@ -2073,7 +2059,7 @@
    "value": 132.7,
    "unit": "EUR/MWh",
    "period": "January 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, January 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_gennaio_26_8de72eb920ebc63.pdf",
    "published": "2026",
@@ -2087,7 +2073,7 @@
    "value": 114.4,
    "unit": "EUR/MWh",
    "period": "February 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, February 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_Mensile_febbraio_26_8dea05ecff70578.pdf",
    "published": "2026",
@@ -2101,7 +2087,7 @@
    "value": 143.4,
    "unit": "EUR/MWh",
    "period": "March 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, March 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_marzo_26_8de9f99a71fa118.pdf",
    "published": "2026",
@@ -2115,7 +2101,7 @@
    "value": 119.4,
    "unit": "EUR/MWh",
    "period": "May 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, May 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_maggio_26_8decd2d55474ac2.pdf",
    "published": "2026",
@@ -2129,7 +2115,7 @@
    "value": 132.5,
    "unit": "EUR/MWh",
    "period": "June 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, June 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_giugno_26_8dee643711349c9.pdf",
    "published": "2026",
@@ -2143,7 +2129,7 @@
    "value": 156.9,
    "unit": "EUR/MWh",
    "period": "July 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, July 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_luglio_26_8df0360bbb1bdee.pdf",
    "published": "2026",
@@ -2157,7 +2143,7 @@
    "value": 180.0,
    "unit": "EUR/MWh",
    "period": "August 2026",
-   "note": "The monthly average as Terna states it in its own monthly report. April 2026 is missing: the April report does not carry the sentence.",
+   "note": "The monthly average as Terna states it in its own monthly report for that month.",
    "source_name": "Terna, Monthly Report on the Electricity System, August 2026 (Italian edition)",
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_agosto_26_8df1eda13900c17.pdf",
    "published": "2026",
