@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-21T01:10+02:00",
-  "pass_no": 179,
+  "updated": "2026-12-21T09:15+02:00",
+  "pass_no": 183,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 69,
+  "count": 70,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-21-es-frv-servan-hybrids",
+   "date": "2026-12-21",
+   "country": "ES",
+   "theme": "storage",
+   "what": "Three photovoltaic plants at Mérida in Extremadura, all promoted by FRV, went out to public information in the same week to add batteries: FRV Serván III, IV and V each adding a BESS of 180 MWh and 32.994 MW, built from 18 containers, 18 inverters and five transformers, with execution budgets of 18.907.147,08, 19.060.322,68 and 19.030.430,17 EUR respectively. The notices for the third and fourth plants give a deadline of 4 February 2027 and the fifth 30 working days from 22 December 2026.",
+   "why": "This is the first project-level evidence in the file that the hybrid route argued in `hybrid-or-standalone-spain` is the one being used: storage added at a connection the plant already holds, on existing photovoltaic sites, rather than new standalone batteries queueing for their own access. It also puts a price beside the route for the first time, roughly 19 million EUR of execution budget for a 180 MWh module at a site that already exists, which is the number a developer can check a supplier's quote against.",
+   "source_name": "BoletinBien, 21 December 2026, reporting three notices from the Extremadura industry, energy, science and territory department",
+   "source_url": "https://boletinbien.com/extremadura/anuncios/industria-energia-ciencia-territorio/baterias-fotovoltaica-servan-merida",
+   "checked": "2026-12-21",
+   "our_reading": "A notice of a public information period is not an authorisation: these are applications at the stage where objections can be filed, and the file has no evidence yet of how such applications fare. The three are also one promoter at one site, so they say what FRV is doing in Extremadura, not what the market is doing. Read as a signal and a cost benchmark, not as a count."
+  },
   {
    "id": "n-2026-12-20-tyndp-spain-congestion",
    "date": "2026-12-20",
