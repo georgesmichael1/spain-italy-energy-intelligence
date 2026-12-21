@@ -1,12 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-21T11:15+02:00",
-  "pass_no": 184,
+  "updated": "2026-12-21T15:20+02:00",
+  "pass_no": 187,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 71,
+  "count": 72,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-17-es-asset-repricing",
+   "date": "2026-12-17",
+   "country": "ES",
+   "theme": "market",
+   "what": "A comment piece in Real Assets by Ignacio López Martín, who chairs the Spanish battery developer Capflex Energía, sets out what Spanish assets now change hands for, using nTeaser's deal data: operating plants at an average of 595.700 EUR per MW in the second quarter of 2026, in a range of 490.000 to 720.000, against peaks of around 1,1 million in early 2024; ready-to-build solar down from 120.500 EUR per MWp in the first quarter of 2024 to 38.000 two years later; and ready-to-build standalone batteries up from 42.000 to 71.500 EUR per MW, with the top of the market around 112.000. He ties the repricing to the shape of the day rather than to the volume of sun: on 3 November 2026 the day-ahead market paid 3 EUR/MWh at 11 in the morning and 309 at 6 in the evening, a gap no two hours of the same day had reached since 2018, and gaps above 250 EUR have come on twelve days since September against three in all the years before. Odette Capital's October review, working from Infralogic and Enerdatics, points the same way from different data: Spanish ready-to-build solar down 68 per cent between the first quarter of 2024 and early 2026, batteries up 70 per cent over a similar period, and about four in five renewables deals by volume going to operating, near-COD or advanced-stage assets.",
+   "why": "This is the entry arithmetic the file was missing. Two years ago a Spanish ready-to-build solar project was the expensive thing and a battery was cheap; now the order is reversed, and the thing that lost value is the megawatt that only sells at noon. For an entrant that changes which asset to buy rather than which market to enter: the cheap option is a permitted solar project with a connection, and the expensive one is the storage that would make it firm, which is the opposite of the route the Italian numbers describe.",
+   "source_name": "Real Assets (IPE), 17 December 2026, comment by Ignacio López Martín of Capflex Energía, citing nTeaser; Odette Capital, October 2026, citing Infralogic and Enerdatics",
+   "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
+   "checked": "2026-12-21",
+   "our_reading": "A developer arguing for storage is not a neutral narrator of solar's fall, and nTeaser is a marketplace whose data covers its own deals, so the levels are indicative rather than a market index. What makes them usable is the agreement between two independent publishers on direction and rough size, and the mechanism they both describe: buyers now pay for megawatts that exist or are about to, and very little for the option to build. Read the levels as a negotiating range, not a valuation."
+  },
   {
    "id": "n-2026-12-11-it-via-week",
    "date": "2026-12-11",

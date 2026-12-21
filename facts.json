@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T13:15+02:00",
-  "pass_no": 186,
+  "updated": "2026-12-21T15:20+02:00",
+  "pass_no": 187,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 711
+  "count": 715
  },
  "facts": [
   {
@@ -9959,6 +9959,62 @@
    "source_name": "pv magazine Italia, 4 December 2026, weekly VIA roundup",
    "source_url": "https://www.pv-magazine.it/2026/12/04/pareri-ambientali-dal-mase-nuove-via-positive-per-224-mw/",
    "published": "2026-12-04",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-asset-operating-solar-q2-2026",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Operating Spanish solar plants, average transaction value",
+   "value": 595700,
+   "unit": "EUR per MW",
+   "period": "second quarter of 2026",
+   "note": "nTeaser's figure as reported by Ignacio Lopez Martin of Capflex Energia, in a comment piece for Real Assets: an average of 595.700 EUR per MW in a range of 490.000 to 720.000, against peaks of around 1,1 million EUR per MW in early 2024.",
+   "source_name": "Real Assets (IPE), 17 December 2026, comment by Ignacio Lopez Martin of Capflex Energia, citing nTeaser",
+   "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
+   "published": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-asset-rtb-solar-2026",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Ready-to-build Spanish solar, transaction value per MWp",
+   "value": 38000,
+   "unit": "EUR per MWp",
+   "period": "early 2026, against 120.500 in the first quarter of 2024",
+   "note": "The same source: ready-to-build solar fell from 120.500 EUR per MWp in the first quarter of 2024 to 38.000 two years later. A second publisher reaches the same direction independently: Infralogic, cited by Odette Capital in October 2026, puts the fall at 68 per cent between the first quarter of 2024 and early 2026.",
+   "source_name": "Real Assets (IPE), 17 December 2026, citing nTeaser; and Odette Capital, October 2026, citing Infralogic",
+   "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
+   "published": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-asset-rtb-bess-2026",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Ready-to-build standalone battery in Spain, transaction value per MW",
+   "value": 71500,
+   "unit": "EUR per MW",
+   "period": "early 2026, against 42.000 in the first quarter of 2024",
+   "note": "Ready-to-build standalone batteries went the other way: from 42.000 EUR per MW to 71.500, with the top of the market around 112.000. Infralogic, cited by Odette Capital, puts the rise at 70 per cent over a similar period.",
+   "source_name": "Real Assets (IPE), 17 December 2026, citing nTeaser; and Odette Capital, October 2026, citing Infralogic",
+   "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
+   "published": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "es-price-spread-2026-11-03",
+   "country": "ES",
+   "theme": "price",
+   "metric": "Day-ahead prices two hours apart on the same day",
+   "value": "3 EUR/MWh at 11:00 and 309 EUR/MWh at 18:00",
+   "unit": "EUR per MWh, two published prices side by side",
+   "period": "3 November 2026",
+   "note": "Reported by Ignacio Lopez Martin from OMIE data: no two hours of the same day had been that far apart since 2018, not even in the 2022 gas crisis. He adds that a gap above 250 EUR has happened on twelve days since September 2026, against three in all the years before.",
+   "source_name": "Real Assets (IPE), 17 December 2026, comment by Ignacio Lopez Martin of Capflex Energia, on OMIE data",
+   "source_url": "https://realassets.ipe.com/comment/what-you-are-actually-buying-when-you-buy-spanish-solar/10139831.article",
+   "published": "2026-12-17",
    "checked": "2026-12-21"
   }
  ],
