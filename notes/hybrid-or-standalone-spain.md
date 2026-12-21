@@ -26,6 +26,14 @@ If the ticket is storage without a plant around it, the file says the constraint
 
 The revenue route that would change that is the capacity market, and it is still not open. The framework order TED/966/2026 has been in force since 17 September 2026 and no convocatoria has been published. When it comes, one rule decides a hybrid's fate more than any other: where one module is existing and another is new investment, the reserve price floor applies to the whole installation by default, and the escape depends on the ratio of the new investment's value to the existing installation's value against a hybridisation threshold set in the resolution (articles 3(m) and 15.3). A hybrid designed before that threshold is published is designing blind on this point.
 
+## The route is being used, and what it costs
+
+Added on 21 December 2026, after this brief was first written. Three photovoltaic plants at Mérida in Extremadura, all promoted by FRV, went out to public information in the same week to add batteries: Serván III, IV and V, each a BESS of 180 MWh and 32.994 MW built from 18 containers, with execution budgets of 18.907.147,08, 19.060.322,68 and 19.030.430,17 EUR. Two of the notices give a deadline of 4 February 2027 and the third 30 working days from 22 December 2026.
+
+That matters for two reasons. It is the first project-level evidence in the file that this is the route developers actually take rather than a rule that exists on paper: storage added at a connection the plant already holds, on an existing photovoltaic site, not a standalone battery queueing for its own access. And it puts a cost beside the route for the first time, roughly 19 million EUR of execution budget for a 180 MWh module at a site that already exists, which is a number a developer can hold a supplier's quote against.
+
+Two limits on it. A public information period is not an authorisation, and the file holds nothing yet on how such applications fare. And these are three projects from one promoter at one site, so they say what FRV is doing in Extremadura, not what the market is doing.
+
 ## Our reading
 
 For a 30-100 MW ticket in Spain the hybrid at an existing connection is the only route in the file that does not require either joining a queue that is closed until 27 January 2027 or winning a competition that solar cannot enter. It caps what the connection can carry: 40% of the granted access must stay with the original technology, so six tenths at most can be storage. And it earns a PPA price the market currently quotes about half again above standalone solar. That is a strong enough case to pursue and not a quantified one, and the two numbers that would quantify it, the capture rate at a specific node and the hybridisation threshold in the capacity-market resolution, are both unpublished.
