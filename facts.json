@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T17:20+02:00",
-  "pass_no": 188,
+  "updated": "2026-12-21T19:20+02:00",
+  "pass_no": 189,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 719
+  "count": 725
  },
  "facts": [
   {
@@ -10071,6 +10071,90 @@
    "source_name": "Terna, operator news, 19 October 2026",
    "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/asta-madre-mercato-capacita-periodo-consegna-2028",
    "published": "2026-10-19",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-demand-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "Electricity demand in November",
+   "value": 26.1,
+   "unit": "TWh",
+   "period": "November 2026",
+   "note": "Up 1 per cent on November 2025. By area: north +1,7 per cent, centre +0,9 per cent, south and islands -0,4 per cent.",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-demand-ytd-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "Electricity demand, January to November",
+   "value": 12.4,
+   "unit": "TWh, increase on the same period of 2025",
+   "period": "1 January to 30 November 2026",
+   "note": "Terna states the increase as 12,4 TWh, which it also gives as 4,4 per cent. Both are the publisher's figures; the percentage is not our division.",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-renewables-share-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "Share of demand met by renewable generation",
+   "value": "33,5 in November; 40,9 since January",
+   "unit": "per cent",
+   "period": "November 2026 and year to date",
+   "note": "Renewable output in November was 8,7 TWh. Year to date the three technologies Terna names are solar at 50,4 TWh (+18,5 per cent), wind at 21,8 TWh (+9,5) and hydro at 31,1 TWh (-20,8).",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-net-exchange-nov2026",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Net foreign exchange in November",
+   "value": 2.4,
+   "unit": "TWh, net imports",
+   "period": "November 2026",
+   "note": "Down 39,4 per cent on November 2025, with imports falling 26,1 per cent and exports rising 109,2 per cent. Domestic production covered 90,7 per cent of demand, the rest met through net imports.",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-solar-output-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "Solar photovoltaic generation in November",
+   "value": 1.9,
+   "unit": "TWh",
+   "period": "November 2026",
+   "note": "Down 14,1 per cent on November 2025, which Terna attributes to solar irradiation more than 25 per cent below the same month a year earlier. Wind went the other way, 3 TWh and up 69,9 per cent, and hydro fell 28,5 per cent to 1,8 TWh.",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "it-new-capacity-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "New renewable capacity installed",
+   "value": "625 in November; about 6,8 GW since January",
+   "unit": "MW and GW",
+   "period": "November 2026 and year to date",
+   "note": "Terna's own count from the demand release. The two figures are kept side by side: one month against the year to date, as published.",
+   "source_name": "Terna, press release of 21 December 2026 on November 2026 electricity demand",
+   "source_url": "https://www.terna.it/en/media/press-releases/detail/electricity-consumption-november-2026",
+   "published": "2026-12-21",
    "checked": "2026-12-21"
   }
  ],
