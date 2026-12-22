@@ -830,6 +830,18 @@
    "source_name": "MITECO, Audiencia e informacion publica, concursos de capacidad de acceso eolicos",
    "source_url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-874.html",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "n-2026-12-22-es-capacity-operating-procedure",
+   "date": "2026-12-22",
+   "country": "ES",
+   "theme": "market",
+   "what": "The Secretary of State for Energy approved on 27 November 2026 the operating procedure for the capacity service that Orden TED/966/2026 requires, and it was published in the BOE on 22 December 2026, taking effect the next day. The 26-page procedure sets the technical requirements for taking part in the capacity market, the qualification of providers and their obligations, verification and testing, settlement, financing, and the method for calculating the firmness coefficients by technology. On the coefficients it says the system operator computes one per reference technology, common to all service periods, and sends them to the energy policy directorate before each auction is convened; for existing technologies they come from historical data over one year, three years for pumping storage and five for other hydro, measured over the hours with the lowest coverage margin, at most 10 per cent and at least 5 per cent of hours. Storage and demand-side participants get their coefficients from simulations, with discharge time as the energy-limitation variable and maximum power as the power variable, grouped into subcategories by discharge time. The procedure also states that the flexibility threshold for participating, and the maximum price, are set in each auction resolution rather than in the procedure.",
+   "why": "This is the piece that makes the Spanish capacity market operable, and it answers a question the file has carried as a range since the order was approved: how the firmness coefficient is built. The answer matters for a battery more than for anything else, because the coefficient comes from simulated contribution in the tightest hours and is graded by discharge time, so a two-hour battery and a four-hour battery are not paid the same per MW, and a hybrid earns the sum of its modules capped by its connection. The coefficient values themselves are still unpublished, and the procedure confirms they are fixed before the auction rather than in it, which means the number that decides the revenue will appear in a system operator report, not in the convocatoria.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "checked": "2026-12-22",
+   "our_reading": "The procedural machinery is now complete on paper and the auction still is not, which is the same shape as the Italian FER X sequence: the rules arrive first and the money arrives later. What to watch is the system operator report carrying the coefficients, because that is where the battery case is actually decided, and the auction resolution for the flexibility threshold, which decides who may bid at all."
   }
  ]
 }
