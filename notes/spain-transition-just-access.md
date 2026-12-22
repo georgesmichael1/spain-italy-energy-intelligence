@@ -49,6 +49,16 @@ Then the project met the environmental review. The declaration of 9 February 202
 
 So the capacity open today is not capacity that was never allocated. It is the remainder of one developer's award, given back after the environmental review cut the project back, and it is now on offer by queue order rather than by points. That is the most useful thing this file has found about the Spanish access question: the same node has been run both ways, and the door is open because the first winner could not build what it won.
 
+## What the two regimes reward, side by side
+
+The node has been run under two scoring scales, and they do not reward the same thing. Neither is averaged or adjusted here; they are two published annexes read against each other.
+
+At Mudéjar in 2022, under annex IV of Orden TED/1182/2021, the hundred points were technology 20, socioeconomic impact for the just-transition zone 55, project maturity 15 and environmental impact 10. The winner took 19, 38,15, 15 and 0.
+
+In the draft order in public hearing until 22 December 2026, annex III, the hundred points are 4 for timing, 20 for technology, 36 for socioeconomic and demographic impact and 40 for environmental impact, with no price bid in either scale.
+
+So between the two the weight moved from jobs to environment: environmental impact goes from 10 points to 40, socioeconomic impact from 55 to 36, project maturity disappears and a 4-point timing criterion takes its place. For an entrant that is a change in what to prepare, not just in what to bid: under the 2022 scale a scheme could win on local commitments with no environmental points at all, which is exactly what the Mudéjar winner did, and under the draft scale that same scheme would be starting 40 points down. The just-transition order now in force keeps the 2022 commitments as tie-breakers rather than scored criteria, so at Mudéjar the environmental question is answered before the file is filed, by the review, which is what cut the last project back.
+
 ## What it means for how an entrant would have to move (ours)
 
 This is our reading, not a published fact. The date rule changes what wins, not what is required. The socioeconomic commitments that decided the 2022 award are still there, now as tie-breakers, and the guarantee scale is the same order of magnitude; what an applicant gains is that a complete file filed early beats a better-argued file filed late, which is the opposite of the auction. Against that: the node's history shows the capacity can be taken back by an environmental review after it is won, one position limit of 600 MW may cap a single applicant, storage in consumption mode has nothing there, and the earlier field was crowded enough that ten bidders were scored for one node. The hypothesis to carry forward is narrower than before: at a just-transition node the scarce thing is a file that survives the environmental review, not a price, and Mudéjar is the only place in Spain where that can be tested today.
