@@ -10604,6 +10604,62 @@
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
    "published": "2026-12-22",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-financing",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Who funds the Spanish capacity service",
+   "value": "demand, through the adjustment-services settlement",
+   "unit": "",
+   "period": "procedimiento de operación, section 13.4",
+   "note": "The system operator carries the financing of the capacity service inside the settlement of the system adjustment services, on the same settlement calendar. A payment obligation for that financing is booked for every hour and for every demand acquisition programming unit of retailers and direct consumers, so the money comes from electricity demand rather than from the state budget. Any positive or negative balance between the income raised and the service settled is cleared as a system-charges balance by the body that runs the settlements.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-settlement-timing",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Payment timetable for the Spanish capacity service",
+   "value": "settled in the month after delivery",
+   "unit": "",
+   "period": "procedimiento de operación, section 13.1",
+   "note": "The service for month M is settled in M+1. The operator publishes an advance of the settlement before 15:00 on the fifteenth working day of M+1, closes the providers' claims period at 15:00 on the eighteenth working day, and publishes the closure before 15:00 on the twentieth. Payment falls ten working days after the invoicing date. For a provider that is a monthly cash cycle with a lag of roughly one month, not an annual payment.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-payment-prorata",
+   "country": "ES",
+   "theme": "market",
+   "metric": "What happens if the Spanish capacity funds fall short",
+   "value": "payment in proportion to the annual right settled",
+   "unit": "",
+   "period": "procedimiento de operación, section 13.1",
+   "note": "Once the funds available for payment are known, the operator assigns them in proportion to the annual collection right settled and issues the corresponding self-invoices, which the provider is taken to have accepted if it does not reject them within five days. The wording is a pro-rata allocation against the right, not a guarantee of the full amount, which is the mechanism's credit risk in one sentence.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-payment-guarantees",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Guarantees the Spanish operator may demand from capacity providers",
+   "value": "the operator may require sufficient economic guarantees",
+   "unit": "",
+   "period": "procedimiento de operación, section 14.1",
+   "note": "Under article 19.2 of Orden TED/966/2026 the system operator may require providers of the capacity service to lodge economic guarantees sufficient to cover settlement of eventual payment obligations for failing the service conditions in article 27 of the order. So the position carries a two-way exposure: a monthly right to collect, and a guarantee behind the penalties for not delivering.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
   }
  ],
  "series": [
