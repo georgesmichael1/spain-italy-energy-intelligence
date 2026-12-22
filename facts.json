@@ -10842,6 +10842,48 @@
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
    "published": "2026-12-22",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-eligibility-ids",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Identification a Spanish capacity-market bidder needs",
+   "value": "an EIC code type X for the participant, an EIC code type W for the installation, and a personal digital certificate",
+   "unit": "",
+   "period": "procedimiento de operación, section 6.3",
+   "note": "To take part in a Spanish capacity auction a participant needs an Energy Identification Code of type X, the installation needs one of type W, and participation requires a personal digital certificate issued by the system operator or by an entity it recognises. These are administrative gates rather than technical ones, but they sit in front of the auction and are the first thing a new entrant has to hold.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-capmarket-eligibility-existing",
+   "country": "ES",
+   "theme": "market",
+   "metric": "What an existing Spanish plant must show to bid for capacity",
+   "value": "four requirements, all certified by declaration before the auction",
+   "unit": "",
+   "period": "procedimiento de operación, section 6.3.1",
+   "note": "For installations already in service: the technical means to report scheduled and unforeseen unavailability to the system operator; compliance with the operating procedures on real-time information and membership of an authorised generation and demand control centre; membership of a scheduling unit enabled for the standard manually activated balancing services, which is mFRR; and, for non-renewable generation and for non-renewable modules inside a hybrid installation, a technology whose flexibility coefficient exceeds the threshold set in the auction resolution. Each is certified by a responsible declaration before the auction, with the operator able to verify afterwards.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-capmarket-eligibility-new",
+   "country": "ES",
+   "theme": "market",
+   "metric": "What a new Spanish plant must show to bid for capacity",
+   "value": "the same requirements, with the balancing unit in place within two months of market registration and before the delivery period",
+   "unit": "",
+   "period": "procedimiento de operación, section 6.3.2",
+   "note": "For new investment, and for existing installations not yet in service but holding an operating authorisation, the requirements are the same three operational ones, with the balancing-unit membership due within a maximum of two months from the date the installation is registered in the production market and in any case before the delivery period. Cross-border installations follow the coordination agreements between the system operators. So a battery or hybrid can win capacity before it is in service, provided it is on track to be a controllable unit, which is the timing risk an entrant actually carries.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
   }
  ],
  "series": [
