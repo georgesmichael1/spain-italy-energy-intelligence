@@ -10730,6 +10730,62 @@
    "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
    "published": "2025-12-16",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "es-grid-om-lines",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Unit reference operation and maintenance for a transmission line, peninsular Spain",
+   "value": 2827,
+   "unit": "EUR/km and circuit",
+   "period": "CNMC Circular 7/2025, annex VII",
+   "note": "Single-circuit lines: overhead 400 kV 2.827 EUR per km and circuit, overhead 220 kV 2.190, underground 220 kV 1.912. Multiple-circuit lines are priced per km and per circuit at 2.642 for overhead 400 kV, 1.977 for overhead 220 kV and 1.697 for underground 220 kV. Annual values, in the annex for the peninsular territory.",
+   "source_name": "CNMC, Circular 7/2025 of 16 December 2025, modifying Circular 5/2019 on the remuneration of electricity transmission, with the standard installations and the unit reference values of investment and O&M per asset element, published in the BOE of 16 December 2025",
+   "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
+   "published": "2025-12-16",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-grid-om-positions",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Unit reference operation and maintenance for a transmission substation position, peninsular Spain",
+   "value": 43789,
+   "unit": "EUR/position",
+   "period": "CNMC Circular 7/2025, annex VII",
+   "note": "Conventional positions: 400 kV 43.789 EUR per position, 220 kV 36.049. Gas-insulated positions cost less to run than conventional ones in this annex, which is the opposite of the investment values: 400 kV 31.938 and 220 kV 22.725, with mobile positions at the same two figures. Read beside the investment values, this is the shape of the trade: gas-insulated costs roughly twice as much to build and about a quarter less to maintain.",
+   "source_name": "CNMC, Circular 7/2025 of 16 December 2025, modifying Circular 5/2019 on the remuneration of electricity transmission, with the standard installations and the unit reference values of investment and O&M per asset element, published in the BOE of 16 December 2025",
+   "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
+   "published": "2025-12-16",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-grid-om-machines",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Unit reference operation and maintenance for transmission machines, peninsular Spain",
+   "value": 92,
+   "unit": "EUR/MVA",
+   "period": "CNMC Circular 7/2025, annex VII",
+   "note": "Transformers 92 EUR per MVA. Reactive compensation is priced separately: reactances 19 EUR per MVAr and capacitors 6 EUR per MVAr. These are the only machine values in the peninsular annex.",
+   "source_name": "CNMC, Circular 7/2025 of 16 December 2025, modifying Circular 5/2019 on the remuneration of electricity transmission, with the standard installations and the unit reference values of investment and O&M per asset element, published in the BOE of 16 December 2025",
+   "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
+   "published": "2025-12-16",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-grid-unitcost-annex-map",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "How the Spanish unit reference values are split by territory",
+   "value": "investment in annexes III to VI, operation and maintenance in annexes VII to X",
+   "unit": "",
+   "period": "CNMC Circular 7/2025",
+   "note": "Four territories each: peninsular in III and VII, the Balearic Islands in IV and VIII, Tenerife and Gran Canaria in V and IX, and the remaining islands of the archipelago in VI and X. So a Spanish connection cost read from these annexes depends on which territory the asset sits in, and the peninsular values are the ones in the store. The circular modifies Circular 5/2019 and approves the standard installations in annex II.",
+   "source_name": "CNMC, Circular 7/2025 of 16 December 2025, modifying Circular 5/2019 on the remuneration of electricity transmission, with the standard installations and the unit reference values of investment and O&M per asset element, published in the BOE of 16 December 2025",
+   "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
+   "published": "2025-12-16",
+   "checked": "2026-12-22"
   }
  ],
  "series": [
