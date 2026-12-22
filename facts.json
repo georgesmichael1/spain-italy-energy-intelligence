@@ -10786,6 +10786,62 @@
    "source_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26676",
    "published": "2025-12-16",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-demand-curve",
+   "country": "ES",
+   "theme": "market",
+   "metric": "How Spain builds the demand curve it buys capacity against",
+   "value": "points of firm power in MW against an annual price in EUR/MW",
+   "unit": "",
+   "period": "procedimiento de operación, section 5.2",
+   "note": "The system operator draws a required firm power curve of at least three points, each pairing a quantity of firm power with an annual price. Each price is the variation in expected unserved energy at that point multiplied by the value of lost load, VoLL, which the energy policy directorate sets by resolution. The method starts from the coverage analysis, takes the hours with non-zero unserved energy, adds successive increments of firm power, recomputes expected unserved energy, and prices the difference. So the price the auction can clear at is built from the system's own loss-of-load arithmetic, not from a cost-of-new-entry benchmark.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-curve-timing",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Time the Spanish system operator has to produce the firm power curve",
+   "value": "six weeks",
+   "unit": "",
+   "period": "procedimiento de operación, section 5.2",
+   "note": "Once the energy policy directorate asks for the curve and the other technical conditions under article 10 of Orden TED/966/2026, the system operator has a maximum of six weeks to deliver them. The coverage analysis behind it follows the ACER Decision 24/2020 methodology, adapted to the peninsular system.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-curve-adjustment",
+   "country": "ES",
+   "theme": "market",
+   "metric": "How the Spanish firm power curve is adjusted before an auction",
+   "value": "reduced horizontally by the firm power of installations that cannot take part",
+   "unit": "",
+   "period": "procedimiento de operación, section 5.2",
+   "note": "If the scenario used to build the curve includes installations that do not meet the requirements for the auction, the curve is reduced by the firm power associated with those installations, which shifts it horizontally rather than changing its price points. A maximum price may also be set below a given firm power level, fixed in the auction resolution and possibly confidential. Both moves decide how much the auction buys before anyone bids.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "es-capmarket-stress-hours",
+   "country": "ES",
+   "theme": "market",
+   "metric": "How Spain defines the stress hours a capacity provider is paid to cover",
+   "value": "at most 10 per cent and at least 5 per cent of the hours of the calendar year",
+   "unit": "",
+   "period": "procedimiento de operación, section 5.3",
+   "note": "The system operator fixes the stress hours from a probabilistic coverage analysis for the year, placing them where expected coverage margins are most likely to fall below minimum levels, and avoiding discontinuities within a day so the obligation can be verified. Providers must be told at least six weeks before the start of each year in the service period. The same 5 to 10 per cent band governs the hours used to compute the firmness coefficients, so the two halves of the mechanism are built on the same tightest hours.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-22"
   }
  ],
  "series": [
