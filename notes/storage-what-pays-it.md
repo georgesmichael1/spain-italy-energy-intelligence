@@ -12,6 +12,16 @@ What that buys a developer is a number a lender can size: a per-megawatt-hour-of
 
 The volumes are still small against the ambition. The 2029 auction selected 16,000 MWh across sixteen systems (Terna), and the 2028 auction 10,000 MWh across fifteen. Italy's storage connected to renewables, which is mostly small behind-the-meter units rather than grid-scale batteries, reached 6,626.64 MW and 13,074.51 MWh at 30 November 2026 (Terna's portal, via pv magazine Italia).
 
+## Italy now pays storage twice, and the second payment depends on where it stands
+
+Terna's capacity market asta madre for the 2028 delivery year, held on 21 and 22 December 2026, awarded 4,5 GW of capacity available in probability to electrochemical storage against 12 GW of nominal power, the largest volume of new capacity any of its auctions has taken. A battery that wins a capacity contract holds it beside the MACSE premium rather than instead of it, and the two are paid on different quantities: MACSE pays per MWh of usable capacity for fifteen years, the capacity market pays per MW of capacity available in probability for the delivery year.
+
+The second payment is now zonal, which is new in this auction. For new authorised capacity the premium was 86.000 EUR per MW a year in the Nord and Centro Nord, 48.000 in Sicilia and Sardegna Sud and 35.000 in Calabria, Centro Sud, Sud and Sardegna Nord; existing capacity cleared between 35.000 and 48.000 (Terna, esiti dell'asta madre, 22 December 2026). The 2027 delivery year cleared at a single national premium of 47.000 for existing and new alike, so a developer bidding in 2027 faced one number for the whole country and a developer bidding in 2028 faces eight.
+
+Two limits on what that is worth. The premium is paid on capacity in probability, not on nameplate, and Terna's own figures show the distance: 12 GW of nominal storage behind 4,5 GW of capacity in probability. And it is a payment for one delivery year, renewed only by winning the next auction, so it cannot be sized into a debt schedule the way MACSE can.
+
+Our reading: this is the first Italian signal that pays a battery more in the north than in the south, and it runs against both the FER X locational coefficient and the irradiation. It does not overturn the MACSE argument, because MACSE is the fifteen-year line and it is the one a lender sizes debt against. What it does is make the north a live option for a storage-only project for the first time, at 86.000 against 35.000 in the south, and it means the storage answer is no longer simply "where the sun is": it depends on the ratio of the capacity payment to the energy revenue, which the file cannot settle without a price path.
+
 ## Spain: permits without a payment
 
 Spain has the opposite shape. More than 35,000 MW of storage holds access and connection permits (merca2, citing Red Eléctrica's December 2026 count and ASEALEN) and 14,700 MW sits in the queue, while 323.9 MW was in operation in December 2026. The permit is not the constraint, and it is not worth much on its own.
@@ -28,7 +38,7 @@ An Italian battery is the same merchant asset with one large piece of it contrac
 
 That is the whole of it: the two countries differ less in the price of electricity than in whether the storage revenue is contractable. On the study's question, storage alone is an Italian business and a Spanish gamble; storage attached to Spanish solar is a different proposition, because there the battery is paid through the contract market's own verdict, 48.00 EUR/MWh for the hybrid against 30.93 for standalone solar (LevelTen, Q3 2026).
 
-Our reading, stated as ours: for an early-to-mid development IPP, stand-alone storage belongs in Italy behind a MACSE award, and in Spain only as the second module of a hybrid that already holds access.
+Our reading, stated as ours: for an early-to-mid development IPP, stand-alone storage belongs in Italy behind a MACSE award, and in Spain only as the second module of a hybrid that already holds access. Inside Italy the zone is now a second decision rather than an afterthought, because the capacity premium and the FER X coefficient pay opposite ends of the country.
 
 ## What the definitive 2029 results add
 
@@ -47,4 +57,5 @@ Our reading: the gap between the marginal and the average premium is where the a
 
 - The Spanish capacity resolution, if its coefficients and floor let a battery clear a payment worth having. That is the one publication that could turn Spain from a gamble into a business.
 - A Spanish equivalent of MACSE appearing in the file, which would change the comparison at its root.
+- The coefficients behind the 2028 zonal capacity premiums, which Terna does not print. Until they are published the premium is a result rather than a rule, and a developer cannot model the next auction from it.
 - MACSE volumes rising: 16,000 MWh in the 2029 auction is a small number against 282.89 GW of storage requests on Terna's Econnextion view, and a larger programme would put more capacity under the same premium mechanism.
