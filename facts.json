@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-23T19:50+02:00",
-  "pass_no": 213,
+  "updated": "2026-12-23T23:55+02:00",
+  "pass_no": 215,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 801
+  "count": 808
  },
  "facts": [
   {
@@ -11220,6 +11220,104 @@
    "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
    "published": "2026-12-22",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-2026-11-rtt",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment of renewables by day-ahead technical restrictions, November 2026: transport network",
+   "value": "213,6 GWh, 98 per cent of the peninsular total for the month",
+   "unit": "GWh and per cent of the month's ERNI",
+   "period": "November 2026, D-1 security technical restrictions, peninsular system",
+   "note": "RTT in the document's own table: restricción técnica Red Transporte. ESIOS document 4541, the peninsular monthly publication by node.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red (D-1), sistema peninsular, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4541/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-2026-11-rtd",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment of renewables by day-ahead technical restrictions, November 2026: distribution network",
+   "value": "5,0 GWh, 2 per cent of the peninsular total for the month",
+   "unit": "GWh and per cent of the month's ERNI",
+   "period": "November 2026, D-1 security technical restrictions, peninsular system",
+   "note": "RTD in the document's own table: restricción técnica Red Distribución. Kept beside the 213,6 GWh transport figure rather than added to it.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red (D-1), sistema peninsular, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4541/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-method",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "How ESIOS measures curtailment by node in the ERNI publication",
+   "value": "the limit on a unit's maximum programme in the day-ahead Phase I technical-restrictions process, measured against its PDBF programme, on units with a specific electrical location: biogas, biomass, onshore wind, hydro outside a hydro management unit, photovoltaic, solar thermal and renewable hybridisation",
+   "unit": "method",
+   "period": "edition of November 2026, method unchanged",
+   "note": "The document's own method note, translated. It also states that the node-level ERNI in this report may not coincide with the aggregate monthly ERNI published on the ESIOS public site, because the two are estimated on different bases. That caveat is the reason the node table and any aggregate figure are kept apart.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red (D-1), sistema peninsular, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4541/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-editions",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "ERNI editions published on ESIOS, by month",
+   "value": "September, October and November 2026, each in two documents: the peninsular day-ahead publication and the non-peninsular territories publication",
+   "unit": "document set",
+   "period": "September to November 2026",
+   "note": "Found on 23 December 2026 in the ESIOS document index, which is reachable in a browser but not by walking document addresses. Documents: 4347 and 4348 for September, 4477 and 4478 for October, 4541 and 4543 for November. The peninsular file is titled PDBF Fase I, the non-peninsular one TNP.",
+   "source_name": "Red Eléctrica, ESIOS, documentación",
+   "source_url": "https://www.esios.ree.es/es/documentacion",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-2026-11-baleares-dragonera",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment at Dragonera 132 kV, Baleares, November 2026",
+   "value": "2.054,74 MWh, against a renewable programme of 2.114,05 MWh, 97,19 per cent of the node's programme and 4,11 per cent of the Balearic system's",
+   "unit": "MWh and per cent",
+   "period": "November 2026",
+   "note": "The largest of three Balearic nodes with any curtailment in the month. Non-peninsular territories publication, ESIOS document 4543.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red, territorios no peninsulares, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4543/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-2026-11-baleares-ciudadela",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment at Ciudadela 132 kV, Baleares, November 2026",
+   "value": "1.682,34 MWh, against a renewable programme of 2.264,12 MWh, 74,30 per cent of the node's programme and 3,36 per cent of the Balearic system's",
+   "unit": "MWh and per cent",
+   "period": "November 2026",
+   "note": "Non-peninsular territories publication, ESIOS document 4543.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red, territorios no peninsulares, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4543/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-erni-2026-11-baleares-mercadal",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment at Mercadal 132 kV, Baleares, November 2026",
+   "value": "762,65 MWh, against a renewable programme of 1.208,96 MWh, 63,08 per cent of the node's programme and 1,52 per cent of the Balearic system's",
+   "unit": "MWh and per cent",
+   "period": "November 2026",
+   "note": "Non-peninsular territories publication, ESIOS document 4543. Every other Balearic node in the document shows 0,00 MWh for the month.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red, territorios no peninsulares, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4543/download?locale=es",
+   "published": "2026-12",
+   "checked": "2026-12-23"
   }
  ],
  "series": [
@@ -19497,6 +19595,227 @@
      "existing_premium": 2525,
      "new_mw": 0,
      "new_premium": 0
+    }
+   ]
+  },
+  {
+   "id": "es-erni-2026-11-nodes",
+   "title": "Spain: curtailment of renewables by node, November 2026 (top 30 nodes)",
+   "unit": "GWh and per cent",
+   "note": "The 30 nodes ESIOS ranks highest by curtailed energy in the month, in its own order, with each node's renewable programme, the energy not integrated, the share of that node's programme and the share of the peninsular total. The document warns that node-level figures may not match the aggregate monthly ERNI on ESIOS's public site.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) por restricciones de red (D-1), sistema peninsular, noviembre de 2026",
+   "source_url": "https://api.esios.ree.es/documents/4541/download?locale=es",
+   "checked": "2026-12-23",
+   "points": [
+    {
+     "node": "ALARCOS 220",
+     "prog_gwh": 12.19,
+     "erni_gwh": 2.54,
+     "pct_node": 20.87,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "ACECA 220",
+     "prog_gwh": 51.29,
+     "erni_gwh": 10.11,
+     "pct_node": 19.71,
+     "pct_peninsular": 0.08
+    },
+    {
+     "node": "ARSNJUA 220",
+     "prog_gwh": 26.34,
+     "erni_gwh": 4.89,
+     "pct_node": 18.58,
+     "pct_peninsular": 0.04
+    },
+    {
+     "node": "ALCORES 220",
+     "prog_gwh": 35.3,
+     "erni_gwh": 6.14,
+     "pct_node": 17.39,
+     "pct_peninsular": 0.05
+    },
+    {
+     "node": "MIRABAL 220",
+     "prog_gwh": 17.9,
+     "erni_gwh": 3.06,
+     "pct_node": 17.12,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "BIENVENI 400",
+     "prog_gwh": 46.19,
+     "erni_gwh": 7.55,
+     "pct_node": 16.35,
+     "pct_peninsular": 0.06
+    },
+    {
+     "node": "CANAVERA 400",
+     "prog_gwh": 26.21,
+     "erni_gwh": 4.28,
+     "pct_node": 16.35,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "DOSHMNAS 220",
+     "prog_gwh": 18.3,
+     "erni_gwh": 2.81,
+     "pct_node": 15.34,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "CARMONA 220",
+     "prog_gwh": 35.52,
+     "erni_gwh": 4.92,
+     "pct_node": 13.85,
+     "pct_peninsular": 0.04
+    },
+    {
+     "node": "ARANUELO 400",
+     "prog_gwh": 28.19,
+     "erni_gwh": 3.87,
+     "pct_node": 13.72,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "GUILLENA 220",
+     "prog_gwh": 27.89,
+     "erni_gwh": 3.43,
+     "pct_node": 12.3,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "TOTANA 400",
+     "prog_gwh": 52.17,
+     "erni_gwh": 6.28,
+     "pct_node": 12.04,
+     "pct_peninsular": 0.05
+    },
+    {
+     "node": "MANZARES 220",
+     "prog_gwh": 34.67,
+     "erni_gwh": 3.93,
+     "pct_node": 11.35,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "SANTIPON 220",
+     "prog_gwh": 27.43,
+     "erni_gwh": 3.07,
+     "pct_node": 11.18,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "DRODRIGO 220",
+     "prog_gwh": 58.1,
+     "erni_gwh": 6.2,
+     "pct_node": 10.67,
+     "pct_peninsular": 0.05
+    },
+    {
+     "node": "CARTUJA 220",
+     "prog_gwh": 65.04,
+     "erni_gwh": 5.08,
+     "pct_node": 7.81,
+     "pct_peninsular": 0.04
+    },
+    {
+     "node": "GUILLENA 400",
+     "prog_gwh": 35.25,
+     "erni_gwh": 2.71,
+     "pct_node": 7.69,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "MANZARES 400",
+     "prog_gwh": 37.17,
+     "erni_gwh": 2.75,
+     "pct_node": 7.39,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "CAPARACE 400",
+     "prog_gwh": 65.38,
+     "erni_gwh": 4.79,
+     "pct_node": 7.32,
+     "pct_peninsular": 0.04
+    },
+    {
+     "node": "CARMONA 400",
+     "prog_gwh": 50.86,
+     "erni_gwh": 3.69,
+     "pct_node": 7.26,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "MERIDA 220",
+     "prog_gwh": 45.21,
+     "erni_gwh": 3.1,
+     "pct_node": 6.86,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "TREVAGO 220",
+     "prog_gwh": 100.02,
+     "erni_gwh": 6.49,
+     "pct_node": 6.49,
+     "pct_peninsular": 0.05
+    },
+    {
+     "node": "ONUBA 220",
+     "prog_gwh": 84.59,
+     "erni_gwh": 5.01,
+     "pct_node": 5.92,
+     "pct_peninsular": 0.04
+    },
+    {
+     "node": "ONCALA 220",
+     "prog_gwh": 59.26,
+     "erni_gwh": 3.34,
+     "pct_node": 5.64,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "SASERVAN 400",
+     "prog_gwh": 60.77,
+     "erni_gwh": 3.21,
+     "pct_node": 5.29,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "ARCOSFRT 400",
+     "prog_gwh": 142.1,
+     "erni_gwh": 7.24,
+     "pct_node": 5.1,
+     "pct_peninsular": 0.06
+    },
+    {
+     "node": "VALDECAB 400",
+     "prog_gwh": 90.03,
+     "erni_gwh": 4.15,
+     "pct_node": 4.61,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "VNUEVREY 220",
+     "prog_gwh": 70.04,
+     "erni_gwh": 3.08,
+     "pct_node": 4.4,
+     "pct_peninsular": 0.02
+    },
+    {
+     "node": "DRODRIGO 400",
+     "prog_gwh": 88.23,
+     "erni_gwh": 3.87,
+     "pct_node": 4.38,
+     "pct_peninsular": 0.03
+    },
+    {
+     "node": "BROVALES 400",
+     "prog_gwh": 73.35,
+     "erni_gwh": 2.81,
+     "pct_node": 3.83,
+     "pct_peninsular": 0.02
     }
    ]
   }
