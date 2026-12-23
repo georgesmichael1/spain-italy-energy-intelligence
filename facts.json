@@ -10884,6 +10884,48 @@
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
    "published": "2026-12-22",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "es-capmarket-availability-obligation",
+   "country": "ES",
+   "theme": "market",
+   "metric": "What a Spanish capacity provider must actually deliver",
+   "value": "the firm power committed in the auction, on annual average, during the service period and in the stress hours",
+   "unit": "",
+   "period": "procedimiento de operación, section 12.1",
+   "note": "Providers must have available, on annual average, the firm power their installations committed in the auction, over the service period and in the stress hours the system operator has notified. That is the obligation the monthly payment buys: not a nameplate figure but the firm power it was credited with, measured in the hours the operator chose.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-capmarket-reporting-obligation",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Reporting duties that can cost a Spanish capacity provider its qualification",
+   "value": "unavailability reports and programme breakdowns, with disqualification as the sanction",
+   "unit": "",
+   "period": "procedimiento de operación, sections 11.1 and 11.2",
+   "note": "Providers report scheduled and unforeseen unavailability under operating procedure 3.6 and submit programme breakdowns under procedure 3.1, and they are responsible for ensuring their unavailability does not stop them meeting their capacity obligations during stress hours. Concealing an unavailability, or failing to send the programme breakdown or sending it wrongly, is grounds for disqualification from providing the service under article 28 of Orden TED/966/2026. The sanction is aimed at information rather than at output, which is worth knowing before treating the reporting as paperwork.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "es-capmarket-aggregation-changes",
+   "country": "ES",
+   "theme": "market",
+   "metric": "How late a Spanish capacity aggregation can be changed",
+   "value": "installations identified at least twelve months before the service year",
+   "unit": "",
+   "period": "procedimiento de operación, section 11.3",
+   "note": "Aggregations of production, storage and demand may swap installations between service years, but the installations must be identified at least twelve months before the start of the relevant service year, the change cannot alter the firm power assigned to the scheduling unit, and the incoming installations must already have accredited the requirements. A capacity position built out of an aggregation is therefore fixed a year ahead, which is a constraint a developer assembling small units would feel.",
+   "source_name": "MITECO, Resolución de 27 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se aprueba el procedimiento de operación de aplicación al servicio de capacidad, published in the BOE of 22 December 2026",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
   }
  ],
  "series": [
