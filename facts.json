@@ -11038,6 +11038,48 @@
    "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/12/la-solar-fotovoltaica-lidera-por-primera-vez-el-mix-energetico-anual-con-el-21-de-la-produccion",
    "published": "2026-12-21",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "it-pun-nov2026-terna",
+   "country": "IT",
+   "theme": "price",
+   "metric": "Italian single national price in November 2026, from Terna",
+   "value": 248.8,
+   "unit": "EUR/MWh",
+   "period": "November 2026",
+   "note": "Terna's own monthly report puts the November PUN at about 248,8 EUR/MWh, 8 per cent above October. The store already carries 248,85 EUR/MWh for the same month from Acquirente Unico, taken on 20 December because Terna's report was not yet published; the two are kept as separate rows and agree to within the rounding, which is a cross-check rather than a correction. The report itself appeared on 21 December, dated 30 November.",
+   "source_name": "Terna, Rapporto mensile, November 2026, published 21 December 2026",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_novembre_26_8df5f65d0bc96f4.pdf",
+   "published": "2026-12-21",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-zonal-spread-nov2026",
+   "country": "IT",
+   "theme": "price",
+   "metric": "Italian zonal prices against the national price in November 2026",
+   "value": "Nord and Centro Nord +5.8, Centro Sud -4.4, Sicilia -17.7, Calabria -22.7, Sud -24.4, Sardegna -26.3",
+   "unit": "EUR/MWh against PUN",
+   "period": "November 2026",
+   "note": "Terna's own differentials: the northern zones priced 5,8 EUR/MWh above the national average and the southern zones and islands below it, with Sardinia 26,3 under. The report also gives the picture across the month, with the highest differential at 40,5 EUR/MWh in the north and the lowest at 28,9. For a developer the spread is the geography of cannibalisation: the zones with the best solar resource are the ones priced furthest below the national average.",
+   "source_name": "Terna, Rapporto mensile, November 2026, published 21 December 2026",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_novembre_26_8df5f65d0bc96f4.pdf",
+   "published": "2026-12-21",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-pv-output-nov2026",
+   "country": "IT",
+   "theme": "system",
+   "metric": "Italian photovoltaic output in November 2026",
+   "value": 1961,
+   "unit": "GWh",
+   "period": "November 2026",
+   "note": "Down 14,1 per cent on November 2025, against 50.379 GWh for the year to November, up 18,5 per cent. Hydro fell 28,5 per cent in the month and 20,8 per cent year to date; wind rose 69,9 per cent in the month. Renewables supplied 33,5 per cent of November demand. The year-to-date photovoltaic figure matches the one in Terna's 21 December press release, which is a check between two Terna publications rather than a new number.",
+   "source_name": "Terna, Rapporto mensile, November 2026, published 21 December 2026",
+   "source_url": "https://download.terna.it/terna/Rapporto_mensile_novembre_26_8df5f65d0bc96f4.pdf",
+   "published": "2026-12-21",
+   "checked": "2026-12-23"
   }
  ],
  "series": [
