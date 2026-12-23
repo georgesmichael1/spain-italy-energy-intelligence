@@ -50,6 +50,8 @@ Worth knowing before the same question is asked of Spain, because the answer the
 
 The route to it is worth recording because it is not the obvious one: the document sits behind ESIOS, Red Eléctrica's transparency platform, at a document download address that answers without credentials, while the index that would list the newest edition requires a token. The January edition was reachable by address; a later one needs the platform's own page opened in a browser. That is a task for a pass with time in it, not a blocker.
 
+The November 2026 edition, read on 23 December, is the one that makes the point concrete. Under day-ahead technical restrictions the peninsular system lost 213,6 GWh on the transport network and 5,0 GWh on the distribution network, and the document ranks the nodes: ACECA 220 lost 10,11 GWh against a renewable programme of 51,29 GWh, which is 19,71 per cent of that node's own programme, while ARCOSFRT 400 lost 7,24 GWh, more in absolute terms, against a programme of 142,10 GWh, which is 5,10 per cent. The two columns answer different questions and a buyer needs both: a node can lose a fifth of its output while a larger node loses more megawatt-hours and a smaller share. In the Balearics the concentration is starker still, three nodes carrying everything, Dragonera 132 at 97,19 per cent of its own renewable programme for the month.
+
 Italy has no equivalent. Its curtailment is published by technology and by cause, from ARERA, and not by zone, which is why this brief's southern argument rests on the market's discount rather than on a published map of where the output is being cut.
 
 ## What would settle it
