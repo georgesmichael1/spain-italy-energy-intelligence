@@ -381,18 +381,62 @@ page(iq)
 # ---------------- Italy auctions ----------------
 ser2 = {s["id"]: s for s in facts.get("series", [])}
 au = wb.add_worksheet("Italy auctions"); au.hide_gridlines(2)
-au.write("A1", "MACSE 2028: storage systems selected", f_title)
-au.write("A2", "Every system in Terna's results report, in its own order. Provisional while assignees may decline capacity.", f_sub)
+au.write("A1", "Italy, delivery year 2028: the capacity auction and the MACSE storage auction", f_title)
+au.write("A2", "Two Terna documents, each row its own. The capacity market pays per MW of capacity available in probability; MACSE pays per MWh of usable storage capacity.", f_sub)
+au.write("A4", "MACSE 2028: storage systems selected", f_section)
+au.write("A5", "Every system in Terna's results report, in its own order. Provisional while assignees may decline capacity.", f_sub)
 ahead = ["Assignee", "Area", "Capacity (MWh)", "Min power (MW)", "Max power (MW)"]
-awid = [34, 18, 15, 15, 15]
-for c, hh in enumerate(ahead): au.write(4, c, hh, f_h)
+awid = [34, 18, 16, 20, 22]
+for c, hh in enumerate(ahead): au.write(6, c, hh, f_h)
 for i, w in enumerate(awid): au.set_column(i, i, w)
-rr = 5
+rr = 7
 for p in ser2.get("it-macse-2028-systems", {}).get("points", []):
     au.write(rr, 0, p["assignee"], f_txt); au.write(rr, 1, p["area"], f_txt)
     au.write_number(rr, 2, p["mwh"], f_num); au.write_number(rr, 3, p["mw_min"], f_num)
     au.write_number(rr, 4, p["mw_max"], f_num); rr += 1
-au.freeze_panes(5, 0)
+
+cap = ser2.get("it-mcd-2028-premiums", {}).get("points", [])
+nat = [p for p in cap if not p["area"].startswith("Estero")]
+ext = [p for p in cap if p["area"].startswith("Estero")]
+if nat:
+    c0 = rr + 3
+    au.write(c0, 0, "Capacity market, delivery year 2028: what cleared and what it pays, by area", f_section)
+    au.merge_range(c0 + 1, 0, c0 + 1, 4, "Terna's results of 22 December 2026. MW-year is capacity available in probability, not nominal power. The premium is the one Terna prints for that area, in EUR per MW-year. The 2027 delivery year cleared at a single national premium of 47.000 for both existing and new capacity (Terna's 2027 rendiconto, in the store).", f_small)
+    au.set_row(c0 + 1, 30)
+    chead = ["Area", "Existing MW-yr", "Existing EUR/MW-yr", "New authorised MW-yr", "New authorised EUR/MW-yr"]
+    for c, hh in enumerate(chead): au.write(c0 + 2, c, hh, f_h)
+    au.set_row(c0 + 2, 26)
+    r2 = c0 + 3
+    for p in nat:
+        au.write(r2, 0, p["area"], f_txt)
+        au.write_number(r2, 1, p["existing_mw"], f_num)
+        au.write_number(r2, 2, p["existing_premium"], f_num)
+        au.write_number(r2, 3, p["new_mw"], f_num)
+        au.write_number(r2, 4, p["new_premium"], f_num)
+        r2 += 1
+    ch = wb.add_chart({"type": "column"})
+    ch.add_series({"categories": ["Italy auctions", c0 + 3, 0, c0 + 2 + len(nat), 0],
+                   "values": ["Italy auctions", c0 + 3, 4, c0 + 2 + len(nat), 4],
+                   "data_labels": {"value": True, "font": {"size": 8}}, "fill": {"color": IT}})
+    ch.set_title({"name": "New capacity: premium by area, 2028 delivery year (EUR/MW a year)", "name_font": {"size": 10}})
+    ch.set_legend({"none": True}); ch.set_size({"width": 640, "height": 300})
+    ch.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    ch.set_x_axis({"num_font": {"rotation": -30, "size": 8}})
+    au.insert_chart(r2 + 1, 0, ch)
+    f0 = r2 + 18
+    if ext:
+        au.write(f0, 0, "Foreign capacity, virtual foreign areas", f_section)
+        fhead = ["Area", "MW-yr", "EUR/MW-yr"]
+        for c, hh in enumerate(fhead): au.write(f0 + 1, c, hh, f_h)
+        fr = f0 + 2
+        for p in ext:
+            au.write(fr, 0, p["area"], f_txt)
+            au.write_number(fr, 1, p["existing_mw"], f_num)
+            au.write_number(fr, 2, p["existing_premium"], f_num)
+            fr += 1
+        au.merge_range(fr, 0, fr, 2, "Terna's release states 1,9 GW of foreign capacity; its own table prints 1.865 MW-year. Both kept as published.", f_small)
+        au.set_row(fr, 24)
+au.freeze_panes(7, 0)
 page(au)
 
 # ---------------- Spain access ----------------
