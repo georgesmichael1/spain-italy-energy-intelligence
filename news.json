@@ -854,6 +854,18 @@
    "source_url": "https://www.staffettaonline.com/articolo.aspx?id=409560",
    "checked": "2026-12-22",
    "our_reading": "Worth keeping because of who said it and where: Terna is the party that would have to apply the new text, and the statement was made at a solar industry forum where developers were in the room. It is still a hope, not a date, and the article is paywalled past the first paragraph, so the only verifiable content is the headline claim. The check to run is ARERA's own act list, which is where the deliberation will appear and where nothing has appeared since 15 December."
+  },
+  {
+   "id": "n-2026-12-21-es-ree-annual-estimate",
+   "date": "2026-12-21",
+   "country": "ES",
+   "theme": "system",
+   "what": "Red Electrica published on 21 December its estimates for the close of 2026, on data available to 17 December. Photovoltaic is the largest single technology in the Spanish mix for the first time, at 21,3 per cent of generation and close to 61 TWh, 19,9 per cent more than 2025; wind is within a point at 20,5 per cent. Renewables reach 55,6 per cent of generation and 57,6 per cent including self-consumption, carbon-free generation 74,5 per cent, and demand closes at 264 TWh, up 2,7 per cent for a third consecutive year of growth. The system closes with a net export balance of about 18 TWh for the fifth year running, almost 40 per cent more than 2025, and more than 10 TWh moved through battery and pumped storage, 11 per cent more than last year. New renewable capacity of 7,8 GW took renewables to 72,20 per cent of installed capacity. The release also marks the first publication of hybrid output statistics: 0,7 per cent of the mix, about 2.000 GWh, more than 65 per cent of it from combinations of two or more renewables.",
+   "why": "This is the annual picture the file has been building month by month from the monthly releases, and three of its numbers bear directly on the questions it exists to answer. The export balance of about 18 TWh for a fifth year is the clearest evidence that Spain does export and that the export route is growing rather than static. Photovoltaic leading the mix at 21,3 per cent is the other side of the same coin: the technology that leads the mix is the one whose capture price falls, which is why the storage and hybrid case exists. And the first official hybrid figure, 0,7 per cent, is a useful corrective to the hybrid enthusiasm in the trade press: it is the first measure of how much output hybrid installations actually deliver, and it is small.",
+   "source_name": "Red Electrica, press release, 21 December 2026, estimates for the close of 2026 based on data available to 17 December",
+   "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/12/la-solar-fotovoltaica-lidera-por-primera-vez-el-mix-energetico-anual-con-el-21-de-la-produccion",
+   "checked": "2026-12-23",
+   "our_reading": "The estimates are dated to 17 December and the year is not closed, so these are projections and the store labels them as such. What is worth keeping is the direction: solar at the top of the mix with wind a point behind, a growing export balance, and hybrid output still under one per cent. That combination says the Spanish question is no longer whether renewables dominate but what pays them once they do, which is the question the storage rows answer."
   }
  ]
 }
