@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-21T21:20+02:00",
-  "pass_no": 190,
+  "updated": "2026-12-23T19:50+02:00",
+  "pass_no": 213,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 728
+  "count": 801
  },
  "facts": [
   {
@@ -11080,6 +11080,146 @@
    "source_url": "https://download.terna.it/terna/Rapporto_mensile_novembre_26_8df5f65d0bc96f4.pdf",
    "published": "2026-12-21",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-existing",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: existing capacity accepted, and the premium, by market area",
+   "value": "35.841 MW-year in total; 35.000 EUR/MW-year in Calabria (2.298), Centro Sud (4.919), Sud (3.107) and Sardegna Nord (308); 48.000 EUR/MW-year in Nord (21.190), Centro Nord (1.603), Sicilia (2.361) and Sardegna Sud (55)",
+   "unit": "MW-year and EUR per MW per year",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's own table, all eight national areas, with the total it prints. The premium is per MW of capacity available in probability, not per MW installed.",
+   "source_name": "Terna, Mercato della capacità, esiti dell'asta madre con periodo di consegna 2028, Roma, 22 dicembre 2026",
+   "source_url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-new-authorised",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: new authorised capacity accepted, and the premium, by market area",
+   "value": "6.380 MW-year in total; 86.000 EUR/MW-year in Nord (3.860) and Centro Nord (329); 48.000 in Sicilia (173) and Sardegna Sud (43); 35.000 in Calabria (46), Centro Sud (1.467), Sud (432) and Sardegna Nord (30)",
+   "unit": "MW-year and EUR per MW per year",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's footnote to the same table states that the Nord figure includes the refits of existing gas plants, 1,9 GW of capacity available in probability. The premium is the highest printed for any area in either table.",
+   "source_name": "Terna, Mercato della capacità, esiti dell'asta madre con periodo di consegna 2028, Roma, 22 dicembre 2026",
+   "source_url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-new-non-authorised",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: new non-authorised capacity accepted",
+   "value": "2 MW-year, Centro Nord, at 86.000 EUR/MW-year",
+   "unit": "MW-year and EUR per MW per year",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "The only non-authorised capacity in the results, two megawatts in one area.",
+   "source_name": "Terna, Mercato della capacità, esiti dell'asta madre con periodo di consegna 2028, Roma, 22 dicembre 2026",
+   "source_url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-foreign",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Capacity market 2028: foreign capacity accepted, and the premium, by virtual foreign area",
+   "value": "1.865 MW-year in total; Estero Nord 1.700 at 3.600 EUR/MW-year, Estero Centro Sud 113 at 3.088, Estero Sud 52 at 2.525",
+   "unit": "MW-year and EUR per MW per year",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's press release states 1,9 GW of foreign capacity; its own results table prints 1.865 MW-year. Both are kept as published, the rounded statement and the table.",
+   "source_name": "Terna, Mercato della capacità, esiti dell'asta madre con periodo di consegna 2028, Roma, 22 dicembre 2026",
+   "source_url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-batteries",
+   "country": "IT",
+   "theme": "storage",
+   "metric": "Capacity market 2028: electrochemical storage awarded",
+   "value": "12 GW of nominal power, 4,5 GW of capacity available in probability",
+   "unit": "GW",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's release. The same release names thermoelectric generation, electrochemical storage and solar as the sources procured; the split by technology is printed only for storage and for the gas refits, so solar's share of the 6.380 MW-year is not published.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-gas-refits",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: gas plant refits awarded",
+   "value": "1,9 GW of capacity available in probability, 2,4 GW of nominal power, all in the Nord",
+   "unit": "GW",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's release; the results table's footnote places the 1,9 GW inside the Nord figure for new authorised capacity.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-demand",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: total requirement for capacity available in probability",
+   "value": "67 GW, fully covered",
+   "unit": "GW",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Covered, in Terna's wording, also counting capacity already contracted multi-year in earlier auctions, the MACSE 2028 auction, renewables and distributed generation.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-macse-stacking",
+   "country": "IT",
+   "theme": "storage",
+   "metric": "Storage already contracted through MACSE, beside the capacity market awards",
+   "value": "10 GWh for 2028 and 16 GWh for 2029",
+   "unit": "GWh",
+   "period": "delivery years 2028 and 2029",
+   "note": "Terna's release states the two MACSE volumes as additional to the capacity awarded in this auction, which is the stacking a battery can hold: a capacity payment for availability and a MACSE premium for usable energy capacity.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-record",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Capacity market 2028: size of the new capacity awarded",
+   "value": "the highest volume of new capacity awarded in any capacity market auction held so far",
+   "unit": "Terna's own statement",
+   "period": "auction held 21 and 22 December 2026, delivery year 2028",
+   "note": "Terna's words, no figure attached to the comparison.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-2028-adjustment-auction",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Adjustment auction that Terna may hold for the 2028 delivery year",
+   "value": "by 30 June 2027, under the MASE decree of 6 August 2026",
+   "unit": "date",
+   "period": "2028 delivery year",
+   "note": "Terna's release, stated as a possibility to cover delay in the entry into service of the new capacity, with updated assessments of the 2028 requirement. It is not a scheduled auction and no date is published.",
+   "source_name": "Terna, press release, esiti dell'asta del Capacity Market per il 2028, 22 dicembre 2026, 18:03",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "published": "2026-12-22",
+   "checked": "2026-12-23"
   }
  ],
  "series": [
@@ -19269,6 +19409,94 @@
      "mase_neg_mw": null,
      "cdm_pos_mw": null,
      "cdm_neg_mw": null
+    }
+   ]
+  },
+  {
+   "id": "it-mcd-2028-premiums",
+   "title": "Capacity market 2028: capacity accepted and premium by area",
+   "unit": "MW-year and EUR per MW per year",
+   "note": "All eight national areas from Terna's results table of 22 December 2026, with the two tables' figures side by side: existing capacity and new authorised capacity, each with the premium Terna prints for that area. Zero means Terna prints no row for that area in that table, not that nothing cleared. Foreign virtual areas are separate rows.",
+   "source_name": "Terna, Mercato della capacità, esiti dell'asta madre con periodo di consegna 2028, Roma, 22 dicembre 2026",
+   "source_url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+   "checked": "2026-12-23",
+   "points": [
+    {
+     "area": "Nord",
+     "existing_mw": 21190,
+     "existing_premium": 48000,
+     "new_mw": 3860,
+     "new_premium": 86000
+    },
+    {
+     "area": "Centro Nord",
+     "existing_mw": 1603,
+     "existing_premium": 48000,
+     "new_mw": 329,
+     "new_premium": 86000
+    },
+    {
+     "area": "Centro Sud",
+     "existing_mw": 4919,
+     "existing_premium": 35000,
+     "new_mw": 1467,
+     "new_premium": 35000
+    },
+    {
+     "area": "Sud",
+     "existing_mw": 3107,
+     "existing_premium": 35000,
+     "new_mw": 432,
+     "new_premium": 35000
+    },
+    {
+     "area": "Calabria",
+     "existing_mw": 2298,
+     "existing_premium": 35000,
+     "new_mw": 46,
+     "new_premium": 35000
+    },
+    {
+     "area": "Sicilia",
+     "existing_mw": 2361,
+     "existing_premium": 48000,
+     "new_mw": 173,
+     "new_premium": 48000
+    },
+    {
+     "area": "Sardegna Sud",
+     "existing_mw": 55,
+     "existing_premium": 48000,
+     "new_mw": 43,
+     "new_premium": 48000
+    },
+    {
+     "area": "Sardegna Nord",
+     "existing_mw": 308,
+     "existing_premium": 35000,
+     "new_mw": 30,
+     "new_premium": 35000
+    },
+    {
+     "area": "Estero Nord",
+     "existing_mw": 1700,
+     "existing_premium": 3600,
+     "new_mw": 0,
+     "new_premium": 0
+    },
+    {
+     "area": "Estero Centro Sud",
+     "existing_mw": 113,
+     "existing_premium": 3088,
+     "new_mw": 0,
+     "new_premium": 0
+    },
+    {
+     "area": "Estero Sud",
+     "existing_mw": 52,
+     "existing_premium": 2525,
+     "new_mw": 0,
+     "new_premium": 0
     }
    ]
   }

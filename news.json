@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-21T21:20+02:00",
-  "pass_no": 190,
+  "updated": "2026-12-23T19:50+02:00",
+  "pass_no": 213,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 74,
+  "count": 79,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -866,6 +866,28 @@
    "source_url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/12/la-solar-fotovoltaica-lidera-por-primera-vez-el-mix-energetico-anual-con-el-21-de-la-produccion",
    "checked": "2026-12-23",
    "our_reading": "The estimates are dated to 17 December and the year is not closed, so these are projections and the store labels them as such. What is worth keeping is the direction: solar at the top of the mix with wind a point behind, a growing export balance, and hybrid output still under one per cent. That combination says the Spanish question is no longer whether renewables dominate but what pays them once they do, which is the question the storage rows answer."
+  },
+  {
+   "id": "n-2026-12-22-it-mcd-2028-esiti",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "market",
+   "what": "Terna held the capacity market asta madre for the 2028 delivery year on 21 and 22 December and published the results the same evening. It awarded 35,8 GW of existing capacity available in probability, 6,4 GW of new authorised capacity and 1,9 GW of foreign capacity, covering a requirement of 67 GW in full. Storage dominates the new awards at 12 GW of nominal power for 4,5 GW of capacity available in probability, beside 1,9 GW of gas plant refits. The result is new: premiums now differ by market area, 86.000 EUR/MW-year for new capacity in the Nord and Centro Nord against 35.000 in Calabria, Centro Sud, Sud and Sardegna Nord and 48.000 in Sicilia and Sardegna Sud, where the 2027 delivery year cleared at a single national premium of 47.000. Terna may hold an adjustment auction by 30 June 2027 under the MASE decree of 6 August 2026.",
+   "our_reading": "The geography of the Italian revenue stack has turned. The FER X locational coefficient pays most in Sardegna and Sicilia and nothing in the Nord and Centro Nord; the capacity premium now pays most in the Nord and Centro Nord. For a battery the two signals pull opposite ways, and which one dominates depends on the ratio of energy revenue to capacity revenue, which the file cannot settle without a price path. For solar the auction's technology split is not published beyond storage and gas, so how much solar cleared is a question Terna's documents do not answer.",
+   "source_name": "Terna, press release and results table, 22 December 2026",
+   "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "n-2026-12-23-it-portale-mercato",
+   "date": "2026-12-23",
+   "country": "IT",
+   "theme": "trade",
+   "what": "Terna told users of the DAMAS system that from the delivery day of 28 January 2027 the Portale Mercato platform takes over the management of cross-border scheduling between Terna and the neighbouring transmission operators, inside the CBEX tool, with a new web-service endpoint and the existing credentials carried over. The go-live business day will be announced separately and the user acceptance testing campaign runs Monday to Thursday until then.",
+   "our_reading": "This is plumbing rather than economics: it changes the address and the tool a trader or a plant's scheduling unit uses to nominate capacity across the border, not the capacity or the price. The date is worth having in the file because any counterparty in an export arrangement will need to have migrated by it.",
+   "source_name": "Terna, operator news, 23 December 2026",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/transition-damas-portale-mercato-test-uat-update",
+   "checked": "2026-12-23"
   }
  ]
 }
