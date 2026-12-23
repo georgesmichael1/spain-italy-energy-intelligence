@@ -452,6 +452,34 @@ rr = 5
 for p in ser3.get("es-access-free-nodes", {}).get("points", []):
     sa.write(rr, 0, p["node"], f_txt); sa.write(rr, 1, p["community"], f_txt)
     sa.write_number(rr, 2, p["mpe_mw"], f_num); rr += 1
+erni = ser3.get("es-erni-2026-11-nodes", {}).get("points", [])
+if erni:
+    e0 = rr + 2
+    sa.set_column(3, 3, 18); sa.set_column(4, 4, 20)
+    sa.write(e0, 0, "Curtailment of renewables by node, November 2026: the 30 nodes ESIOS ranks highest", f_section)
+    sa.merge_range(e0 + 1, 0, e0 + 1, 4, "Red Electrica's ERNI publication, peninsular day-ahead technical restrictions, November 2026. ERNI is the energy a renewable unit was not allowed to inject in the day-ahead technical-restrictions process, measured against its PDBF programme. In the month 213,6 GWh, 98 per cent, sat on the transport network and 5,0 GWh, 2 per cent, on the distribution network. The document warns that node-level figures may not match the aggregate monthly ERNI published on ESIOS's public site.", f_small)
+    sa.set_row(e0 + 1, 42)
+    ehead = ["Node", "Renewable programme (GWh)", "ERNI (GWh)", "% of node programme", "% of peninsular ERNI"]
+    for c, hh in enumerate(ehead): sa.write(e0 + 2, c, hh, f_h)
+    sa.set_row(e0 + 2, 26)
+    r3 = e0 + 3
+    for p in erni:
+        sa.write(r3, 0, p["node"], f_txt)
+        sa.write_number(r3, 1, p["prog_gwh"], f_num)
+        sa.write_number(r3, 2, p["erni_gwh"], f_num)
+        sa.write_number(r3, 3, p["pct_node"], f_num)
+        sa.write_number(r3, 4, p["pct_peninsular"], f_num)
+        r3 += 1
+    ch2 = wb.add_chart({"type": "column"})
+    ch2.add_series({"categories": ["Spain access", e0 + 3, 0, e0 + 12, 0],
+                    "values": ["Spain access", e0 + 3, 2, e0 + 12, 2],
+                    "data_labels": {"value": True, "font": {"size": 8}}, "fill": {"color": ES}})
+    ch2.set_title({"name": "Ten nodes with most curtailment, November 2026 (GWh)", "name_font": {"size": 10}})
+    ch2.set_legend({"none": True}); ch2.set_size({"width": 640, "height": 300})
+    ch2.set_x_axis({"num_font": {"rotation": -45, "size": 8}})
+    ch2.set_y_axis({"num_format": "#,##0.0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+    sa.insert_chart(e0, 6, ch2)
+    sa.set_h_pagebreaks([e0 - 2])
 sa.freeze_panes(5, 0)
 page(sa)
 
