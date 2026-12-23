@@ -168,6 +168,11 @@ es.insert_chart(base, 4, c2)
 
 # series: Spain monthly net balance by border
 ser = facts.get("series", [])
+PARTIAL = "2026-12"
+def plabel(p):
+    return (p["period"] + " (to 15 Dec)") if p["period"] == PARTIAL else p["period"]
+def nchart(pts):
+    return len(pts) - (1 if pts and pts[-1]["period"] == PARTIAL else 0)
 if ser:
     pts = ser[0]["points"]
     s0 = base + 24
@@ -209,10 +214,13 @@ if len(ser) > 1:
         es.write(n0, 0, "Spain: net international exchange, 2026 (GWh, negative is net export)", f_section)
         es.write(n0 + 1, 0, "Month", f_h); es.write(n0 + 1, 1, "Net balance", f_h)
         for i, p in enumerate(nx["points"]):
-            es.write(n0 + 2 + i, 0, p["period"], f_txt); es.write_number(n0 + 2 + i, 1, p["v"], f_num)
+            es.write(n0 + 2 + i, 0, plabel(p), f_txt); es.write_number(n0 + 2 + i, 1, p["v"], f_num)
+        nnx = nchart(nx["points"])
+        if nnx < len(nx["points"]):
+            es.write(n0 + 3 + len(nx["points"]), 0, "December 2026 covers 1 to 15 only and is left out of the chart, so the bars are complete months.", f_small)
         c8 = wb.add_chart({"type": "column"})
-        c8.add_series({"name": "Net balance", "categories": ["Spain", n0 + 2, 0, n0 + 1 + len(nx["points"]), 0],
-                       "values": ["Spain", n0 + 2, 1, n0 + 1 + len(nx["points"]), 1], "fill": {"color": ES}})
+        c8.add_series({"name": "Net balance", "categories": ["Spain", n0 + 2, 0, n0 + 1 + nnx, 0],
+                       "values": ["Spain", n0 + 2, 1, n0 + 1 + nnx, 1], "fill": {"color": ES}})
         c8.set_title({"name": "Spain: net international exchange 2026, GWh", "name_font": {"size": 10}})
         c8.set_legend({"none": True}); c8.set_size({"width": 820, "height": 300})
         c8.set_y_axis({"num_format": "#,##0.##", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
@@ -224,13 +232,16 @@ if len(ser) > 1:
             for j, h in enumerate(["Month", "2026", "2025"]):
                 es.write(d0 + 1, j, h, f_h)
             for i, p in enumerate(dm["points"]):
-                es.write(d0 + 2 + i, 0, p["period"], f_txt)
+                es.write(d0 + 2 + i, 0, plabel(p), f_txt)
                 es.write_number(d0 + 2 + i, 1, p["d2026"], f_num)
                 es.write_number(d0 + 2 + i, 2, p["d2025"], f_num)
+            ndm = nchart(dm["points"])
+            if ndm < len(dm["points"]):
+                es.write(d0 + 3 + len(dm["points"]), 0, "The last row pairs the first fifteen days of December 2026 with a full December 2025, so it is not like for like; the chart stops at November.", f_small)
             c9 = wb.add_chart({"type": "column"})
             for j, (lab, col) in enumerate([("2026", ES2), ("2025", "#8A5A44")], start=1):
-                c9.add_series({"name": lab, "categories": ["Spain", d0 + 2, 0, d0 + 1 + len(dm["points"]), 0],
-                               "values": ["Spain", d0 + 2, j, d0 + 1 + len(dm["points"]), j], "fill": {"color": col}})
+                c9.add_series({"name": lab, "categories": ["Spain", d0 + 2, 0, d0 + 1 + ndm, 0],
+                               "values": ["Spain", d0 + 2, j, d0 + 1 + ndm, j], "fill": {"color": col}})
             c9.set_title({"name": "Spain: monthly demand, 2026 against 2025 (GWh)", "name_font": {"size": 10}})
             c9.set_size({"width": 820, "height": 300}); c9.set_legend({"position": "bottom"})
             c9.set_x_axis({"num_font": {"rotation": -90, "size": 7}})
