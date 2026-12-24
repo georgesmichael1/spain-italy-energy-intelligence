@@ -401,8 +401,8 @@ ext = [p for p in cap if p["area"].startswith("Estero")]
 if nat:
     c0 = rr + 3
     au.write(c0, 0, "Capacity market, delivery year 2028: what cleared and what it pays, by area", f_section)
-    au.merge_range(c0 + 1, 0, c0 + 1, 4, "Terna's results of 22 December 2026. MW-year is capacity available in probability, not nominal power. The premium is the one Terna prints for that area, in EUR per MW-year. The 2027 delivery year cleared at a single national premium of 47.000 for both existing and new capacity (Terna's 2027 rendiconto, in the store).", f_small)
-    au.set_row(c0 + 1, 30)
+    au.merge_range(c0 + 1, 0, c0 + 1, 4, "Terna's results of 22 December 2026. MW-year is capacity available in probability, not nominal power. The premium is the one Terna prints for that area, in EUR per MW-year. ARERA's caps for this delivery year are 86.000 for new capacity and 48.000 for existing, with 73.000 at the centre of the curve (ARERA 199/2024/R/eel as amended, art. 1), so the top rows in each table are the ceiling and not a coincidence. The 2027 delivery year cleared at a single national premium of 47.000 for both existing and new capacity (Terna's 2027 rendiconto, in the store). The price is quoted per MW-year and the contract runs for the delivery year awarded; a new unit may elect a fifteen-year contract where its expected investment cost reaches 215.000 EUR per MW (art. 2.1), and Terna's results do not say which awards did.", f_small)
+    au.set_row(c0 + 1, 52)
     chead = ["Area", "Existing MW-yr", "Existing EUR/MW-yr", "New authorised MW-yr", "New authorised EUR/MW-yr"]
     for c, hh in enumerate(chead): au.write(c0 + 2, c, hh, f_h)
     au.set_row(c0 + 2, 26)
