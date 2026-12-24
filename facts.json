@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-24T07:55+02:00",
-  "pass_no": 220,
+  "updated": "2026-12-24T09:55+02:00",
+  "pass_no": 221,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 818
+  "count": 823
  },
  "facts": [
   {
@@ -11457,6 +11457,76 @@
    "source_name": "ARERA, relazione 300/2026/I/eel sullo schema di decreto ministeriale recante criteri e modalità per l'accesso alla rete di trasmissione nazionale",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/300-2026-I-eel.pdf",
    "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-dm291-in-force",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "When the Italian grid-saturation decree takes effect",
+   "value": "the day after publication on the ministry's own site, mase.gov.it, with notice in the Gazzetta Ufficiale; signed 8 September 2026",
+   "unit": "date and rule",
+   "period": "decree 291 of 2026, article 10",
+   "note": "The ministry's own registered file, served from a mirror because no copy was found on mase.gov.it; the text is the signed decree, not a draft, and it cites ARERA's opinion 300/2026/EEL of 6 August 2026.",
+   "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
+   "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
+   "published": "2026-09-08",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-cadence",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "How often the Italian open season for connection capacity must run",
+   "value": "at least quarterly",
+   "unit": "rule",
+   "period": "decree 291 of 2026, article 6.2",
+   "note": "The decree's own words: open seasons take place with at least quarterly frequency, within the operating rules ARERA sets under article 10-bis, comma 1 of legislative decree 190/24. The ministry's own registered file, served from a mirror because no copy was found on mase.gov.it; the text is the signed decree, not a draft, and it cites ARERA's opinion 300/2026/EEL of 6 August 2026.",
+   "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
+   "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
+   "published": "2026-09-08",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-attestation",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "What the open season attestation is worth, and whether the offer can exceed the capacity",
+   "value": "the attestation of the connection solution selected in the open season is a valid basis for starting the authorisation applications under article 9, comma 9-undecies of decree-law 181/23; and the minimum technical solutions may be issued in excess of the microzonal maximum additional capacity or of the connection points available",
+   "unit": "rule",
+   "period": "decree 291 of 2026, articles 6.3 and 7.2",
+   "note": "The distinction the decree keeps is between the attestation of the solution and the reserve of network capacity, which is the definitive assignment and the only step that subtracts power from the microzonal maximum. The ministry's own registered file, served from a mirror because no copy was found on mase.gov.it; the text is the signed decree, not a draft, and it cites ARERA's opinion 300/2026/EEL of 6 August 2026.",
+   "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
+   "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
+   "published": "2026-09-08",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-microzone-timetable",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "The timetable the decree sets for drawing the Italian microzones",
+   "value": "within 30 days of entry into force Terna sends the ministry a proposed methodology; the ministry may ask for clarifications within 30 days of receiving it; after ministerial approval Terna publishes the microzones within 15 days; methodology, perimeters and number are then updated at least every two years",
+   "unit": "deadlines",
+   "period": "decree 291 of 2026, articles 3.2 and 3.3",
+   "note": "The decree states deadlines, not what has been done by them: whether each step has happened is a separate question and is carried as a register item. The ministry's own registered file, served from a mirror because no copy was found on mase.gov.it; the text is the signed decree, not a draft, and it cites ARERA's opinion 300/2026/EEL of 6 August 2026.",
+   "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
+   "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
+   "published": "2026-09-08",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-curtailment-decree",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "The curtailment basis for the capacity offered in the Italian open season, in the decree's own words",
+   "value": "to maximise the additional capacity made available, Terna takes into account also the possibility of dispatching reductions of renewable plant output to resolve transport constraints between microzones and between offer zones",
+   "unit": "rule",
+   "period": "decree 291 of 2026, article 5.2",
+   "note": "This is the article itself, where the earlier rows in the store carried ARERA's account of it. The ministry's own registered file, served from a mirror because no copy was found on mase.gov.it; the text is the signed decree, not a draft, and it cites ARERA's opinion 300/2026/EEL of 6 August 2026.",
+   "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
+   "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
+   "published": "2026-09-08",
    "checked": "2026-12-24"
   }
  ],
