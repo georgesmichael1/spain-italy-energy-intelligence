@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-24T09:55+02:00",
-  "pass_no": 221,
+  "updated": "2026-12-24T13:55+02:00",
+  "pass_no": 223,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 823
+  "count": 825
  },
  "facts": [
   {
@@ -11527,6 +11527,34 @@
    "source_name": "Ministero dell'Ambiente e della Sicurezza Energetica, decreto ministeriale 8 settembre 2026 n. 291, saturazione virtuale delle reti elettriche (file del Ministero, UDCM R.0000291.08-09-2026)",
    "source_url": "https://www.greenreport.it/images/news/pdf/MASE.UDCM_DECRETI_MINISTRO_R_.0000291.08-09-2026_DM_Saturazione.pdf",
    "published": "2026-09-08",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-mcd-demand-curve-per-area",
+   "country": "IT",
+   "theme": "market",
+   "metric": "How the Italian capacity demand curve is built, and why the premium differs by area",
+   "value": "for each geographic area Terna builds a capacity demand curve as a linear interpolation of four points A, B, C and D; at B, C and D the capacity required is the quantity needed in that area to meet a predefined Loss of Load Expectation set by the Ministry of Environment and Energy Security",
+   "unit": "method",
+   "period": "Disciplina, prima attuazione 25, article 22",
+   "note": "Article 22.1. Article 25.1 adds that for each main auction and each area the demand curve is the one Terna publishes. This is the parameter behind the zonal premiums of the 2028 auction: each area clears against its own adequacy curve, so the premium is an adequacy price for that area rather than a national price cut into zones.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilità di capacità produttiva di energia elettrica, fase di prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-mcd-demand-curve-points",
+   "country": "IT",
+   "theme": "market",
+   "metric": "The four points of the Italian capacity demand curve",
+   "value": "A: zero capacity, at the maximum premium payable to contracted capacity; B: the capacity giving a loss of load expectation of X hours, with the gap to the target at least a quantity set by the loss of one or more generation groups; C: the capacity target, at the adequacy standard of Y hours of loss of load, priced between the premiums of A and D; D: the capacity giving zero hours of loss of load, at a premium of zero",
+   "unit": "method",
+   "period": "Disciplina, prima attuazione 25, articles 22.2 to 22.5",
+   "note": "The shape is what matters: the mechanism pays nothing beyond the capacity that removes all expected unserved hours, and pays the cap only at zero contracted capacity. Both X and Y are set through the ministry's loss-of-load values, not by Terna.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilità di capacità produttiva di energia elettrica, fase di prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026",
    "checked": "2026-12-24"
   }
  ],
