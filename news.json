@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-23T19:50+02:00",
-  "pass_no": 213,
+  "updated": "2026-12-24T18:10+02:00",
+  "pass_no": 227,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 79,
+  "count": 80,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -888,6 +888,17 @@
    "source_name": "Terna, operator news, 23 December 2026",
    "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/transition-damas-portale-mercato-test-uat-update",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "n-2026-12-22-it-ferx-pc1-results",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "market",
+   "what": "GSE published the rankings of the first FER X Definitivo competitive procedures on 22 December. Solar PV: 3.413,8 MW admitted across 320 projects, the dearest award at 68,780 EUR/MWh after a 31,269% cut to offers, weighted average 61,386 EUR/MWh. Solar PV NZIA: 254,4 MW across 19 projects at 71,551 EUR/MWh at the margin, weighted average 71,418. Wind: 1.422,99 MW across 47 projects at 89,400 EUR/MWh at the margin, weighted average 84,799. The PV page also prints each zone's admitted capacity against a counterfactual without the locational coefficients: NORD +86,3 MW, SICI -51,8 MW, SUD -64,2 MW, total -29,7 MW on 3.413,8 MW.",
+   "our_reading": "The first Italian auction under the new regime did most of the work the coefficient table was meant to do, and the coefficients themselves barely mattered. Solar cleared 31,269% below the upper exercise price at the margin, so the competition set the price rather than the locational signal, and moving 29,7 MW out of Sicilia and Sud into Nord is under one per cent of what was awarded. Two things follow for the study. A solar project in Sicilia or Sud still won, and in volume, 965,0 and 864,6 MW, so a southern site is not shut out by the ranking. And the price a new plant can lock for twenty years is now a published number, 61,386 EUR/MWh weighted average, which is the Italian leg of any export case. Wind cleared above its 1.400,399 MW maximum and NZIA solar above its 252,412 MW maximum, so the quota followed demand rather than binding.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "checked": "2026-12-24"
   }
  ]
 }

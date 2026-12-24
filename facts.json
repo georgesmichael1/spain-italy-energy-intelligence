@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-24T13:55+02:00",
-  "pass_no": 223,
+  "updated": "2026-12-24T18:10+02:00",
+  "pass_no": 227,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 825
  },
@@ -11556,6 +11556,174 @@
    "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
    "published": "2026",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-published",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Date GSE published the first FER X Definitivo rankings",
+   "value": "2026-12-22",
+   "unit": "date",
+   "period": "PC 2026_01",
+   "note": "The riepilogo is dated 22 dic 2026. It sits on the FER X Definitivo section's own Graduatorie page, a separate page from the Transitorio section's graduatorie that the file had been reading; that page carries the three Transitorio rankings and no Definitivo one.",
+   "source_name": "GSE, FER X Definitivo, Graduatorie",
+   "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/graduatorie",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-pv-awarded",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV: capacity awarded",
+   "value": 3413.8,
+   "unit": "MW",
+   "period": "PC_FTV_2026_01, ranking of 22 December 2026",
+   "note": "GSE's own total row, printed as 3.413,8 MW, with 320 projects ammessi. The procedure's maximum quota on the demand curve was 3.500 MW and its objective 350 MW, so the curve paid out close to its maximum.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-pv-price-marginal",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV: award price of the marginal plant",
+   "value": 68.78,
+   "unit": "EUR/MWh",
+   "period": "PC_FTV_2026_01",
+   "note": "After a 31,269% reduction to offers at the margin. Each winner is paid its own bid, so this is the dearest award, not one clearing price for the procedure.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-pv-price-weighted",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV: weighted average award price",
+   "value": 61.386,
+   "unit": "EUR/MWh",
+   "period": "PC_FTV_2026_01",
+   "note": "GSE prints the weighted average reduction to offers as 38,658%. The hypothetical weighted average without the locational coefficients is 61,358 EUR/MWh in the same document.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-eol-awarded",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, wind: capacity awarded",
+   "value": 1422.99,
+   "unit": "MW",
+   "period": "PC_EOL_2026_01, ranking of 22 December 2026",
+   "note": "47 projects ammessi. The wind quota was 1.400,399 MW at both objective and maximum, so this procedure cleared past its maximum.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-eol-price-marginal",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, wind: award price of the marginal plant",
+   "value": 89.4,
+   "unit": "EUR/MWh",
+   "period": "PC_EOL_2026_01",
+   "note": "After a 10,663% reduction at the margin; weighted average reduction 15,261%.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-eol-price-weighted",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, wind: weighted average award price",
+   "value": 84.799,
+   "unit": "EUR/MWh",
+   "period": "PC_EOL_2026_01",
+   "note": "",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-awarded",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV NZIA: capacity awarded",
+   "value": 254.4,
+   "unit": "MW",
+   "period": "PC_FTVNZIA_2026_01, ranking of 22 December 2026",
+   "note": "19 projects ammessi. The NZIA solar maximum quota was 252,412 MW and its objective 150 MW, so this procedure also cleared above its maximum.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-price-marginal",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV NZIA: award price of the marginal plant",
+   "value": 71.551,
+   "unit": "EUR/MWh",
+   "period": "PC_FTVNZIA_2026_01",
+   "note": "After a 28,500% reduction. GSE prints a corrected offered price of 77,751 EUR/MWh beside it, the price before the NZIA correction.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-price-weighted",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV NZIA: weighted average award price",
+   "value": 71.418,
+   "unit": "EUR/MWh",
+   "period": "PC_FTVNZIA_2026_01",
+   "note": "",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-pv-coef-counterfactual",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV: capacity GSE says would have been admitted without the locational coefficients",
+   "value": "3.443,5 MW, against 3.413,8 MW awarded",
+   "unit": "MW, GSE counterfactual",
+   "period": "PC_FTV_2026_01",
+   "note": "GSE's own column, not ours: NORD +86,3 MW, SICI -51,8 MW, SUD -64,2 MW, every other zone 0,0, total -29,7 MW. The same page prints the hypothetical weighted average award price without the coefficients as 61,358 EUR/MWh against the 61,386 paid.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-coef-counterfactual",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X first procedure, solar PV NZIA: capacity GSE says would have been admitted without the locational coefficients",
+   "value": "226,4 MW, against 254,4 MW awarded",
+   "unit": "MW, GSE counterfactual",
+   "period": "PC_FTVNZIA_2026_01",
+   "note": "GSE's own column: NORD +18,5 MW, CSUD +9,5 MW, the rest 0,0, total +28,0 MW, so in the NZIA procedure the coefficients moved capacity into the north rather than out of the south. Hypothetical weighted average award price 71,026 against 71,418 EUR/MWh.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-24"
   }
  ],
  "series": [
@@ -20153,6 +20321,112 @@
      "rtd_gwh": 5.0,
      "pct_rtd": 2,
      "doc": 4541
+    }
+   ]
+  },
+  {
+   "id": "it-ferx-pc1-ftv-awarded-zonal",
+   "title": "FER X first procedure, solar PV: capacity admitted by market zone, with GSE's own counterfactual without the locational coefficients",
+   "unit": "MW",
+   "note": "Both columns are GSE's. Potenza ammessa is what the ranking admitted in each zone; the second column is what the same ranking would have admitted had the locational coefficients not applied, and the delta is GSE's own subtraction, kept as printed rather than recomputed here. Zone codes are the market zones as GSE prints them.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "checked": "2026-12-24",
+   "points": [
+    {
+     "zone": "CALA",
+     "awarded_mw": 37.1,
+     "without_czm_mw": 37.1,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "CNOR",
+     "awarded_mw": 272.6,
+     "without_czm_mw": 272.6,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "CSUD",
+     "awarded_mw": 439.3,
+     "without_czm_mw": 439.3,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "NORD",
+     "awarded_mw": 816.5,
+     "without_czm_mw": 730.2,
+     "delta_mw": 86.3
+    },
+    {
+     "zone": "SARD",
+     "awarded_mw": 18.7,
+     "without_czm_mw": 18.7,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "SICI",
+     "awarded_mw": 965.0,
+     "without_czm_mw": 1016.8,
+     "delta_mw": -51.8
+    },
+    {
+     "zone": "SUD",
+     "awarded_mw": 864.6,
+     "without_czm_mw": 928.8,
+     "delta_mw": -64.2
+    },
+    {
+     "zone": "TOTALE",
+     "awarded_mw": 3413.8,
+     "without_czm_mw": 3443.5,
+     "delta_mw": -29.7
+    }
+   ]
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-awarded-zonal",
+   "title": "FER X first procedure, solar PV NZIA: capacity admitted by market zone, with GSE's own counterfactual without the locational coefficients",
+   "unit": "MW",
+   "note": "GSE's two columns and its own delta, as printed. Five zones only: Calabria and Sardegna took nothing in this procedure.",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "checked": "2026-12-24",
+   "points": [
+    {
+     "zone": "CNOR",
+     "awarded_mw": 3.7,
+     "without_czm_mw": 3.7,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "CSUD",
+     "awarded_mw": 27.2,
+     "without_czm_mw": 17.7,
+     "delta_mw": 9.5
+    },
+    {
+     "zone": "NORD",
+     "awarded_mw": 32.5,
+     "without_czm_mw": 14.0,
+     "delta_mw": 18.5
+    },
+    {
+     "zone": "SICI",
+     "awarded_mw": 153.1,
+     "without_czm_mw": 153.1,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "SUD",
+     "awarded_mw": 38.0,
+     "without_czm_mw": 38.0,
+     "delta_mw": 0.0
+    },
+    {
+     "zone": "TOTALE",
+     "awarded_mw": 254.4,
+     "without_czm_mw": 226.4,
+     "delta_mw": 28.0
     }
    ]
   }
