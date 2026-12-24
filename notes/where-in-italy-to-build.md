@@ -34,11 +34,11 @@ The connection queue is concentrated exactly where the scheme pays most: at 30 N
 
 ## What the first FER X ranking awarded, zone by zone
 
-The ranking GSE published on 22 December 2026 turns the coefficient question from a reading of the decree into a measured result. Solar PV awarded 3.413,8 MW across 320 projects: Sicilia 965,0 MW, Sud 864,6, Nord 816,5, Centro Sud 439,3, Centro Nord 272,6, Calabria 37,1, Sardegna 18,7. The NZIA solar procedure awarded 254,4 MW, of which Sicilia 153,1 and the rest in four other zones (GSE, riepilogo risultati, 22 dicembre 2026).
+The ranking GSE published on 22 December 2026 turns the coefficient question from a reading of the decree into a measured result. Solar PV awarded 3,413.8 MW across 320 projects: Sicilia 965.0 MW, Sud 864.6, Nord 816.5, Centro Sud 439.3, Centro Nord 272.6, Calabria 37.1, Sardegna 18.7. The NZIA solar procedure awarded 254.4 MW, of which Sicilia 153.1 and the rest in four other zones (GSE, riepilogo risultati, 22 dicembre 2026).
 
-The same page prints what the ranking would have awarded without the locational coefficients, which is the counterfactual a siting decision actually needs: Nord +86,3 MW, Sicilia -51,8, Sud -64,2, every other zone unchanged, a net 29,7 MW moved out of the two southern zones and into the north. The weighted average award price moves with it by 0,028 EUR/MWh, from 61,358 to 61,386.
+The same page prints what the ranking would have awarded without the locational coefficients, which is the counterfactual a siting decision actually needs: Nord +86.3 MW, Sicilia -51.8, Sud -64.2, every other zone unchanged, a net 29.7 MW moved out of the two southern zones and into the north. GSE prints the hypothetical weighted average award price without the coefficients as 61.358 EUR/MWh beside the 61.386 actually paid; the two are kept side by side rather than subtracted here.
 
-Our reading: the south won the auction on volume and lost almost nothing to the coefficient, which is a weaker version of what this note said before the ranking existed. What the ranking does not change is the queue: PUGLIA 02 and SICILIA 01 are still where the requests are, and 965,0 MW awarded in Sicilia has to connect through the same wires as the 19,397.27 MW of requests still to be authorised there. So the tension this note describes is intact, and the coefficient is a smaller part of it than the file assumed.
+Our reading: the south won the auction on volume and lost almost nothing to the coefficient, which is a weaker version of what this note said before the ranking existed. What the ranking does not change is the queue: PUGLIA 02 and SICILIA 01 are still where the requests are, and 965.0 MW awarded in Sicilia has to connect through the same wires as the 19,397.27 MW of requests still to be authorised there. So the tension this note describes is intact, and the coefficient is a smaller part of it than the file assumed.
 
 ## What this means, in our reading
 

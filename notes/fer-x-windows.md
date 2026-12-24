@@ -76,26 +76,26 @@ GSE published the rankings of the three first procedures on 22 December 2026, in
 
 | Procedure | Capacity awarded | Projects admitted | Dearest award | Reduction at the margin | Weighted average award | Weighted average reduction |
 | --- | --- | --- | --- | --- | --- | --- |
-| Solar PV, PC_FTV_2026_01 | 3.413,8 MW | 320 | 68,780 EUR/MWh | 31,269% | 61,386 EUR/MWh | 38,658% |
-| Solar PV NZIA, PC_FTVNZIA_2026_01 | 254,4 MW | 19 | 71,551 EUR/MWh | 28,500% | 71,418 EUR/MWh | 28,633% |
-| Wind, PC_EOL_2026_01 | 1.422,99 MW | 47 | 89,400 EUR/MWh | 10,663% | 84,799 EUR/MWh | 15,261% |
+| Solar PV, PC_FTV_2026_01 | 3,413.8 MW | 320 | 68.780 EUR/MWh | 31.269% | 61.386 EUR/MWh | 38.658% |
+| Solar PV NZIA, PC_FTVNZIA_2026_01 | 254.4 MW | 19 | 71.551 EUR/MWh | 28.500% | 71.418 EUR/MWh | 28.633% |
+| Wind, PC_EOL_2026_01 | 1,422.99 MW | 47 | 89.400 EUR/MWh | 10.663% | 84.799 EUR/MWh | 15.261% |
 
-Three things in that table answer questions this file had left open. The price a new solar plant can lock for twenty years is now a published number, 61,386 EUR/MWh weighted average, against an upper exercise price of 100,071 EUR/MWh for the procedure. The competition was real: offers were cut by more than a third on average in the solar procedure, and by 31,269% even at the margin. And two of the three procedures cleared above their maximum quota, wind at 1.422,99 MW against a 1.400,399 MW maximum and NZIA solar at 254,4 MW against 252,412 MW, which is the quota following demand rather than binding.
+Three things in that table answer questions this file had left open. The price a new solar plant can lock for twenty years is now a published number, 61.386 EUR/MWh weighted average, against an upper exercise price of 100.071 EUR/MWh for the procedure. The competition was real: offers were cut by more than a third on average in the solar procedure, and by 31.269% even at the margin. And two of the three procedures cleared above their maximum quota, wind at 1,422.99 MW against a 1,400.399 MW maximum and NZIA solar at 254.4 MW against 252.412 MW, which is the quota following demand rather than binding.
 
 The zonal page is the part that matters for a siting decision. GSE prints each zone's admitted capacity beside a counterfactual of what the same ranking would have admitted without the locational coefficients.
 
 | Market zone | Solar PV awarded | Without the coefficients | Delta | Solar PV NZIA awarded | Without the coefficients | Delta |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nord | 816,5 MW | 730,2 MW | +86,3 | 32,5 MW | 14,0 MW | +18,5 |
-| Centro Nord | 272,6 MW | 272,6 MW | 0,0 | 3,7 MW | 3,7 MW | 0,0 |
-| Centro Sud | 439,3 MW | 439,3 MW | 0,0 | 27,2 MW | 17,7 MW | +9,5 |
-| Sud | 864,6 MW | 928,8 MW | -64,2 | 38,0 MW | 38,0 MW | 0,0 |
-| Sicilia | 965,0 MW | 1.016,8 MW | -51,8 | 153,1 MW | 153,1 MW | 0,0 |
-| Calabria | 37,1 MW | 37,1 MW | 0,0 | none | none | 0,0 |
-| Sardegna | 18,7 MW | 18,7 MW | 0,0 | none | none | 0,0 |
-| Total | 3.413,8 MW | 3.443,5 MW | -29,7 | 254,4 MW | 226,4 MW | +28,0 |
+| Nord | 816.5 MW | 730.2 MW | +86.3 | 32.5 MW | 14.0 MW | +18.5 |
+| Centro Nord | 272.6 MW | 272.6 MW | 0.0 | 3.7 MW | 3.7 MW | 0.0 |
+| Centro Sud | 439.3 MW | 439.3 MW | 0.0 | 27.2 MW | 17.7 MW | +9.5 |
+| Sud | 864.6 MW | 928.8 MW | -64.2 | 38.0 MW | 38.0 MW | 0.0 |
+| Sicilia | 965.0 MW | 1,016.8 MW | -51.8 | 153.1 MW | 153.1 MW | 0.0 |
+| Calabria | 37.1 MW | 37.1 MW | 0.0 | none | none | 0.0 |
+| Sardegna | 18.7 MW | 18.7 MW | 0.0 | none | none | 0.0 |
+| Total | 3,413.8 MW | 3,443.5 MW | -29.7 | 254.4 MW | 226.4 MW | +28.0 |
 
-Our reading: the coefficients moved less than one per cent of the solar capacity awarded, and in the NZIA procedure they moved capacity the other way, into the north. Sicilia still took 965,0 MW and Sud 864,6 MW, so a southern project was not shut out by the ranking; what the coefficients did was shift 29,7 MW at the margin. The hypothetical weighted average price GSE prints beside the real one makes the same point from the other side: 61,358 EUR/MWh without the coefficients against 61,386 with them. For a 30-100 MW ticket the conclusion of the section above stands but its weight changes: the coefficient is still the one part of the auction readable in advance, and it is now clear that on this occasion it decided very little, because the competition did the work instead. Sardegna is the exception worth watching: 18,7 MW awarded in the ordinary procedure and nothing in the NZIA one, in the zone that carries the highest coefficient in the table.
+Our reading: the coefficients moved less than one per cent of the solar capacity awarded, and in the NZIA procedure they moved capacity the other way, into the north. Sicilia still took 965.0 MW and Sud 864.6 MW, so a southern project was not shut out by the ranking; what the coefficients did was shift 29.7 MW at the margin. The hypothetical weighted average price GSE prints beside the real one makes the same point from the other side: 61.358 EUR/MWh without the coefficients against 61.386 with them. For a 30-100 MW ticket the conclusion of the section above stands but its weight changes: the coefficient is still the one part of the auction readable in advance, and it is now clear that on this occasion it decided very little, because the competition did the work instead. Sardegna is the exception worth watching: 18.7 MW awarded in the ordinary procedure and nothing in the NZIA one, in the zone that carries the highest coefficient in the table.
 
 Source for the whole section: GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026, dated 22 dicembre 2026, at https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf, reached from GSE's FER X Definitivo Graduatorie page on 24 December 2026.
 
