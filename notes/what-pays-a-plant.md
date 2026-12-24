@@ -57,6 +57,9 @@ If it goes on the page, it should say four things, in this order, and nothing el
 
 The chart, if there is one, is the new-capacity premium by area: eight bars, two at 86.000, two at 48.000, four at 35.000.
 
+One mechanical obstacle stands in front of any new panel, and whoever adds this one will meet it. The dashboard carries its own embedded snapshot of the facts, and its source lines read from that snapshot rather than from the store, so a figure added to the page without refreshing the snapshot cannot cite the store's source URL. That is why the curtailment headline of 24 December carries the publisher's name in its sub-label instead of a source link, and it is why the Italian capacity panel cannot simply appear: it needs either a refreshed snapshot, which is a bigger change than a correction, or figures that are already in the embedded set. The page states the date of the snapshot it embedded, which is the honest thing to do, and the study's owner has not asked for the panel.
+
+
 ## What would change this
 
 - The FER X photovoltaic ranking, once published: if the awarded prices come in at the bottom of the band, the Italian contract is worth less than the structure suggests.
