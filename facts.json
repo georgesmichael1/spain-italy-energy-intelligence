@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-24T02:10+02:00",
-  "pass_no": 217,
+  "updated": "2026-12-24T03:50+02:00",
+  "pass_no": 218,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 811
+  "count": 813
  },
  "facts": [
   {
@@ -11360,6 +11360,34 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/24/263-2026-R-eel_testo_integrato_199-24.pdf",
    "published": "2026",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "es-erni-2026-01",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment of renewables by day-ahead technical restrictions, January 2026, peninsular system",
+   "value": "108,7 GWh on the transport network, 85 per cent of the month, and 19,6 GWh on the distribution network, 15 per cent",
+   "unit": "GWh and per cent",
+   "period": "January 2026",
+   "note": "Corrects a label the file carried from an earlier pass, which described these two figures as real-time and day-ahead. Both are day-ahead security technical restrictions, split by network: RTT transport, RTD distribution, as the document's own legend states. ESIOS document 3848.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas de seguridad del diario (D-1), publicación mensual por nudo",
+   "source_url": "https://api.esios.ree.es/documents/3848/download?locale=es",
+   "published": "2026-02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "es-erni-2026-07",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Curtailment of renewables by day-ahead technical restrictions, July 2026, peninsular system",
+   "value": "1.276,9 GWh on the transport network, 92 per cent of the month, and 111,8 GWh on the distribution network, 8 per cent",
+   "unit": "GWh and per cent",
+   "period": "July 2026",
+   "note": "The largest of the eleven months published for 2026 in both components, read from the month's own document. ESIOS document 4278.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas de seguridad del diario (D-1), publicación mensual por nudo",
+   "source_url": "https://api.esios.ree.es/documents/4278/download?locale=es",
+   "published": "2026-08",
+   "checked": "2026-12-24"
   }
  ],
  "series": [
@@ -19858,6 +19886,105 @@
      "erni_gwh": 2.81,
      "pct_node": 3.83,
      "pct_peninsular": 0.02
+    }
+   ]
+  },
+  {
+   "id": "es-erni-peninsular-monthly",
+   "title": "Spain: curtailment of renewables, peninsular system, by month, 2026",
+   "unit": "GWh and per cent of the month's ERNI",
+   "note": "Every month ESIOS has published for 2026, from its own monthly nodal publication. RTT is the transport network and RTD the distribution network, both under day-ahead security technical restrictions; the two are printed as a split and are not added here. Each figure is the one printed in that month's chart, with the document id recorded so the source is one click away. Read from the eleven documents on 24 December 2026.",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas de seguridad del diario (D-1), publicación mensual por nudo",
+   "source_url": "https://www.esios.ree.es/es/documentacion",
+   "checked": "2026-12-24",
+   "points": [
+    {
+     "month": "2026-01",
+     "rtt_gwh": 108.7,
+     "pct_rtt": 85,
+     "rtd_gwh": 19.6,
+     "pct_rtd": 15,
+     "doc": 3848
+    },
+    {
+     "month": "2026-02",
+     "rtt_gwh": 64.2,
+     "pct_rtt": 81,
+     "rtd_gwh": 14.6,
+     "pct_rtd": 19,
+     "doc": 3914
+    },
+    {
+     "month": "2026-03",
+     "rtt_gwh": 103.6,
+     "pct_rtt": 74,
+     "rtd_gwh": 36.2,
+     "pct_rtd": 26,
+     "doc": 4013
+    },
+    {
+     "month": "2026-04",
+     "rtt_gwh": 197.4,
+     "pct_rtt": 77,
+     "rtd_gwh": 60.2,
+     "pct_rtd": 23,
+     "doc": 4080
+    },
+    {
+     "month": "2026-05",
+     "rtt_gwh": 606.5,
+     "pct_rtt": 90,
+     "rtd_gwh": 68.3,
+     "pct_rtd": 10,
+     "doc": 4211
+    },
+    {
+     "month": "2026-06",
+     "rtt_gwh": 1033.0,
+     "pct_rtt": 93,
+     "rtd_gwh": 78.6,
+     "pct_rtd": 7,
+     "doc": 4245
+    },
+    {
+     "month": "2026-07",
+     "rtt_gwh": 1276.9,
+     "pct_rtt": 92,
+     "rtd_gwh": 111.8,
+     "pct_rtd": 8,
+     "doc": 4278
+    },
+    {
+     "month": "2026-08",
+     "rtt_gwh": 767.2,
+     "pct_rtt": 95,
+     "rtd_gwh": 43.7,
+     "pct_rtd": 5,
+     "doc": 4314
+    },
+    {
+     "month": "2026-09",
+     "rtt_gwh": 966.3,
+     "pct_rtt": 98,
+     "rtd_gwh": 20.9,
+     "pct_rtd": 2,
+     "doc": 4347
+    },
+    {
+     "month": "2026-10",
+     "rtt_gwh": 569.4,
+     "pct_rtt": 98,
+     "rtd_gwh": 8.7,
+     "pct_rtd": 2,
+     "doc": 4478
+    },
+    {
+     "month": "2026-11",
+     "rtt_gwh": 213.6,
+     "pct_rtt": 98,
+     "rtd_gwh": 5.0,
+     "pct_rtd": 2,
+     "doc": 4541
     }
    ]
   }
