@@ -162,7 +162,7 @@ pages.overview=()=>{
   const k=[
     ['Spain 2025 net export',fmt(13004)+' GWh', '26,206 GWh out, 13,202 GWh in','es'],
     ['Italy 2025 imports',fmt(51798)+' GWh','exports 4,909 GWh','it'],
-    ['Spain curtailment H1 2026','2.5 TWh','3x H1 2025','es'],
+    ['Spain curtailment, July 2026','1,276.9 GWh','Red Eléctrica, transport network, day-ahead','es'],
     ['MACSE 2nd auction','11,382 EUR/MWh-yr','16 GWh awarded, reserve 27,000','it'],['Italy microzone requests','449.25 GW','Sicily alone 87.75 GW','it'],['Italy renewables installed','89.7 GW','49.2 GW solar, 20.2 GWh storage','it']
   ];
   const rows=[
@@ -204,7 +204,7 @@ pages.overview=()=>{
       ${srcLine(['es-queue-2026-10','it-queue-2026-09'])}</div>
     <div class="card"><h3>What decides the answer</h3>
       <ul class="list">
-        <li>Spain exports every month and curtails 2.5 TWh in half a year: the valve, not the resource, is the limit.</li>
+        <li>Spain exports every month and curtailed 1,276.9 GWh on its transport network in July 2026 alone, the largest month of the year on Red Eléctrica's own monthly figures: the valve, not the resource, is the limit.</li>
         <li>Italy imported 51,798 GWh in 2025 and sold 4,909 GWh, and its new link points to Tunisia, not to a buyer for Italian power.</li>
         <li>Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy.</li>
       </ul>
@@ -223,7 +223,7 @@ pages.answers=()=>`
       ${srcLine(['es-net-2025','es-balance-by-neighbour-2025','it-imports-2025','it-sep2026-import-mix','it-ntc2026-import-north-total','it-ntc2026-export-north-total','it-malta-link-capacity','it-malta-ic2-capacity'])}</div>
     <div class="card"><h3>2. Build there and export elsewhere?</h3>
       <p>The export route is a cable, and both countries' cables are small next to their fleets.</p>
-      <p><span class="pill es">Spain</span> 2,800 MW to France today, 5,000 MW in 2028 with the Bay of Biscay link. 1,400 MW to Morocco, third link at study stage for around 2030. Curtailment 2.5 TWh in H1 2026.</p>
+      <p><span class="pill es">Spain</span> 2,800 MW to France today, 5,000 MW in 2028 with the Bay of Biscay link. 1,400 MW to Morocco, third link at study stage for around 2030. Curtailment 1,276.9 GWh in July 2026 on the transport network alone, against 108.7 GWh in January, from Red Eléctrica's monthly ERNI documents. The 2.5 TWh often quoted for the first half of 2026 is the trade press's figure and measures more than the day-ahead technical restrictions the publisher reports month by month, so the two are not the same thing.</p>
       <p><span class="pill it">Italy</span> ELMED to Tunisia, 600 MW both ways, 2028-2030, under construction. It imports Tunisian power as much as it exports Italian power.</p>
       <p><span class="pill es">Spain</span> The state's own money points the same way. In the approved Horizonte 2030 plan, 2,010 M€ of the 17,143 M€ total goes to interconnections with France, Portugal, Andorra and Morocco, against 15,133 M€ for the national network. The export valve is a small line item next to domestic reinforcement, as published.</p>
       <p><span class="pill es">Spain</span> What the valve earns, in the operator's own numbers: the annual capacity auctions for 2027 leave the Spanish system 92.9 M€, up 11% on the year, of which 87.3 M€ is Spain's half of the 174.7 M€ raised with France, and the Portuguese auction reached a record 11.2 M€ after the new Fontefria-Ponte de Lima line. Against a wholesale market measured in tens of billions, that is the size of the export business.</p>
