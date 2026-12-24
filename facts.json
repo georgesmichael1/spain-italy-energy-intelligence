@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-23T23:55+02:00",
-  "pass_no": 215,
+  "updated": "2026-12-24T02:10+02:00",
+  "pass_no": 217,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 808
+  "count": 811
  },
  "facts": [
   {
@@ -11318,6 +11318,48 @@
    "source_url": "https://api.esios.ree.es/documents/4543/download?locale=es",
    "published": "2026-12",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "it-mcd-min-investment",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Minimum investment needed to elect the fifteen-year capacity contract",
+   "value": "215.000 EUR per MW, per production unit",
+   "unit": "EUR per MW",
+   "period": "in force for the capacity market, article 2.1",
+   "note": "ARERA's own figure, article 2.1 of the consolidated deliberation: the minimum investment amount under article 12.1(c) of ARG/elt 98/11. The Disciplina defines it as the minimum, set by the Authority, of investment costs in EUR per MW that a single production unit must incur to be able to request the fifteen-year contract.",
+   "source_name": "ARERA, deliberazione 199/2024/R/eel come integrata e modificata dalle deliberazioni 441/2024/R/eel e 263/2026/R/eel, testo coordinato",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/24/263-2026-R-eel_testo_integrato_199-24.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-mcd-15y-option",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Who can elect a fifteen-year capacity contract, and when",
+   "value": "new production units, and the new-capacity share of repowering units, may state at bid the wish to sign a fifteen-year contract for the new capacity selected in the main or adjustment auction, together with their expected investment costs; the option is not available where investment costs are below the minimum investment threshold, and acceptance of those offers is limited by the purchase offers Terna presents for that quantity",
+   "unit": "rule",
+   "period": "Disciplina, prima attuazione 25 (post DCO)",
+   "note": "Article 8, point X of the bid data, and article 33.13 on the acceptance limit. The default contract is for the delivery year awarded. A participant holding a fifteen-year contract has its capacity counted for the later delivery years the contract covers (articles 18.3 and 19.3).",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilità di capacità produttiva di energia elettrica, fase di prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-mcd-2028-caps",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Maximum capacity premiums set by ARERA for the 2028 delivery year",
+   "value": "new capacity 86.000 EUR/MW-year; existing capacity 48.000 EUR/MW-year; premium at the central point of each curve 73.000 EUR/MW-year",
+   "unit": "EUR per MW per year",
+   "period": "2028 delivery year",
+   "note": "Article 1 of the consolidated deliberation. These are the caps the 22 December auction cleared against, which is why new capacity in the Nord and Centro Nord settled at 86.000 and existing capacity in four areas at 48.000: both are the ceiling, not a coincidence.",
+   "source_name": "ARERA, deliberazione 199/2024/R/eel come integrata e modificata dalle deliberazioni 441/2024/R/eel e 263/2026/R/eel, testo coordinato",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/24/263-2026-R-eel_testo_integrato_199-24.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
   }
  ],
  "series": [
