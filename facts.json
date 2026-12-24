@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-24T05:50+02:00",
-  "pass_no": 219,
+  "updated": "2026-12-24T07:55+02:00",
+  "pass_no": 220,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 814
+  "count": 818
  },
  "facts": [
   {
@@ -11400,6 +11400,62 @@
    "note": "Article 1 of the consolidated deliberation, all four years in each of its three tables. Read against Terna's results, the 2027 auction cleared at 47.000 for new capacity, which is the existing-capacity cap and well below the 86.000 cap new capacity was allowed; the 2028 auction cleared at 86.000 for new capacity in the Nord and Centro Nord, which is the cap itself.",
    "source_name": "ARERA, deliberazione 199/2024/R/eel come integrata e modificata dalle deliberazioni 441/2024/R/eel e 263/2026/R/eel, testo coordinato",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/24/263-2026-R-eel_testo_integrato_199-24.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-definition",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "What the open season is, in the access regime for the Italian transmission network",
+   "value": "the transparent and non-discriminatory procedure under article 10-bis of legislative decree 190/24 through which an applicant chooses, for each connection request, one minimum technical solution among those forming the offer; at the end Terna issues the attestation, and the reserve of network capacity is the communication that constitutes the definitive assignment of injection power and connection point, subtracting it from the microzonal maximum additional capacity and from the offer",
+   "unit": "definition",
+   "period": "regime described by ARERA in its opinion on the MASE draft decree",
+   "note": "ARERA's own account of the draft decree's article 2 definitions. A microzone is a portion of the transmission network inside a market zone; a section is a portion of a substation made of one or more bays at the same voltage.",
+   "source_name": "ARERA, relazione 300/2026/I/eel sullo schema di decreto ministeriale recante criteri e modalità per l'accesso alla rete di trasmissione nazionale",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/300-2026-I-eel.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-publication",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "What Terna must publish before the open season opens, and how far ahead",
+   "value": "at least thirty days before the open season opens: the maximum additional microzonal capacity and the offer, showing for each connection point the capacity available, even partially, without further network works and the capacity available only after new works, with each work's project, authorisation and construction status",
+   "unit": "rule",
+   "period": "draft decree, article 5, as described by ARERA",
+   "note": "ARERA's account of article 5 of the MASE draft decree. The same article requires Terna to publish the connection requests by applicant, plant type and power, and to make the location of every connection point and its infrastructure available on the TE.R.R.A. portal.",
+   "source_name": "ARERA, relazione 300/2026/I/eel sullo schema di decreto ministeriale recante criteri e modalità per l'accesso alla rete di trasmissione nazionale",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/300-2026-I-eel.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-open-season-curtailment-basis",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "What Terna may count on when sizing the capacity offered in the open season",
+   "value": "dispatching reductions of renewable production, to resolve constraints between microzones and between market zones, so as to maximise the additional capacity made available",
+   "unit": "rule",
+   "period": "draft decree, article 5, as described by ARERA",
+   "note": "ARERA's account of the same article. It is the Italian counterpart of the Spanish practice of curtailing output at the node: the capacity an entrant is offered can rest on the assumption that existing renewables will be cut.",
+   "source_name": "ARERA, relazione 300/2026/I/eel sullo schema di decreto ministeriale recante criteri e modalità per l'accesso alla rete di trasmissione nazionale",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/300-2026-I-eel.pdf",
+   "published": "2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "it-microzone-update",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "How often Terna must redraw the Italian microzones",
+   "value": "at least every two years, for both the perimeters and the number of microzones",
+   "unit": "rule",
+   "period": "draft decree, article 3, as described by ARERA",
+   "note": "ARERA's account of article 3, which also requires Terna to take account of the recovery-plan and energy-and-climate-plan objectives and of the general aim of maximising available capacity.",
+   "source_name": "ARERA, relazione 300/2026/I/eel sullo schema di decreto ministeriale recante criteri e modalità per l'accesso alla rete di trasmissione nazionale",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/300-2026-I-eel.pdf",
    "published": "2026",
    "checked": "2026-12-24"
   }
