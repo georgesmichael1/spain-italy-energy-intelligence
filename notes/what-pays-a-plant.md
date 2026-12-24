@@ -40,6 +40,23 @@ Spain's advantage is the mirror image: no auction to win, and access that is com
 
 Our reading, stated as ours: for an early-to-mid development IPP, the Italian route is worth the lower probability of award because the award is what makes the asset bankable; the Spanish route is worth taking only as a hybrid behind access already held, where the contract market pays nearly half again and the capacity market may add a third line once its parameters exist. Standalone Spanish solar is a merchant bet on a price the market has already marked down.
 
+
+## The Italian capacity panel, drafted and held
+
+Written 24 December 2026 at main's request, to be ready if the public dashboard ever carries this. It is held rather than published: adding a panel changes what a public page says, and the study's owner has not asked for it.
+
+If it goes on the page, it should say four things, in this order, and nothing else.
+
+**The premium is zonal, and it is an adequacy price.** Terna's 2028 auction cleared at 86.000 EUR per MW a year for new capacity in the Nord and Centro Nord, 48.000 in Sicilia and Sardegna Sud and 35.000 in Calabria, Centro Sud, Sud and Sardegna Nord; existing capacity at 35.000 to 48.000. Each area clears against its own demand curve, built from the loss of load expectation the ministry sets for that area (Disciplina, prima attuazione 25, arts. 22 and 25), inside national caps of 86.000 for new and 48.000 for existing (ARERA, 199/2024/R/eel as amended, art. 1). So the eight numbers are eight adequacy prices, not one national price divided up.
+
+**The comparison that gives them meaning.** The 2027 delivery year cleared at 47.000 for new capacity, which is the existing-capacity cap and well below what new capacity could have been paid; 2028 reached the cap in two areas. The mechanism moved from slack to tight in the north in one auction.
+
+**The term, stated carefully.** The price is per MW-year and the contract runs for the delivery year awarded. New production units, and the new-capacity share of repowering units, may elect a fifteen-year contract where expected investment costs reach 215.000 EUR per MW per production unit. Terna does not disclose which winning awards elected it, so a reader should not read a fifteen-year contract into the results.
+
+**What it is not.** It is not a siting answer. The premium and the FER X locational coefficient pay opposite ends of the country, and access and contract eligibility decide what a project can actually collect.
+
+The chart, if there is one, is the new-capacity premium by area: eight bars, two at 86.000, two at 48.000, four at 35.000.
+
 ## What would change this
 
 - The FER X photovoltaic ranking, once published: if the awarded prices come in at the bottom of the band, the Italian contract is worth less than the structure suggests.
