@@ -64,9 +64,17 @@ That is a real bend in the first route, and it is worth stating plainly rather t
 
 None of this changes the order of the three routes. It changes what the first one costs to get right.
 
+## The first FER X ranking is out, and it prices the Italian leg
+
+GSE published the first FER X Definitivo rankings on 22 December 2026, five days after the procedure closed. Solar PV: 3.413,8 MW awarded across 320 projects, the dearest award at 68,780 EUR/MWh after a 31,269% cut to offers, weighted average 61,386 EUR/MWh. Solar PV NZIA: 254,4 MW at 71,551 at the margin, weighted average 71,418. Wind: 1.422,99 MW at 89,400 at the margin, weighted average 84,799 (GSE, riepilogo risultati, 22 dicembre 2026).
+
+What that does to the first route is give it a number where the file had a range. An Italian solar plant that wins a FER X contract locks 61,386 EUR/MWh weighted average for twenty years, two-way against its zonal price. That is the contract leg of the hybrid case, and it is now a published price rather than a quota reading. The same document also settles the siting question in a way the coefficient table could not: Sicilia took 965,0 MW and Sud 864,6 MW of the 3.413,8 MW awarded, and GSE's own counterfactual says the locational coefficients moved only 29,7 MW out of those two zones and into the north. The coefficient is real but small; the competition, not the coefficient, set the price.
+
+Our reading: this strengthens rather than bends the ranking. The Italian leg of the hybrid case is now priced, and the south still wins the volume. What stays unresolved is the other half of the same project: the capacity premium pays the north, and the queue is in the south, so the two revenue lines still point to different zones. The ranking does not settle that; it makes the energy half of the arithmetic explicit.
+
 ## What would change that ranking
 
-- The Spanish capacity resolution, when it appears: the coefficients and the floor decide whether a Spanish hybrid gets a second revenue line at all. The first FER X procedure closed on 17 December 2026 at 12:00 and its ranking is due within ten working days; that ranking will say what Italian solar actually cleared at, rather than what the band allowed.
+- The Spanish capacity resolution, when it appears: the coefficients and the floor decide whether a Spanish hybrid gets a second revenue line at all. The Italian half of that comparison is now closed: the first FER X ranking was published on 22 December 2026 and priced solar at 61,386 EUR/MWh weighted average, as the section above sets out.
 - The 2028 Bay of Biscay link, if it slips again, removes any Spanish export case for the rest of the decade.
 - Italian open seasons under the microzone regime, which DM 291 of 8 September 2026 puts on at least a quarterly cadence, are where an Italian position is actually won or lost, and the first publication of microzonal capacity and the offer is the document that decides whether the congested south has anything to offer.
 
