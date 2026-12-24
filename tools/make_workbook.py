@@ -479,7 +479,35 @@ if erni:
     ch2.set_x_axis({"num_font": {"rotation": -45, "size": 8}})
     ch2.set_y_axis({"num_format": "#,##0.0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
     sa.insert_chart(e0, 6, ch2)
-    sa.set_h_pagebreaks([e0 - 2])
+    mo = ser3.get("es-erni-peninsular-monthly", {}).get("points", [])
+    m0 = r3 + 2
+    if mo:
+        sa.write(m0, 0, "Curtailment by month, 2026, peninsular system: transport and distribution", f_section)
+        sa.merge_range(m0 + 1, 0, m0 + 1, 4, "Every month ESIOS has published for 2026, from its own monthly nodal document. RTT is the transport network, RTD the distribution network, both under day-ahead security technical restrictions. The two are printed as a split and are not added here. Each figure is the one printed in that month's chart.", f_small)
+        sa.set_row(m0 + 1, 34)
+        mhead = ["Month", "Transport RTT (GWh)", "% of month", "Distribution RTD (GWh)", "% of month"]
+        for c, hh in enumerate(mhead): sa.write(m0 + 2, c, hh, f_h)
+        sa.set_row(m0 + 2, 26)
+        r4 = m0 + 3
+        for p in mo:
+            sa.write(r4, 0, p["month"], f_txt)
+            sa.write_number(r4, 1, p["rtt_gwh"], f_num)
+            sa.write_number(r4, 2, p["pct_rtt"], f_num)
+            sa.write_number(r4, 3, p["rtd_gwh"], f_num)
+            sa.write_number(r4, 4, p["pct_rtd"], f_num)
+            r4 += 1
+        ch3 = wb.add_chart({"type": "column"})
+        ch3.add_series({"name": "Transport RTT", "categories": ["Spain access", m0 + 3, 0, m0 + 2 + len(mo), 0],
+                        "values": ["Spain access", m0 + 3, 1, m0 + 2 + len(mo), 1], "fill": {"color": ES}})
+        ch3.add_series({"name": "Distribution RTD", "categories": ["Spain access", m0 + 3, 0, m0 + 2 + len(mo), 0],
+                        "values": ["Spain access", m0 + 3, 3, m0 + 2 + len(mo), 3], "fill": {"color": ES2}})
+        ch3.set_title({"name": "Curtailment by month, 2026 (GWh)", "name_font": {"size": 10}})
+        ch3.set_size({"width": 660, "height": 300}); ch3.set_legend({"position": "bottom"})
+        ch3.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
+        sa.insert_chart(m0, 6, ch3)
+        sa.set_h_pagebreaks([e0 - 2, m0 - 2])
+    else:
+        sa.set_h_pagebreaks([e0 - 2])
 sa.freeze_panes(5, 0)
 page(sa)
 
