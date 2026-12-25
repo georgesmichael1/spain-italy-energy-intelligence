@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T20:00+02:00",
-  "pass_no": 240,
+  "updated": "2026-12-25T22:05+02:00",
+  "pass_no": 241,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 861
+  "count": 865
  },
  "facts": [
   {
@@ -12060,6 +12060,62 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf",
    "published": "2026-12-01",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2025-edition",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Target Capacity Assessment Report: the edition in force",
+   "value": "March 2025",
+   "unit": "edition date",
+   "period": "2025 edition, fourth",
+   "note": "Terna's 2025 Target Capacity Assessment Report, final document of March 2025, identifies the additional transport capacity the network is meant to reach at the 2030 and 2040 horizons, border by border and internal section by internal section, with a benefit-cost screen on each. ARERA's deliberation 519/2026/R/eel of 22 December 2026 records that the fourth edition was finalised at the start of 2025 and requires the fifth by 31 March 2027.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2030-north-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, northern border, 2030",
+   "value": 2650,
+   "unit": "MW",
+   "period": "winter peak, NECP 2030 scenario",
+   "note": "The northern border as an aggregate of the French, Swiss, Austrian and Slovenian borders. Starting capacity 10,435 MW in the direction carrying 88 per cent of the measured benefits and 4,995 MW in the other; the 2,650 MW is added in the predominant direction only, taking the final target to 13,085 MW. Terna constrains the cross-border addition at 2030 to what the development plan already provides, so this is a ceiling on the border, not a statement of what will be built.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2030-east-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, eastern border, 2030",
+   "value": 950,
+   "unit": "MW",
+   "period": "winter peak, NECP 2030 scenario",
+   "note": "The eastern border as an aggregate of the Montenegrin and Greek borders. Starting capacity 1,100 MW in each direction, 950 MW added in both, final target 2,050 MW.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2030-na-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, North Africa border, 2030",
+   "value": "500-600",
+   "unit": "MW",
+   "period": "winter peak, NECP 2030 scenario",
+   "note": "The Tunisian border, printed as a range: 500-600 MW of additional capacity against a starting capacity of zero, so the final target is the same 500-600 MW. The report gives no single value and this row does not choose one.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
   }
  ],
  "series": [
@@ -20763,6 +20819,171 @@
      "awarded_mw": 254.4,
      "without_czm_mw": 226.4,
      "delta_mw": 28.0
+    }
+   ]
+  },
+  {
+   "id": "it-tca-2030-capacity",
+   "title": "Italy: starting, additional and final target transport capacity by border and section, winter peak 2030",
+   "unit": "MW",
+   "note": "Transcribed from Figure 45 of Terna's 2025 Target Capacity Assessment Report, winter peak, NECP '30 objective. Each row carries the two flow directions the report prints: start is the capacity of the existing network, pct is the share of measured benefits in that direction, add is the additional target capacity and final is start plus additional. Where the report prints a final value for one direction only, the other side is left empty here rather than filled in. The arithmetic was checked row by row against the report's own sums. The borders are aggregates: the northern one covers France, Switzerland, Austria and Slovenia.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "checked": "2026-12-25",
+   "points": [
+    {
+     "section": "North-IT border (France, Switzerland, Austria, Slovenia)",
+     "start_a_mw": 10435,
+     "pct_a": 88,
+     "add_a_mw": 2650,
+     "final_a_mw": 13085,
+     "start_b_mw": 4995,
+     "pct_b": 12,
+     "add_b_mw": null,
+     "final_b_mw": null
+    },
+    {
+     "section": "East-IT border (Montenegro, Greece)",
+     "start_a_mw": 1100,
+     "pct_a": 56,
+     "add_a_mw": 950,
+     "final_a_mw": 2050,
+     "start_b_mw": 1100,
+     "pct_b": 68,
+     "add_b_mw": 950,
+     "final_b_mw": 2050
+    },
+    {
+     "section": "North Africa-IT border (Tunisia)",
+     "start_a_mw": 0,
+     "pct_a": 23,
+     "add_a_mw": "500-600",
+     "final_a_mw": "500-600",
+     "start_b_mw": 0,
+     "pct_b": 77,
+     "add_b_mw": null,
+     "final_b_mw": null
+    },
+    {
+     "section": "ITcn-ITn section",
+     "start_a_mw": 3100,
+     "pct_a": 63,
+     "add_a_mw": 3500,
+     "final_a_mw": 6600,
+     "start_b_mw": 4300,
+     "pct_b": 37,
+     "add_b_mw": 3100,
+     "final_b_mw": 7400
+    },
+    {
+     "section": "ITcs-ITcn section",
+     "start_a_mw": 2800,
+     "pct_a": 71,
+     "add_a_mw": 2600,
+     "final_a_mw": 5400,
+     "start_b_mw": 2900,
+     "pct_b": 29,
+     "add_b_mw": 2600,
+     "final_b_mw": 5500
+    },
+    {
+     "section": "ITs-ITcs section",
+     "start_a_mw": 5200,
+     "pct_a": 98,
+     "add_a_mw": 2050,
+     "final_a_mw": 7250,
+     "start_b_mw": 2400,
+     "pct_b": 2,
+     "add_b_mw": null,
+     "final_b_mw": null
+    },
+    {
+     "section": "ITn-ITcs section",
+     "start_a_mw": 0,
+     "pct_a": 25,
+     "add_a_mw": 1050,
+     "final_a_mw": 1050,
+     "start_b_mw": 0,
+     "pct_b": 75,
+     "add_b_mw": 1050,
+     "final_b_mw": 1050
+    },
+    {
+     "section": "ITn-ITs section",
+     "start_a_mw": 0,
+     "pct_a": 26,
+     "add_a_mw": 2100,
+     "final_a_mw": 2100,
+     "start_b_mw": 0,
+     "pct_b": 74,
+     "add_b_mw": 2100,
+     "final_b_mw": 2100
+    },
+    {
+     "section": "ITsar-ITcn section",
+     "start_a_mw": 425,
+     "pct_a": 93,
+     "add_a_mw": 250,
+     "final_a_mw": 675,
+     "start_b_mw": 320,
+     "pct_b": 7,
+     "add_b_mw": null,
+     "final_b_mw": null
+    },
+    {
+     "section": "ITsar-ITcs section",
+     "start_a_mw": 900,
+     "pct_a": 85,
+     "add_a_mw": 150,
+     "final_a_mw": 1050,
+     "start_b_mw": 720,
+     "pct_b": 15,
+     "add_b_mw": 150,
+     "final_b_mw": 870
+    },
+    {
+     "section": "ITsar-ITsic section",
+     "start_a_mw": 0,
+     "pct_a": 77,
+     "add_a_mw": 1000,
+     "final_a_mw": 1000,
+     "start_b_mw": 0,
+     "pct_b": 23,
+     "add_b_mw": 1000,
+     "final_b_mw": 1000
+    },
+    {
+     "section": "ITsic-ITcs section",
+     "start_a_mw": 0,
+     "pct_a": 72,
+     "add_a_mw": 1100,
+     "final_a_mw": 1100,
+     "start_b_mw": 0,
+     "pct_b": 28,
+     "add_b_mw": 1100,
+     "final_b_mw": 1100
+    },
+    {
+     "section": "ITsic-ITcal section",
+     "start_a_mw": 1300,
+     "pct_a": 55,
+     "add_a_mw": 1450,
+     "final_a_mw": 2750,
+     "start_b_mw": 1550,
+     "pct_b": 45,
+     "add_b_mw": 1450,
+     "final_b_mw": 3000
+    },
+    {
+     "section": "ITcal-ITs section",
+     "start_a_mw": 2350,
+     "pct_a": 79,
+     "add_a_mw": 1050,
+     "final_a_mw": 3400,
+     "start_b_mw": 1100,
+     "pct_b": 21,
+     "add_b_mw": 1050,
+     "final_b_mw": 2150
     }
    ]
   }
