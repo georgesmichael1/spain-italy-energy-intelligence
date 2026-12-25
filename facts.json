@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T18:10+02:00",
-  "pass_no": 239,
+  "updated": "2026-12-25T20:00+02:00",
+  "pass_no": 240,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 859
+  "count": 861
  },
  "facts": [
   {
@@ -12023,14 +12023,42 @@
    "id": "it-arera-464-2026-connection-revenues",
    "country": "IT",
    "theme": "grid",
-   "metric": "Allowed revenue for investments in new transmission connections: where it will be decided",
+   "metric": "Allowed revenue for investments in new transmission connections: the procedure it sits in",
    "value": "Procedure 464/2026/R/eel",
    "unit": "procedure",
    "period": "opened 1 December 2026",
-   "note": "Terna proposed provisions on how allowed revenue is determined for investments associated with new connections to the national transmission network, and on cyber-security. In this deliberation the Authority moved them out of the output-based regulation of the transmission service and into the procedure opened with deliberation 464/2026/R/eel of 1 December 2026, because they are not immediately tractable through output-based mechanisms. That procedure, not the ROTE, is where the revenue side of a connection will be settled.",
+   "note": "Terna proposed provisions on how allowed revenue is determined for investments associated with new connections to the national transmission network, and on cyber-security. Deliberation 519/2026/R/eel of 22 December moved them out of the ROTE and into the procedure opened with 464/2026/R/eel of 1 December 2026. That procedure is the one setting transmission tariffs and quality for the seventh regulatory period, 2028-2031, whose general mechanisms are due by 31 December 2027. So the revenue side of a connection will be settled in the 2028-2031 framework, not in the ROTE, and not before the end of 2027.",
    "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
    "published": "2026-12-22",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-arera-7prte-2028-2031",
+   "country": "IT",
+   "theme": "policy",
+   "metric": "Seventh regulatory period for transmission tariffs and quality: deadline for the general mechanisms",
+   "value": "31 December 2027",
+   "unit": "date",
+   "period": "7PRTe, 2028-2031",
+   "note": "Deliberation 464/2026/R/eel of 1 December 2026 opens the proceeding for transmission tariffs and quality for the seventh regulatory period, 2028-2031, at a duration of four years from 2028. The general regulation mechanisms are to be defined by 31 December 2027; any revision of the tariff structures is left to 31 December 2031, also to take account of the revision of Regulation (EU) 2019/943 now under way. The premise names coordination with the ten-year national transmission development plan, a review of the criteria for recognising costs, and the evolution of the ROTE mechanisms among the matters in scope.",
+   "source_name": "ARERA, delibera 464/2026/R/eel, 1 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf",
+   "published": "2026-12-01",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-arera-connection-discipline-revision-status",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Revision of the connection discipline: status at 1 December 2026",
+   "value": "Not yet opened",
+   "unit": "status",
+   "period": "as at 1 December 2026",
+   "note": "Deliberation 464/2026/R/eel says the seventh-period transmission proceeding will take account of the proceeding to revise the discipline on connections, whose opening will be the subject of a subsequent act. So at 1 December 2026 the revision had been announced and not opened: no deliberation had started it. It is the same revision this file tracks as ARERA's revision of the TICA under article 10-bis, and it is the act that would start the fifteen-day clock.",
+   "source_name": "ARERA, delibera 464/2026/R/eel, 1 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf",
+   "published": "2026-12-01",
    "checked": "2026-12-25"
   }
  ],

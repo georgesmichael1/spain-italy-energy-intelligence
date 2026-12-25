@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-25T18:10+02:00",
-  "pass_no": 239,
+  "updated": "2026-12-25T20:00+02:00",
+  "pass_no": 240,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 81,
+  "count": 82,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -911,6 +911,18 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
    "checked": "2026-12-25",
    "our_reading": "Most of this is a regulator tidying a period that ends next year. What matters for us is what it makes public rather than what it pays: congestion rents at the borders from the 2027 edition, and a target-capacity report with a date on it. The 30 million euro premium is Terna's incentive, not a developer's, and it rewards cheap capacity increments rather than new capacity as such, so it is not a promise that any particular section gets built. Whether the deferred connection-revenue procedure changes what a developer pays cannot be known until it closes; the honest position is that it is a track to watch, not a fact."
+  },
+  {
+   "id": "n-2026-12-01-arera-7prte",
+   "date": "2026-12-01",
+   "country": "IT",
+   "theme": "policy",
+   "what": "ARERA's deliberation 464/2026/R/eel of 1 December 2026 opens two proceedings for the seventh regulatory period 2028-2031, one for distribution and metering (7PRDe) and one for transmission (7PRTe), each of four years from 2028. The general regulation mechanisms are to be defined by 31 December 2027, and any revision of the tariff structures is left to 31 December 2031, also to absorb the revision of Regulation (EU) 2019/943 now in progress. For transmission the premise names coordination with the ten-year development plan, a review of the criteria for recognising costs, the evolution of the ROTE mechanisms and the selectivity of investment on an output-based logic. It also says the proceeding will take account of the proceeding to revise the discipline on connections, whose opening will be the subject of a subsequent act.",
+   "why": "Two things the file needed. First, a date after which the rules a 2028 project would actually live under stop being the ones in the store: everything the file holds on Terna's incentives and on the ROTE runs to 2027, and this is the act that replaces it, with a deadline of 31 December 2027. Second, the confirmation that the connection-discipline revision, which is the row that would start the fifteen-day clock against existing connection solutions, had not been opened as at 1 December 2026. That is a status, not a rumour, and it comes from the regulator rather than from a trade report.",
+   "source_name": "ARERA, delibera 464/2026/R/eel, 1 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf",
+   "checked": "2026-12-25",
+   "our_reading": "The interesting part is the boundary. ARERA is doing the tariffs for 2028-2031 now, but the connection rules are being left to a separate act with no date on it, which means a developer planning a 2028 connection is looking at a tariff framework that will be settled by the end of 2027 and a connection framework that may not be. Nothing in this changes what a connection costs today. It changes how much of today's answer can be assumed to survive into the years a project would actually be built in, and that is worth having written down before it matters."
   }
  ]
 }
