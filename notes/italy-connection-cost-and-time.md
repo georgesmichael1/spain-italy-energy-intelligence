@@ -104,3 +104,13 @@ The tables above separate the charge a developer pays from the revenue the asset
 Why it earns a row: what a connection costs a developer and what Terna is allowed to earn on the works are different questions, but they meet in the same charge. If the allowed revenue on connection investments changes, the unit values in Terna's table can change with it, and a developer's budget built on today's values would be wrong without a single queue position moving. Nothing has been decided in that procedure yet, and this note does not guess at it.
 
 Source: ARERA, delibera 519/2026/R/eel, 22 December 2026, https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf, checked 25 December 2026.
+
+## The rules that will be in force when a 2028 project is built
+
+Everything above describes charges and revenues under the ROTE, the output-based regulation of the transmission service for 2024-2027. That period ends in 2027. ARERA deliberation 464/2026/R/eel of 1 December 2026 opens the proceedings that replace it: 7PRTe for transmission tariffs and quality, 7PRDe for distribution and metering, four years from 2028, with the general regulation mechanisms to be defined by 31 December 2027 and any revision of the tariff structures left to 31 December 2031 to absorb the revision of Regulation (EU) 2019/943 now in progress.
+
+For transmission the deliberation names, among the matters in scope, coordination with the ten-year national transmission development plan, a review of the criteria for recognising costs, the evolution of the ROTE mechanisms and the selectivity of investment on an output-based logic. It also says the proceeding will take account of the proceeding to revise the discipline on connections, whose opening will be the subject of a subsequent act. That last clause is the useful one: as at 1 December 2026 the connection discipline had been announced for revision and the revision had not been opened.
+
+Why this belongs beside the cost tables: a connection requested now will be built, and charged, in a period whose rules do not exist yet. The unit values in Terna's table are today's, the ROTE runs to 2027, and the act that replaces both is due by the end of 2027. That is not a reason to distrust today's figures; it is a reason to date them.
+
+Source: ARERA, delibera 464/2026/R/eel, 1 December 2026, https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf, checked 25 December 2026.
