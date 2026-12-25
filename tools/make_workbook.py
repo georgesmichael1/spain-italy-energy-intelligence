@@ -95,10 +95,10 @@ ov.write("B4", "Updated " + facts["meta"]["updated"] + "  |  pass " + str(facts[
 
 k = fact("es-net-2025"); kpi(ov, 6, 1, "SPAIN 2025 NET EXPORT", "{:,} GWh".format(k.get("value", 0)), "26,206 GWh out, 13,202 GWh in", ES)
 k = fact("it-imports-2025"); kpi(ov, 6, 4, "ITALY 2025 IMPORTS", "{:,} GWh".format(k.get("value", 0)), "exports 4,909 GWh", IT)
-k = fact("es-curtailment-h1-2026"); kpi(ov, 6, 7, "SPAIN CURTAILMENT H1 2026", str(k.get("value", "")) + " TWh", "three times H1 2025", ES)
+k = fact("es-erni-2026-07-rtt"); kpi(ov, 6, 7, "SPAIN CURTAILMENT JULY 2026", "{:,.1f} GWh".format(k.get("value", 0)), "Red Electrica, transport network, day-ahead", ES)
 k = fact("it-macse-2nd-auction"); kpi(ov, 10, 1, "MACSE 2ND AUCTION", "11,382 EUR/MWh-yr", "16 GWh awarded, reserve 27,000", IT)
-k = fact("it-microzones-national-requests"); s2 = fact("it-microzones-sicily-requests")
-kpi(ov, 10, 4, "ITALY MICROZONE REQUESTS", "{:,.2f} GW".format(k.get("value", 0)), "Sicily alone {:,.2f} GW".format(s2.get("value", 0)), IT)
+k = fact("it-terra-requests-to-authorise"); s2 = fact("it-terra-sicilia-requests")
+kpi(ov, 10, 4, "ITALY MICROZONE REQUESTS", "{:,.0f} MW".format(k.get("value", 0)), "Sicily alone {:,.0f} MW, Terna TE.R.R.A., 30 Nov".format(s2.get("value", 0)), IT)
 k = fact("it-renewable-capacity-oct2026"); pv = fact("it-solar-capacity-oct2026"); st = fact("it-storage-energy-oct2026")
 kpi(ov, 10, 7, "ITALY RENEWABLES INSTALLED", "{:,.1f} GW".format(k.get("value", 0)), "{:,.1f} GW solar, {:,.1f} GWh storage".format(pv.get("value", 0), st.get("value", 0)), IT)
 
@@ -119,7 +119,7 @@ ov.insert_chart("B22", ch)
 
 ov.write("B22", "What decides the answer", f_section)
 bullets = [
- "Spain exports every month and curtailed 2.5 TWh in half a year: the valve, not the resource, is the limit.",
+ "Spain exports every month, and in July 2026 alone 1,276.9 GWh of renewables could not be integrated on the transport network, against 108.7 GWh in January: the valve, not the resource, is the limit.",
  "Italy imported 51,798 GWh in 2025 and sold 4,909 GWh; its new cable to Tunisia is 600 MW both ways, 2028-2030.",
  "Both markets now pay for firmness: capacity per MW-year in Spain, MACSE per MWh-year in Italy.",
  "The export valve: 2,800 MW to France today, 5,000 MW from 2028; 1,400 MW to Morocco, third link at study stage.",
