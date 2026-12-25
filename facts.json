@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T15:58+02:00",
-  "pass_no": 238,
+  "updated": "2026-12-25T18:10+02:00",
+  "pass_no": 239,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 825
+  "count": 859
  },
  "facts": [
   {
@@ -11962,6 +11962,76 @@
    "checked": "2026-12-25",
    "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas, July 2026, document 4278",
    "source_url": "https://api.esios.ree.es/documents/4278/download?locale=es"
+  },
+  {
+   "id": "it-rote-2027-ensr-target",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Target level for reference energy not supplied (ENSR), 2027",
+   "value": 589,
+   "unit": "MWh",
+   "period": "2027 target year",
+   "note": "Article 11 of the ROTE as amended by this deliberation: the target for 2027 is 589 MWh. The same act extends the continuity incentive from the 2024-2026 period to the whole 2024-2027 period and sets the starting level on the average of actual ENSR for medium and low voltage final customers over the twelve years 2012 to 2023, leaving out 2024 and 2025.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-rote-46bis-premium-cap",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Maximum premium for delivering interzonal transport capacity below reference cost, 2027",
+   "value": 30,
+   "unit": "EUR million per year",
+   "period": "2027",
+   "note": "New article 46bis inserted into the ROTE. In 2027 Terna may earn an additional premium where it delivers transport capacity at investment cost below the reference unit costs, taken from the 2025 development plan and weighted by capacity increments. The premium under the article cannot exceed 30 million euro in total; for a third or later capital-light increment (investment under 10 million euro) the maximum is 2.5 million euro. The Authority did not apply the mechanism to 2026 because by then it would no longer have an incentive effect.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-rote-target-capacity-report-5th",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Deadline for the fifth edition of the report identifying target transport capacity",
+   "value": "31 March 2027",
+   "unit": "date",
+   "period": "fifth edition",
+   "note": "New article 38.1bis: by 31 March 2027 Terna prepares, publishes and sends the Authority the fifth edition of the report identifying the target transport capacity for the significant sections of the transmission network. This is the document that states, section by section, how much transfer capacity the network is meant to reach.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-rote-congestion-rents-2027-edition",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Border and internal congestion rents to be reported in the annual output report",
+   "value": "From the 2027 edition",
+   "unit": "obligation",
+   "period": "from the 2027 edition",
+   "note": "New article 31, comma 1, letter o: from the 2027 edition, Terna's annual report on the outputs of the transmission service also carries the congestion rents at the borders and on the internal sections. Article 31 already sets that report's deadline at 30 June of the year after the one it covers. No congestion-rent figure is published yet.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-arera-464-2026-connection-revenues",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Allowed revenue for investments in new transmission connections: where it will be decided",
+   "value": "Procedure 464/2026/R/eel",
+   "unit": "procedure",
+   "period": "opened 1 December 2026",
+   "note": "Terna proposed provisions on how allowed revenue is determined for investments associated with new connections to the national transmission network, and on cyber-security. In this deliberation the Authority moved them out of the output-based regulation of the transmission service and into the procedure opened with deliberation 464/2026/R/eel of 1 December 2026, because they are not immediately tractable through output-based mechanisms. That procedure, not the ROTE, is where the revenue side of a connection will be settled.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-25"
   }
  ],
  "series": [

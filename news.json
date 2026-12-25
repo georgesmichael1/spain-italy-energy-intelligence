@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-24T19:50+02:00",
-  "pass_no": 228,
+  "updated": "2026-12-25T18:10+02:00",
+  "pass_no": 239,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 80,
+  "count": 81,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -899,6 +899,18 @@
    "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "n-2026-12-22-arera-rote-2027",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "policy",
+   "what": "ARERA's deliberation 519/2026/R/eel of 22 December 2026 updates the output-based regulation of the transmission service, the ROTE, for the rest of the 2024-2027 period. It extends the continuity incentive from 2024-2026 to the whole period and sets the 2027 target at 589 MWh of reference energy not supplied, with the starting level taken from the average of actual ENSR for medium and low voltage final customers over 2012 to 2023. It adds a new article 46bis giving Terna, in 2027 only, an additional premium where it delivers interzonal transport capacity at investment cost below the reference unit costs of the 2025 development plan, capped at 30 million euro a year in total and at 2.5 million for a third or later capital-light increment. It adds the congestion rents at the borders and on the internal sections to the annual output report from the 2027 edition, and it sets 31 March 2027 for the fifth edition of the report identifying target transport capacity per network section. Terna's proposals on allowed revenue for investments in new connections and on cyber-security are moved to the procedure opened by deliberation 464/2026/R/eel of 1 December 2026.",
+   "why": "Three of these touch the questions this file asks. The congestion rents are the money side of the cross-border trade the export question turns on, and until now Terna did not have to publish them at the borders. The target-capacity report is the document that says how much transfer capacity each section is meant to reach, which is the other half of any export case. And the revenue treatment of connection investments now sits in an open procedure, which is one of the few places where the cost of connecting can move for reasons unrelated to a queue position.",
+   "source_name": "ARERA, delibera 519/2026/R/eel, 22 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
+   "checked": "2026-12-25",
+   "our_reading": "Most of this is a regulator tidying a period that ends next year. What matters for us is what it makes public rather than what it pays: congestion rents at the borders from the 2027 edition, and a target-capacity report with a date on it. The 30 million euro premium is Terna's incentive, not a developer's, and it rewards cheap capacity increments rather than new capacity as such, so it is not a promise that any particular section gets built. Whether the deferred connection-revenue procedure changes what a developer pays cannot be known until it closes; the honest position is that it is a track to watch, not a fact."
   }
  ]
 }
