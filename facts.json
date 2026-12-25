@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T22:05+02:00",
-  "pass_no": 241,
+  "updated": "2026-12-26T00:05+02:00",
+  "pass_no": 242,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 865
+  "count": 869
  },
  "facts": [
   {
@@ -12116,6 +12116,62 @@
    "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
    "published": "2025-03",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2040-north-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, northern border, 2040",
+   "value": 4830,
+   "unit": "MW",
+   "period": "winter peak, 2040",
+   "note": "Table 2 of the report prints three columns for 2040: the DE 2040 scenario gives 4,380 MW, the NECP Slow 2040 scenario 4,830 MW, and the single value the report adopts is 4,830 MW. The three are printed values, not a computed range, and the adopted figure is the NECP Slow one.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2040-east-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, eastern border, 2040",
+   "value": 1900,
+   "unit": "MW",
+   "period": "winter peak, 2040",
+   "note": "Table 2: DE 2040 gives 1,850 MW, NECP Slow 2040 gives 1,900 MW, and the adopted single value is 1,900 MW.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2040-na-border",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Additional target transport capacity, North Africa border, 2040",
+   "value": 1100,
+   "unit": "MW",
+   "period": "winter peak, 2040",
+   "note": "Table 2: all three columns give 1,100 MW for the Tunisian border at 2040.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-tca-2030-first-step-france",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Benefit-cost ratio at the first capacity increment, France-Italy border, 2030",
+   "value": 0.9,
+   "unit": "ratio",
+   "period": "iteration 0, Policy 2030 scenario",
+   "note": "Table 9 of the report: the first increment is 500 MW and the benefit-cost ratio is 0.9, below one. Switzerland prints 0.8 and Slovenia 0.5 at the same step, while Austria prints 7.5 on a 100 MW step. The report keeps adding capacity on the border in later iterations, so a ratio below one at this step is not a finding that the border should not grow; it is what Terna's screen says about that first increment.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "published": "2025-03",
+   "checked": "2026-12-25"
   }
  ],
  "series": [
@@ -20984,6 +21040,125 @@
      "pct_b": 21,
      "add_b_mw": 1050,
      "final_b_mw": 2150
+    }
+   ]
+  },
+  {
+   "id": "it-tca-2030-first-step-bc",
+   "title": "Italy: Terna's own benefit-cost screen at the first capacity increment, 2030 (Policy 2030 scenario)",
+   "unit": "benefit-cost ratio and MW",
+   "note": "Transcribed from Table 9 of Terna's 2025 Target Capacity Assessment Report, iteration 0 (TOOT), read from the rendered page because the text layer shifts the columns. Each row is one link, the size of the first increment in MW, the marginal cost where the table prints one in M euro per MW, and the benefit-cost ratio. A ratio below 1 is Terna's own screen saying the increment's cost exceeds its measured benefit at that step; the ratios move with each iteration and the later tables are not transcribed here.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "checked": "2026-12-25",
+   "points": [
+    {
+     "link": "AT-ITn",
+     "step_mw": 100,
+     "cost_marginal_meur_per_mw": 0.3,
+     "bc_ratio": 7.5
+    },
+    {
+     "link": "CH-ITn",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 0.8
+    },
+    {
+     "link": "FR-ITn",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 0.9
+    },
+    {
+     "link": "SI-ITn",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 0.5
+    },
+    {
+     "link": "ME-ITcs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": 1.1,
+     "bc_ratio": 1.8
+    },
+    {
+     "link": "ITs-GR",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": 1.3,
+     "bc_ratio": 1.8
+    },
+    {
+     "link": "ITsic-TUN",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 2.2
+    },
+    {
+     "link": "ITcn-ITn",
+     "step_mw": 1400,
+     "cost_marginal_meur_per_mw": 0.7,
+     "bc_ratio": 5.0
+    },
+    {
+     "link": "ITcs-ITcn",
+     "step_mw": 1400,
+     "cost_marginal_meur_per_mw": 0.6,
+     "bc_ratio": 5.6
+    },
+    {
+     "link": "ITs-ITcs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 2.5
+    },
+    {
+     "link": "ITn-ITcs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 1.7
+    },
+    {
+     "link": "ITn-ITs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 3.8
+    },
+    {
+     "link": "ITsar-ITcn",
+     "step_mw": 400,
+     "cost_marginal_meur_per_mw": 2.0,
+     "bc_ratio": 2.1
+    },
+    {
+     "link": "ITsar-ITcs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 0.8
+    },
+    {
+     "link": "ITsar-ITsic",
+     "step_mw": 1000,
+     "cost_marginal_meur_per_mw": 2.0,
+     "bc_ratio": 1.3
+    },
+    {
+     "link": "ITsic-ITcs",
+     "step_mw": 1000,
+     "cost_marginal_meur_per_mw": 1.9,
+     "bc_ratio": 1.7
+    },
+    {
+     "link": "ITsic-ITcal",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 4.6
+    },
+    {
+     "link": "ITcal-ITs",
+     "step_mw": 500,
+     "cost_marginal_meur_per_mw": null,
+     "bc_ratio": 0.4
     }
    ]
   }
