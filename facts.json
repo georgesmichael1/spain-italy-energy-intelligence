@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T09:55+02:00",
-  "pass_no": 235,
+  "updated": "2026-12-25T15:58+02:00",
+  "pass_no": 238,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 825
  },
@@ -183,7 +183,7 @@
    "value": 2.5,
    "unit": "TWh",
    "period": "H1 2026",
-   "note": "Three times H1 2025 and 50% above the whole of 2024.",
+   "note": "Three times H1 2025 and 50% above the whole of 2024. Superseded as the working figure: Red Eléctrica's own monthly ERNI documents are in the store, and they give July 2026 at 1,276.9 GWh on the transport network and 111.8 GWh on the distribution network, with January at 108.7 GWh. This row is kept as the trade press's half-year reading, with its source, and is not the number to use.",
    "source_name": "pv magazine, 29 October 2026",
    "source_url": "https://www.pv-magazine.com/2026/10/29/spain-solar-ppa-prices-fall-to-e30-93-mwh-as-bess-gains-ground/",
    "published": "2026-10-29",
@@ -11934,6 +11934,34 @@
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM_FERX-Definitivo_Graduatoria_PC_FTV_2026_01_Tabella1.pdf",
    "published": "2026-12-22",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "es-erni-2026-07-rtt",
+   "metric": "Renewables not integrated by day-ahead technical restrictions, July 2026, transport network",
+   "value": 1276.9,
+   "unit": "GWh",
+   "note": "The numeric twin of the row that carries the same figure inside its printed sentence, added so the workbook can read a number rather than parse a string. 92 per cent of the month.",
+   "country": "ES",
+   "theme": "grid",
+   "period": "July 2026",
+   "published": "2026-08-01",
+   "checked": "2026-12-25",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas, July 2026, document 4278",
+   "source_url": "https://api.esios.ree.es/documents/4278/download?locale=es"
+  },
+  {
+   "id": "es-erni-2026-07-rtd",
+   "metric": "Renewables not integrated by day-ahead technical restrictions, July 2026, distribution network",
+   "value": 111.8,
+   "unit": "GWh",
+   "note": "The distribution component for the same month, 8 per cent. Kept beside the transport figure rather than added to it.",
+   "country": "ES",
+   "theme": "grid",
+   "period": "July 2026",
+   "published": "2026-08-01",
+   "checked": "2026-12-25",
+   "source_name": "Red Eléctrica, ESIOS, Energía renovable no integrable (ERNI) en el sistema peninsular por restricciones técnicas, July 2026, document 4278",
+   "source_url": "https://api.esios.ree.es/documents/4278/download?locale=es"
   }
  ],
  "series": [
