@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T01:55+02:00",
-  "pass_no": 231,
+  "updated": "2026-12-25T05:55+02:00",
+  "pass_no": 233,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 825
  },
@@ -11891,6 +11891,34 @@
    "source_name": "CNMC, Circular 7/2025 of 16 December 2025, annexes IV to X",
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26676",
    "published": "2025-12-16",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-microzones-published",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Date Terna first published the microzone map of the national transmission network under decree 291",
+   "value": "2026-11-19",
+   "unit": "date",
+   "period": "DM 291 of 8 September 2026",
+   "note": "Terna's own notice of 19 November 2026 says the split is published for the first time and was defined under the methodology approved by the Ministry of the Environment and Energy Security in implementation of decree 291 of 8 September 2026. It says the microzones are the territorial reference for managing connection requests and for the subsequent determination of the additional capacity that can be integrated. The notice gives no date for the ministry's approval of the methodology, so the decree's thirty-day sequence cannot be tested from it.",
+   "source_name": "Terna, Richieste di connessione: online la suddivisione in microzone della rete elettrica italiana, 19 November 2026",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/richieste-connessione-online-suddivisione-microzone-rete-elettrica-italiana",
+   "published": "2026-11-19",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-microzones-are-decree",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Whether the microzones on Terna's data portal are the ones decree 291 provides for",
+   "value": "yes, by Terna's own statement",
+   "unit": "status",
+   "period": "DM 291 of 8 September 2026",
+   "note": "The file had left this open since 21 December, because a microzone map existed before the decree and nothing said whether the published one was the decree's. Terna's notice of 19 November 2026 settles it: the map is published under the methodology the ministry approved in implementation of decree 291, and it is the reference for connection requests and for sizing the additional capacity.",
+   "source_name": "Terna, Richieste di connessione: online la suddivisione in microzone della rete elettrica italiana, 19 November 2026",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/richieste-connessione-online-suddivisione-microzone-rete-elettrica-italiana",
+   "published": "2026-11-19",
    "checked": "2026-12-25"
   }
  ],
