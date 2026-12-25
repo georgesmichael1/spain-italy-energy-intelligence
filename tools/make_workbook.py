@@ -347,6 +347,21 @@ if len(ser) > 2:
                     else:
                         it.write_number(t0 + 2 + i, j, v, f_dec)
             it.merge_range(t0 + 3 + len(tca["points"]), 0, t0 + 3 + len(tca["points"]), 6, "dir. A and dir. B are the two flow directions Terna prints for each row, with the share of measured benefits in each. The borders are aggregates: north covers France, Switzerland, Austria and Slovenia; east covers Montenegro and Greece; North Africa is Tunisia. Where Terna printed a final value for one direction only, the other is shown as a dash rather than filled in.", f_small)
+            bcs = next((s_ for s_ in ser if s_["id"] == "it-tca-2030-first-step-bc"), None)
+            if bcs:
+                b0 = t0 + 6 + len(tca["points"])
+                it.write(b0, 0, "First increment at 2030: Terna's own benefit-cost screen (Table 9, iteration 0)", f_section)
+                for j, h in enumerate(["Link", "Step (MW)", "Cost (M EUR/MW)", "B/C"]):
+                    it.write(b0 + 1, j, h, f_h)
+                for i2, p_ in enumerate(bcs["points"]):
+                    it.write(b0 + 2 + i2, 0, p_["link"], f_txt)
+                    it.write_number(b0 + 2 + i2, 1, p_["step_mw"], f_dec)
+                    if p_["cost_marginal_meur_per_mw"] is None:
+                        it.write_string(b0 + 2 + i2, 2, "-", f_txt)
+                    else:
+                        it.write_number(b0 + 2 + i2, 2, p_["cost_marginal_meur_per_mw"], f_dec)
+                    it.write_number(b0 + 2 + i2, 3, p_["bc_ratio"], f_dec)
+                it.merge_range(b0 + 3 + len(bcs["points"]), 0, b0 + 3 + len(bcs["points"]), 6, "A ratio below one is Terna's screen saying the increment's cost exceeds its measured benefit at that step. Read from the rendered page: the text layer shifts the cost column by a row on several lines.", f_small)
         c10.set_x_axis({"num_font": {"rotation": -90, "size": 8}})
         c10.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
         it.insert_chart(v0, 5, c10)
