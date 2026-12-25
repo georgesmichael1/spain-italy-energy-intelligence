@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-25T05:55+02:00",
-  "pass_no": 233,
+  "updated": "2026-12-25T09:55+02:00",
+  "pass_no": 235,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 825
  },
@@ -11919,6 +11919,20 @@
    "source_name": "Terna, Richieste di connessione: online la suddivisione in microzone della rete elettrica italiana, 19 November 2026",
    "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/richieste-connessione-online-suddivisione-microzone-rete-elettrica-italiana",
    "published": "2026-11-19",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "it-ferx-pc1-tabella1",
+   "country": "IT",
+   "theme": "market",
+   "metric": "What GSE publishes project by project in the FER X first-procedure ranking",
+   "value": "the admitted projects, with the reduction offered and the price offered for each",
+   "unit": "route",
+   "period": "PC_FTV_2026_01, 22 December 2026",
+   "note": "Tabella 1 is titled ammessi in posizione utile and runs to six landscape pages for the photovoltaic procedure. Each row carries the position, the application code, the company, the VAT number, the market zone, region, province and municipality, the intervention category, the percentage reduction offered against the upper exercise price, the three priority flags (agricultural land, suitable or acceleration areas, a supply contract of at least ten years), the date and time the application was completed, and the price offered. What it does not carry is the offers that were made and not admitted, which is why the question of how contested the procedure was stays unanswerable from public sources.",
+   "source_name": "GSE, Graduatoria 1a procedura competitiva FER X Definitivo, fotovoltaico, Tabella 1, 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM_FERX-Definitivo_Graduatoria_PC_FTV_2026_01_Tabella1.pdf",
+   "published": "2026-12-22",
    "checked": "2026-12-25"
   }
  ],
