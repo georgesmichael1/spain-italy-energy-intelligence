@@ -31,3 +31,13 @@ For a 30-100 MW ticket, an export position is an option on a neighbour's scarcit
 What would change the answer: a cross-border contract, which would make the buyer's price the relevant one rather than the Spanish or Italian pool, and the file holds no such price. Until then the domestic market is where a plant's output is valued, and the export valve is a hedge on the shape of the day rather than a business model.
 
 What this does not settle: the country list in the TYNDP is the newspaper's reading and is kept as reported; the file has no hourly cross-border flow series, only monthly balances and congestion shares; and the Italian December run rests on preliminary, second-hand figures.
+
+## The congestion rent becomes visible in 2027
+
+Terna's annual report on the outputs of the transmission service has never carried congestion rents. Article 31, comma 1, letter o of the ROTE, added by ARERA deliberation 519/2026/R/eel of 22 December 2026, requires the report to include the congestion rents at the borders and on the internal sections from the 2027 edition, and article 31 already sets the report's deadline at 30 June of the year after the one it covers. So the first edition that must carry them is the one due by 30 June 2027, for 2026.
+
+Why it matters here: the export question has two halves. One is how many GWh cross, which Red Eléctrica and Terna already publish and which the Borders page charts. The other is who is paid for the scarcity at the border, which is the congestion rent, collected by the transmission operators and used under the congestion-income rules in article 19 of Regulation (EU) 2019/943. Until Terna publishes it, anything said about what the Italian borders are worth has to come from the joint allocation platform's auction results, not from the annual report.
+
+No figure is in the store from this. It is a route with a date on it, not a number, and it is recorded as such.
+
+Source: ARERA, delibera 519/2026/R/eel, 22 December 2026, https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf, checked 25 December 2026.
