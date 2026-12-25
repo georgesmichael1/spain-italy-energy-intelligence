@@ -328,6 +328,25 @@ if len(ser) > 2:
                             "values": ["Italy", v0 + 2, j, v0 + 1 + len(via["points"]), j], "fill": {"color": col}})
         c10.set_title({"name": "Solar MW given a positive environmental opinion, by week", "name_font": {"size": 10}})
         c10.set_size({"width": 820, "height": 300}); c10.set_legend({"position": "bottom"})
+        tca = next((s_ for s_ in ser if s_["id"] == "it-tca-2030-capacity"), None)
+        if tca:
+            t0 = v0 + 20
+            it.write(t0, 0, "Target transport capacity at 2030, winter peak (MW): Terna, 2025 Target Capacity Assessment Report", f_section)
+            for j, h in enumerate(["Border / section", "Start, dir. A", "Add., dir. A", "Final, dir. A",
+                                   "Start, dir. B", "Add., dir. B", "Final, dir. B"]):
+                it.write(t0 + 1, j, h, f_h)
+            for i, p_ in enumerate(tca["points"]):
+                it.write(t0 + 2 + i, 0, p_["section"].split(" (")[0], f_txt)
+                for j, k in [(1, "start_a_mw"), (2, "add_a_mw"), (3, "final_a_mw"),
+                             (4, "start_b_mw"), (5, "add_b_mw"), (6, "final_b_mw")]:
+                    v = p_.get(k)
+                    if v is None:
+                        it.write_string(t0 + 2 + i, j, "-", f_txt)
+                    elif isinstance(v, str):
+                        it.write_string(t0 + 2 + i, j, v, f_txt)
+                    else:
+                        it.write_number(t0 + 2 + i, j, v, f_dec)
+            it.merge_range(t0 + 3 + len(tca["points"]), 0, t0 + 3 + len(tca["points"]), 6, "dir. A and dir. B are the two flow directions Terna prints for each row, with the share of measured benefits in each. The borders are aggregates: north covers France, Switzerland, Austria and Slovenia; east covers Montenegro and Greece; North Africa is Tunisia. Where Terna printed a final value for one direction only, the other is shown as a dash rather than filled in.", f_small)
         c10.set_x_axis({"num_font": {"rotation": -90, "size": 8}})
         c10.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
         it.insert_chart(v0, 5, c10)
