@@ -38,4 +38,37 @@ It is worth having because it dates the export case. The northern border, which 
 
 It is not a forecast of congestion rent, and it says nothing about who gets to use the new capacity: allocation, long-term rights and the switch to financial options on the northern border are separate questions this report does not touch.
 
+## What Terna's own screen says about the first increment
+
+Table 9 of the report runs the benefit-cost screen link by link, iteration by iteration. The first iteration is the one worth quoting, because it is the increment Terna would do first if it could do only one thing on each link.
+
+| Link | First increment (MW) | Marginal cost (M EUR/MW) | Benefit-cost ratio |
+| --- | --- | --- | --- |
+| AT-ITn | 100 | 0.3 | 7.5 |
+| CH-ITn | 500 | - | 0.8 |
+| FR-ITn | 500 | - | 0.9 |
+| SI-ITn | 500 | - | 0.5 |
+| ME-ITcs | 500 | 1.1 | 1.8 |
+| ITs-GR | 500 | 1.3 | 1.8 |
+| ITsic-TUN | 500 | - | 2.2 |
+| ITcn-ITn | 1400 | 0.7 | 5.0 |
+| ITcs-ITcn | 1400 | 0.6 | 5.6 |
+| ITs-ITcs | 500 | - | 2.5 |
+| ITn-ITcs | 500 | - | 1.7 |
+| ITn-ITs | 500 | - | 3.8 |
+| ITsar-ITcn | 400 | 2.0 | 2.1 |
+| ITsar-ITcs | 500 | - | 0.8 |
+| ITsar-ITsic | 1000 | 2.0 | 1.3 |
+| ITsic-ITcs | 1000 | 1.9 | 1.7 |
+| ITsic-ITcal | 500 | - | 4.6 |
+| ITcal-ITs | 500 | - | 0.4 |
+
+Three things follow, and the third is the one that matters for an exporter.
+
+Austria is the cheapest large win on the northern border by a wide margin: a 100 MW step with a ratio of 7.5. Switzerland, France and Slovenia print 0.8, 0.9 and 0.5 on 500 MW steps, all below one. The internal southern sections print the highest ratios in the table after Austria: ITcs-ITcn 5.6, ITcn-ITn 5.0, ITsic-ITcal 4.6, ITn-ITs 3.8. The Tunisian link prints 2.2 on its first 500 MW, against a starting capacity of zero.
+
+The reading, ours and not the report's: a project that intends to build in Italy and sell north is relying on a border where Terna's own screen values the first increment of capacity at less than its cost, except toward Austria. The report does keep adding capacity there in later iterations, and the ratio is a ratio of modelled benefit to modelled cost, not a verdict on any single project. But it does mean the export route is not where the analysis finds the return, and the case for building in Italy to serve Italy is the one the same document supports.
+
+A note on method: these numbers were read from the rendered page, not from the text layer. The text extraction shifts the cost column by one row on several lines, and the first read of it produced values that the page does not print. Anything transcribed from this annex has to come from the image.
+
 Source: Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025, https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf, checked 25 December 2026.
