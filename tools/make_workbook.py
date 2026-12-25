@@ -60,14 +60,16 @@ def write_table(ws, r0, rows, headers, widths, num_cols=(), dec_cols=()):
     return r0 + 1 + len(rows)
 
 
-def autoheight(ws, r0, rows, widths, wrapped_cols, min_h=15, line_h=12.5):
+def autoheight(ws, r0, rows, widths, wrapped_cols, min_h=15, line_h=12.5, cpl=1.05):
+    """cpl is characters per column-width unit: the country tables run at the default,
+    the news log sets its own because its cells hold much longer prose."""
     import math
     for i, row in enumerate(rows, start=r0 + 1):
         lines = 1
         for c in wrapped_cols:
             if c < len(row) and row[c] is not None:
                 w = max(widths[c] - 1, 8)
-                lines = max(lines, math.ceil(len(str(row[c])) / (w * 1.05)))
+                lines = max(lines, math.ceil(len(str(row[c])) / (w * cpl)))
         ws.set_row(i, max(min_h, lines * line_h + 3))
 
 def page(ws, one_page=False):
@@ -617,11 +619,15 @@ head = ["Date", "Country", "What happened (the publisher's report)", "Our readin
 wid = [11, 9, 74, 58, 40, 11]
 for c, h in enumerate(head): nw.write(4, c, h, f_h)
 for i, w in enumerate(wid): nw.set_column(i, i, w)
+news_rows = []
 for i, n in enumerate(sorted(N, key=lambda x: x["date"], reverse=True), start=5):
+    reading = n.get("our_reading") or n.get("why") or ""
     nw.write(i, 0, n["date"], f_txt); nw.write(i, 1, n["country"], f_txt)
-    nw.write(i, 2, n["what"], f_txt); nw.write(i, 3, n.get("our_reading") or n.get("why") or "", f_txt)
+    nw.write(i, 2, n["what"], f_txt); nw.write(i, 3, reading, f_txt)
     nw.write(i, 4, n["source_name"], f_small); nw.write(i, 5, n["checked"], f_txt)
-    nw.set_row(i, 48)
+    news_rows.append([n["date"], n["country"], n["what"], reading, n["source_name"], n["checked"]])
+# row heights follow the text: a fixed height clipped and overlapped the long items
+autoheight(nw, 4, news_rows, wid, (2, 3, 4), min_h=30, cpl=1.55)
 nw.freeze_panes(5, 0)
 page(nw)
 
