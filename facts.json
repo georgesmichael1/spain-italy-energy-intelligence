@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-26T04:05+02:00",
-  "pass_no": 244,
+  "updated": "2026-12-26T10:05+02:00",
+  "pass_no": 247,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 869
+  "count": 871
  },
  "facts": [
   {
@@ -12172,6 +12172,34 @@
    "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
    "published": "2025-03",
    "checked": "2026-12-25"
+  },
+  {
+   "id": "it-lttr-options-from-2027",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "Italy North long-term transmission rights: product and start of the financial regime",
+   "value": "1 January 2027",
+   "unit": "delivery date",
+   "period": "from delivery year 2027",
+   "note": "The amendment to the Italy North regional design of long-term transmission rights replaces physical transmission rights with use-it-or-sell-it by FTR options as the only product allocated on the borders between the North bidding zone and France, Austria and Slovenia. Terna's operator notice of 15 April 2026 says the new design applies from delivery year 2027; the regional design document says the products apply to any long-term allocation with a delivery date from 1 January 2027 onwards, after approval by all the national regulatory authorities. ARERA's deliberation 522/2026/R/eel of 22 December 2026 verifies Terna's contractual compliance with the switch.",
+   "source_name": "Terna, operator notice, 15 April 2026, and the Italy North LTTR design amendment annexed to CRE deliberation 2026-146",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/italy-north-ccr-proposte-di-modifica-a-disegno-regionale-lttr",
+   "published": "2026-04-15",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "it-lttr-options-what-an-exporter-holds",
+   "country": "IT",
+   "theme": "trade",
+   "metric": "What an exporter holds on the Italian northern border from delivery year 2027",
+   "value": "an FTR option, with no nomination",
+   "unit": "instrument",
+   "period": "from delivery year 2027",
+   "note": "An option rather than a physical right: the holder is not nominating a flow, and the instrument pays the day-ahead price spread on the border in one direction. The regional design document records that physical rights with use-it-or-sell-it in Italy North were only sporadically nominated, meaning they were already being used mainly as financial instruments to collect that spread. Terna's notice adds that transmission operators may offer annual products up to two years ahead, alongside the existing annual and monthly products.",
+   "source_name": "Italy North LTTR design amendment, annex to CRE deliberation 2026-146, and Terna operator notice of 15 April 2026",
+   "source_url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260710_2026-146_Conception_regionale_droits_LT_Italie_Nord_annexe_1.pdf",
+   "published": "2026-07",
+   "checked": "2026-12-26"
   }
  ],
  "series": [

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-25T20:00+02:00",
-  "pass_no": 240,
+  "updated": "2026-12-26T10:05+02:00",
+  "pass_no": 247,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 82,
+  "count": 83,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -923,6 +923,18 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/464-2026-R-eel.pdf",
    "checked": "2026-12-25",
    "our_reading": "The interesting part is the boundary. ARERA is doing the tariffs for 2028-2031 now, but the connection rules are being left to a separate act with no date on it, which means a developer planning a 2028 connection is looking at a tariff framework that will be settled by the end of 2027 and a connection framework that may not be. Nothing in this changes what a connection costs today. It changes how much of today's answer can be assumed to survive into the years a project would actually be built in, and that is worth having written down before it matters."
+  },
+  {
+   "id": "n-2026-04-15-italy-north-lttr-options",
+   "date": "2026-04-15",
+   "country": "IT",
+   "theme": "trade",
+   "what": "Terna's operator notice of 15 April 2026 opened the consultation on amending the Italy North regional design of long-term transmission rights. The proposal makes FTR options the only product allocated on the borders between the North bidding zone and France, Austria and Slovenia, replacing physical rights with use-it-or-sell-it; allows transmission operators to offer annual products up to two years ahead alongside the existing annual and monthly ones; and applies the new design from delivery year 2027. The design document, annexed to CRE deliberation 2026-146, puts the start at any long-term allocation with a delivery date from 1 January 2027, after approval by all the national regulatory authorities, and records that the physical rights being replaced were only sporadically nominated in this region, so they were already used mainly as a way to collect the day-ahead spread.",
+   "why": "This closes a row that had been open since the file began. The export question needed to know what an exporter on the Italian northern border actually holds from 2027, because a physical right and an option behave differently: one is a nomination to move power, the other pays a spread and guarantees nothing about the flow. From delivery year 2027 it is the option, and the annual product can now be bought up to two years ahead, which is the hedging horizon a project would want.",
+   "source_name": "Terna, operator notice, 15 April 2026, with the Italy North LTTR design amendment annexed to CRE deliberation 2026-146",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/italy-north-ccr-proposte-di-modifica-a-disegno-regionale-lttr",
+   "checked": "2026-12-26",
+   "our_reading": "Worth noting what this does not change: an option is a hedge, not a route. It pays the spread when the border prices diverge, and the holder still has to get the energy to the border through the Italian grid and its own connection. For a project, the practical effect is that the export case can now be hedged financially for up to two years ahead without owning physical capacity, which lowers the risk of the route but not its cost. The other reading, from the regulators' own document, is blunter: physical rights here were barely being nominated, so the market had already voted for the financial instrument."
   }
  ]
 }
