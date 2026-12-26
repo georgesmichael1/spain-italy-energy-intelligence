@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-26T00:05+02:00",
-  "pass_no": 242,
+  "updated": "2026-12-26T04:05+02:00",
+  "pass_no": 244,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 869
  },
@@ -21159,6 +21159,287 @@
      "step_mw": 500,
      "cost_marginal_meur_per_mw": null,
      "bc_ratio": 0.4
+    }
+   ]
+  },
+  {
+   "id": "it-tca-2040-capacity",
+   "title": "Italy: additional target transport capacity by border and section at the 2040 horizon, both scenarios and the adopted value",
+   "unit": "MW",
+   "note": "Transcribed from Table 2 of Terna's 2025 Target Capacity Assessment Report, read from the rendered page. Three columns: the DE 2040 scenario, the NECP Slow 2040 scenario and the single value the report adopts. Where the table prints one number across both direction arrows the point carries direction 'both'; where it prints a pair, the two directions are 'left' and 'right' as the arrows run. Only ITcn-ITn has a pair: 5,850 and 6,250 under DE 2040, 4,750 and 5,150 under NECP Slow. On every row the adopted value equals the NECP Slow figure, which was checked row by row rather than assumed.",
+   "source_name": "Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025",
+   "source_url": "https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf",
+   "checked": "2026-12-26",
+   "points": [
+    {
+     "section": "North-IT border",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 4380
+    },
+    {
+     "section": "North-IT border",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 4830
+    },
+    {
+     "section": "North-IT border",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 4830
+    },
+    {
+     "section": "East-IT border",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1850
+    },
+    {
+     "section": "East-IT border",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1900
+    },
+    {
+     "section": "East-IT border",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1900
+    },
+    {
+     "section": "North Africa-IT border",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1100
+    },
+    {
+     "section": "North Africa-IT border",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1100
+    },
+    {
+     "section": "North Africa-IT border",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1100
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "DE 2040",
+     "direction": "left",
+     "mw": 5850
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "DE 2040",
+     "direction": "right",
+     "mw": 6250
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "left",
+     "mw": 4750
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "right",
+     "mw": 5150
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "left",
+     "mw": 4750
+    },
+    {
+     "section": "ITcn-ITn section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "right",
+     "mw": 5150
+    },
+    {
+     "section": "ITcs-ITcn section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 5450
+    },
+    {
+     "section": "ITcs-ITcn section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 3600
+    },
+    {
+     "section": "ITcs-ITcn section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 3600
+    },
+    {
+     "section": "ITs-ITcs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 3550
+    },
+    {
+     "section": "ITs-ITcs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 3550
+    },
+    {
+     "section": "ITs-ITcs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 3550
+    },
+    {
+     "section": "ITn-ITcs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITn-ITcs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITn-ITcs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITn-ITs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITn-ITs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITn-ITs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 2100
+    },
+    {
+     "section": "ITsar-ITcn section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1550
+    },
+    {
+     "section": "ITsar-ITcn section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1450
+    },
+    {
+     "section": "ITsar-ITcn section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1450
+    },
+    {
+     "section": "ITsar-ITcs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1850
+    },
+    {
+     "section": "ITsar-ITcs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1350
+    },
+    {
+     "section": "ITsar-ITcs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1350
+    },
+    {
+     "section": "ITsar-ITsic section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1000
+    },
+    {
+     "section": "ITsar-ITsic section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1000
+    },
+    {
+     "section": "ITsar-ITsic section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1000
+    },
+    {
+     "section": "ITsic-ITcs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 1850
+    },
+    {
+     "section": "ITsic-ITcs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 1500
+    },
+    {
+     "section": "ITsic-ITcs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 1500
+    },
+    {
+     "section": "ITsic-ITcal section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 2550
+    },
+    {
+     "section": "ITsic-ITcal section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 2950
+    },
+    {
+     "section": "ITsic-ITcal section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 2950
+    },
+    {
+     "section": "ITcal-ITs section",
+     "scenario": "DE 2040",
+     "direction": "both",
+     "mw": 2150
+    },
+    {
+     "section": "ITcal-ITs section",
+     "scenario": "NECP SLOW 2040",
+     "direction": "both",
+     "mw": 2150
+    },
+    {
+     "section": "ITcal-ITs section",
+     "scenario": "UNIQUE VALUE",
+     "direction": "both",
+     "mw": 2150
     }
    ]
   }
