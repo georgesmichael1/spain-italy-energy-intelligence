@@ -12214,6 +12214,62 @@
    "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026.pdf",
    "published": "2026-11-03",
    "checked": "2026-12-26"
+  },
+  {
+   "id": "it-ferx-pc1-pv-requests",
+   "country": "IT",
+   "theme": "market",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-27",
+   "metric": "FER X first procedure, solar PV: capacity that asked to be admitted",
+   "value": 4159.6,
+   "unit": "MW",
+   "period": "PC_FTV_2026_01, ranking of 22 December 2026",
+   "note": "421 projects asked for 4,159.6 MW. Of those, 320 projects for 3,413.8 MW are in a useful position in the ranking and 101 for 745.7 MW are in a non-useful one. GSE prints the power of each column on the admissible-quota basis its footnote defines, not nominal power, so these are not nameplate megawatts. GSE's own delta column between power requested and power in a useful position is -659.6 MW; nothing here is computed by us. Read from page 2 (Riepilogo Graduatorie) of the same PDF as the rankings, in pass 255."
+  },
+  {
+   "id": "it-ferx-pc1-eol-requests",
+   "country": "IT",
+   "theme": "market",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-27",
+   "metric": "FER X first procedure, wind: capacity that asked to be admitted",
+   "value": 1556.0,
+   "unit": "MW",
+   "period": "PC_EOL_2026_01, ranking of 22 December 2026",
+   "note": "51 projects asked for 1,556.0 MW. Of those, 47 projects for 1,423.0 MW are in a useful position and 4 for 133.0 MW are in a non-useful one. Power on the admissible-quota basis the page footnote defines, not nominal. GSE's own delta column reads -155.6 MW. Page 2 of the same PDF as the rankings, read in pass 255."
+  },
+  {
+   "id": "it-ferx-pc1-ftvnzia-requests",
+   "country": "IT",
+   "theme": "market",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-27",
+   "metric": "FER X first procedure, solar PV NZIA: capacity that asked to be admitted",
+   "value": 280.5,
+   "unit": "MW",
+   "period": "PC_FTVNZIA_2026_01, ranking of 22 December 2026",
+   "note": "22 projects asked for 280.5 MW. Of those, 19 projects for 254.4 MW are in a useful position and 3 for 26.1 MW are in a non-useful one. Power on the admissible-quota basis the page footnote defines, not nominal. GSE's own delta column reads -28.0 MW. Page 2 of the same PDF as the rankings, read in pass 255."
+  },
+  {
+   "id": "it-ferx-pc1-all-requests",
+   "country": "IT",
+   "theme": "market",
+   "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
+   "published": "2026-12-22",
+   "checked": "2026-12-27",
+   "metric": "FER X first procedure, all three procedures: capacity that asked to be admitted",
+   "value": 5996.0,
+   "unit": "MW",
+   "period": "PC 2026_01, ranking of 22 December 2026",
+   "note": "GSE's own Totale row: 494 projects asked for 5,996.0 MW, of which 386 projects for 5,091.2 MW are in a useful position and 108 for 904.8 MW are in a non-useful one; its delta column reads -843.2 MW. This is the publisher's total, printed as such, not a sum of ours over the three technology rows. Power on the admissible-quota basis of the page footnote, not nominal. Page 2 of the same PDF as the rankings, read in pass 255."
   }
  ],
  "series": [
