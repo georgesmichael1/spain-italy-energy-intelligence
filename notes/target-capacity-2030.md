@@ -71,4 +71,33 @@ The reading, ours and not the report's: a project that intends to build in Italy
 
 A note on method: these numbers were read from the rendered page, not from the text layer. The text extraction shifts the cost column by one row on several lines, and the first read of it produced values that the page does not print. Anything transcribed from this annex has to come from the image.
 
+## The 2040 horizon
+
+Table 2 of the report runs the same analysis to 2040, in two scenarios and with a single adopted value.
+
+| Border / section | DE 2040 | NECP Slow 2040 | Adopted |
+| --- | --- | --- | --- |
+| North-IT border | 4380 | 4830 | 4830 |
+| East-IT border | 1850 | 1900 | 1900 |
+| North Africa-IT border | 1100 | 1100 | 1100 |
+| ITcn-ITn section | 5850 / 6250 | 4750 / 5150 | 4750 / 5150 |
+| ITcs-ITcn section | 5450 | 3600 | 3600 |
+| ITs-ITcs section | 3550 | 3550 | 3550 |
+| ITn-ITcs section | 2100 | 2100 | 2100 |
+| ITn-ITs section | 2100 | 2100 | 2100 |
+| ITsar-ITcn section | 1550 | 1450 | 1450 |
+| ITsar-ITcs section | 1850 | 1350 | 1350 |
+| ITsar-ITsic section | 1000 | 1000 | 1000 |
+| ITsic-ITcs section | 1850 | 1500 | 1500 |
+| ITsic-ITcal section | 2550 | 2950 | 2950 |
+| ITcal-ITs section | 2150 | 2150 | 2150 |
+
+Two things in that table are worth noting, and both are ours.
+
+The adopted value equals the NECP Slow figure on every row, checked row by row. That means the network Terna plans for 2040 is the one the slower electrification scenario needs, not the faster one, and the difference is not small on the sections that matter: ITcn-ITn is 5,850 to 6,250 under DE and 4,750 to 5,150 under NECP Slow. A project that depends on the faster scenario's internal capacity is depending on a capacity the report does not adopt.
+
+Only one row carries two directions at 2040, ITcn-ITn. Every other section and border prints a single number across both arrows, which is Terna saying the addition is the same whichever way the power flows.
+
+Set beside the 2030 table, the shape does not change: the borders roughly double from 2,650 to 4,830 in the north and from 950 to 1,900 in the east, while the internal sections multiply several times over. The same reading holds at both horizons, and the 2040 numbers are the ones that would sit under a project built in the 2030s.
+
 Source: Terna, 2025 Target Capacity Assessment Report, 2025 edition, final document, March 2025, https://download.terna.it/terna/Terna_2025_Target_Capacity_Assessment_Report_8de8b587354370b.pdf, checked 25 December 2026.
