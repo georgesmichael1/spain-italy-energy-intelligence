@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-26T10:05+02:00",
-  "pass_no": 247,
+  "updated": "2026-12-26T20:10+02:00",
+  "pass_no": 253,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 871
+  "count": 872
  },
  "facts": [
   {
@@ -12199,6 +12199,20 @@
    "source_name": "Italy North LTTR design amendment, annex to CRE deliberation 2026-146, and Terna operator notice of 15 April 2026",
    "source_url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260710_2026-146_Conception_regionale_droits_LT_Italie_Nord_annexe_1.pdf",
    "published": "2026-07",
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "es-acc-nodes-by-subsystem",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Transmission nodes by subsystem and voltage, with those reserved for concurso",
+   "value": "SEPE 760, SEB 78, SEC 99",
+   "unit": "nodes",
+   "period": "base data 27 October 2026",
+   "note": "The report's summary table splits the 937 nodes three ways: peninsular 760 (218 at 400 kV, 540 at 220 kV and 2 below 220 kV), Balearic 78 (10, 68 and 0) and Canary 99 (16, 83 and 0). Nodes with a State Energy Secretariat resolution convening a concurso: 369 in the peninsula, 2 in the Balearics and none in the Canaries, 371 in total. Capacity available for applications by priority order: 26 peninsular, 6 Balearic and 9 Canary, 41 in total. No new node met the conditions for a concurso in this edition.",
+   "source_name": "Red Electrica, Aportacion de informacion por el Operador del Sistema segun el RD 1183/2020, edition of 3 November 2026 (base data 27 October 2026), published by MITECO",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026.pdf",
+   "published": "2026-11-03",
    "checked": "2026-12-26"
   }
  ],
