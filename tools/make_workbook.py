@@ -362,6 +362,24 @@ if len(ser) > 2:
                         it.write_number(b0 + 2 + i2, 2, p_["cost_marginal_meur_per_mw"], f_dec)
                     it.write_number(b0 + 2 + i2, 3, p_["bc_ratio"], f_dec)
                 it.merge_range(b0 + 3 + len(bcs["points"]), 0, b0 + 3 + len(bcs["points"]), 6, "A ratio below one is Terna's screen saying the increment's cost exceeds its measured benefit at that step. Read from the rendered page: the text layer shifts the cost column by a row on several lines.", f_small)
+                t40 = next((s_ for s_ in ser if s_["id"] == "it-tca-2040-capacity"), None)
+                if t40:
+                    agg = {}
+                    for p_ in t40["points"]:
+                        agg.setdefault(p_["section"], {}).setdefault(p_["scenario"], []).append(p_["mw"])
+                    c0 = b0 + 6 + len(bcs["points"])
+                    it.write(c0, 0, "Target transport capacity at 2040 (MW): DE 2040, NECP Slow 2040 and the value Terna adopts", f_section)
+                    for j, h in enumerate(["Border / section", "DE 2040", "NECP Slow 2040", "Adopted"]):
+                        it.write(c0 + 1, j, h, f_h)
+                    for i2, (sec, sc) in enumerate(agg.items()):
+                        it.write(c0 + 2 + i2, 0, sec.split(" (")[0], f_txt)
+                        for j, nm in [(1, "DE 2040"), (2, "NECP SLOW 2040"), (3, "UNIQUE VALUE")]:
+                            vals = sc[nm]
+                            if len(vals) == 1:
+                                it.write_number(c0 + 2 + i2, j, vals[0], f_dec)
+                            else:
+                                it.write_string(c0 + 2 + i2, j, " / ".join(str(v) for v in vals), f_txt)
+                    it.merge_range(c0 + 3 + len(agg), 0, c0 + 3 + len(agg), 6, "Where Terna prints one number across both direction arrows it is shown once; ITcn-ITn prints a pair, shown as left / right. The adopted value equals the NECP Slow figure on every row.", f_small)
         c10.set_x_axis({"num_font": {"rotation": -90, "size": 8}})
         c10.set_y_axis({"num_format": "#,##0", "major_gridlines": {"visible": True, "line": {"color": LINE}}})
         it.insert_chart(v0, 5, c10)
