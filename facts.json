@@ -12382,6 +12382,20 @@
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Regole%20operative%20DM%20FERX%20Definitivo%20-%20Parte%20A.pdf",
    "published": "2026-11-02",
    "checked": "2026-12-27"
+  },
+  {
+   "id": "es-acc-mudejar-margin-oct-nov",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Mudéjar 400: the access margin moved between the October and November operator annexes",
+   "value": "187 MW in the October annex, 327 MW in the November annex, on the WSCR margin column",
+   "unit": "MW",
+   "period": "annexes to the reports of 1 October and 3 November 2026 (base data 27 October 2026)",
+   "note": "Read from the two XLSX annexes, sheet Ficha Capacidades Generación, column Margen no ocupado under the short-circuit criterion, row MUDEJAR 400 (substation code 50395, Aragón). The same row carries 1,688 MW of nodal access capacity under that criterion and 3,096 MW under the static criterion, whose own margin moves with it, from 1,595 to 1,735 MW. What did not move is the part that decides whether anyone can apply: the total access margin stays at 154 MW, all of it flagged not available for applications to the transport grid, and every available-for-applications column stays at zero in both annexes, with the position limit at 600 MW and a margin of zero. So the 140 MW that appeared is a technical margin, not capacity released to the queue, and the two must not be read as one.",
+   "source_name": "Red Eléctrica, Anexo al informe al MITECO según RD 1183/2020, octubre 2026 and noviembre 2026, hoja Ficha Capacidades Generación",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
+   "published": "2026-11-03",
+   "checked": "2026-12-27"
   }
  ],
  "series": [
