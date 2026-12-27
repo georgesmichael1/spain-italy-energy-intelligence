@@ -21014,10 +21014,10 @@
    "id": "it-ferx-pc1-ftv-awarded-zonal",
    "title": "FER X first procedure, solar PV: capacity admitted by market zone, with GSE's own counterfactual without the locational coefficients",
    "unit": "MW",
-   "note": "Both columns are GSE's. Potenza ammessa is what the ranking admitted in each zone; the second column is what the same ranking would have admitted had the locational coefficients not applied, and the delta is GSE's own subtraction, kept as printed rather than recomputed here. Zone codes are the market zones as GSE prints them.",
+   "note": "Both columns are GSE's. Potenza ammessa is what the ranking admitted in each zone; the second column is what the same ranking would have admitted had the locational coefficients not applied, and the delta is GSE's own subtraction, kept as printed rather than recomputed here. Zone codes are the market zones as GSE prints them. Re-read on the rendered page on 27 December 2026 (pages 9 and 10 of the Riepilogo), every zone and the total confirmed as printed, together with the weighted average award price and the hypothetical one without the coefficients.",
    "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "points": [
     {
      "zone": "CALA",
@@ -21073,10 +21073,10 @@
    "id": "it-ferx-pc1-ftvnzia-awarded-zonal",
    "title": "FER X first procedure, solar PV NZIA: capacity admitted by market zone, with GSE's own counterfactual without the locational coefficients",
    "unit": "MW",
-   "note": "GSE's two columns and its own delta, as printed. Five zones only: Calabria and Sardegna took nothing in this procedure.",
+   "note": "GSE's two columns and its own delta, as printed. Five zones only: Calabria and Sardegna took nothing in this procedure. Re-read on the rendered page on 27 December 2026 (pages 9 and 10 of the Riepilogo), every zone and the total confirmed as printed, together with the weighted average award price and the hypothetical one without the coefficients.",
    "source_name": "GSE, Riepilogo risultati procedure competitive, bando 1 DM 18 giugno 2026 (FER X Definitivo), 22 dicembre 2026",
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM%20FERX%20Definitivo%20Risultati%20PC%202026_01.pdf",
-   "checked": "2026-12-24",
+   "checked": "2026-12-27",
    "points": [
     {
      "zone": "CNOR",
