@@ -12340,6 +12340,20 @@
    "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Graduatorie/DM_FERX-Definitivo_Graduatoria_PC_FTV_2026_01_Tabella2.pdf",
    "published": "2026-12-22",
    "checked": "2026-12-27"
+  },
+  {
+   "id": "it-ferx-ro-contingent-rule-location",
+   "country": "IT",
+   "theme": "market",
+   "metric": "FER X: where the contingent rules sit, and why a text fetch does not reach them",
+   "value": "Part B, section B.2.1 Contingenti di potenza, page 49 of the Regole Operative, version of 2 November 2026",
+   "unit": "document location",
+   "period": "version of 2 November 2026",
+   "note": "The Regole Operative set one minimum, one objective and one maximum contingent per procedure and technology, and the ranking that follows. A text fetch of the PDF returns its first 50,000 characters, which stops before section B.2.1, so the section has to be read as a rendered page or by paging the PDF. The open question it would settle is why GSE prints a maximum contingent of 1,400.4 MW for wind and 252.4 MW for NZIA solar beside awards of 1,423.0 and 254.4 MW in the same summary.",
+   "source_name": "GSE, Regole operative per la partecipazione alle procedure competitive, DM FER X Definitivo, Parte A, versione 2 novembre 2026",
+   "source_url": "https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Regole%20operative%20DM%20FERX%20Definitivo%20-%20Parte%20A.pdf",
+   "published": "2026-11-02",
+   "checked": "2026-12-27"
   }
  ],
  "series": [
