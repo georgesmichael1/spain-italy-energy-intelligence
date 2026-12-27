@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T20:15+02:00",
-  "pass_no": 265,
+  "updated": "2026-12-27T22:20+02:00",
+  "pass_no": 266,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 85,
+  "count": 86,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -948,6 +948,18 @@
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/519-2026-R-eel.pdf",
    "checked": "2026-12-25",
    "our_reading": "Most of this is a regulator tidying a period that ends next year. What matters for us is what it makes public rather than what it pays: congestion rents at the borders from the 2027 edition, and a target-capacity report with a date on it. The 30 million euro premium is Terna's incentive, not a developer's, and it rewards cheap capacity increments rather than new capacity as such, so it is not a promise that any particular section gets built. Whether the deferred connection-revenue procedure changes what a developer pays cannot be known until it closes; the honest position is that it is a track to watch, not a fact."
+  },
+  {
+   "id": "n-2026-12-22-italy-ferx-direct-prices",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "market",
+   "what": "ARERA set the awarded prices for plants of up to 1 MW that join the FER X scheme directly rather than through a competitive procedure, in deliberazione 509/2026/R/efr of 22 December 2026, published on 24 December with the table as annex 1. Solar PV: 77 EUR/MWh in the Sud, 81 in the Centro and 86 in the Nord, each split in the annex into a capital-cost and an operating-cost component. Wind up to 1 MW: 96. Hydro: 152 and 118 on an aqueduct, 188, 182 and 145 run-of-river by size, 125 on a basin. Gas from purification processes: 121 up to 300 kW and 101 from 300 to 1,000 kW, the two classes that carry a negative avoided cost of -39 EUR/MWh.",
+   "why": "This is the price an early-to-mid developer collects on a small plant without entering a competitive procedure at all, and until now the file had no figure for it. It also breaks a single national number into three: under the transitional scheme solar took 77 everywhere, and that is now only the southern figure, so the direct-access route pays most in the north while the FER X locational coefficients pay most in the south.",
+   "source_name": "ARERA, deliberazione 509/2026/R/efr of 22 December 2026, published 24 December 2026, with annex 1 (Tabella 1)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/509-26",
+   "checked": "2026-12-27",
+   "our_reading": "The north-south inversion is the interesting part: a 100 kW rooftop in Lombardia now takes 86 EUR/MWh from the scheme, nine euros above the southern figure, while a utility-scale project bidding into the competitive procedure faces a locational coefficient of zero in the same region. The two routes therefore reward opposite geographies, and which one a developer wants depends on whether the constraint is the grid or the price. The hydro classes are the least certain transcription in the store today: the markdown extraction of the annex misassigned the last two rows, so the figures above come from the layout extraction and the row labels on it."
   },
   {
    "id": "n-2026-12-23-it-portale-mercato",
