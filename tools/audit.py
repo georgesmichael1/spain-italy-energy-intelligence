@@ -7,6 +7,7 @@ Checks, in order:
   3. numeric values sit inside a plausible range for their unit
   4. series are well formed: every point has the same keys, and any period series has unique periods
   5. borders carry an id and a source
+  6. the store's own updated stamp is not older than the newest checked date it carries
 
 Exit code is 1 if anything fails, so it can gate a commit.
 """
@@ -71,6 +72,25 @@ def main():
         if "period" in points[0]:
             dups = [k for k, v in Counter(p["period"] for p in points).items() if v > 1]
             check(not dups, "series %s: duplicate periods %s" % (s.get("id"), dups))
+
+    # 6. The dashboard's freshness line reads meta.updated, so a stamp older than the
+    # newest check in the store makes the page claim to be staler than it is. Caught on
+    # 27 December 2026, when the stamp read 26 December through a day of edits.
+    checked_dates = []
+    for row in facts + news:
+        d = row.get("checked")
+        if isinstance(d, str) and len(d) >= 10:
+            checked_dates.append(d[:10])
+    for s in series:
+        d = s.get("checked")
+        if isinstance(d, str) and len(d) >= 10:
+            checked_dates.append(d[:10])
+    meta_updated = str((facts_doc.get("meta") or {}).get("updated") or "")[:10]
+    if checked_dates:
+        newest = max(checked_dates)
+        check(meta_updated >= newest,
+              "meta.updated (%s) is older than the newest checked date in the store (%s), so the dashboard's freshness line is wrong"
+              % (meta_updated, newest))
 
     print("facts %d, series %d, news %d, borders %d"
           % (len(facts), len(series), len(news), len(borders)))
