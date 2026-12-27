@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-27T16:15+02:00",
+  "updated": "2026-12-27T18:15+02:00",
   "pass_no": 253,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 872
