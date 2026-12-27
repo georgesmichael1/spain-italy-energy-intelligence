@@ -12396,6 +12396,20 @@
    "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Informes_Operador/2026/Noviembre_2026_Anexo.xlsx",
    "published": "2026-11-03",
    "checked": "2026-12-27"
+  },
+  {
+   "id": "it-mcd-rendiconto-list",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Italian capacity market: which rendiconti Terna has published, and which is missing",
+   "value": "rendiconti for the 2022, 2023, 2024, 2025, 2026 and 2027 delivery years; none for 2028",
+   "unit": "documents",
+   "period": "read on 27 December 2026",
+   "note": "Read from the capacity-market page in a browser, because the list is script-loaded and a text fetch of the page sees none of it. The 2028 delivery year has one document on the page, the esiti PDF (Terna_capacity_market_esiti_asta_2028), whose tables run by area and by category with no technology split and no contract term. The rendiconto is the document that carries the breakdown: the 2027 one has sections for capacity assigned by participant, new capacity assigned, the list of authorised new units, and capacity by area, category and participant, and it is published under article 11.3 of delibera 98/11 after checks with the ministry and ARERA. So the two open items on the 2028 auction, which awards took the fifteen-year term and how much solar cleared, wait on a document Terna has not yet published for that delivery year, and the page shows no date for it.",
+   "source_name": "Terna, mercato della capacità, elenco dei rendiconti degli esiti delle aste madri",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/mercato-capacita",
+   "published": "2026-12-22",
+   "checked": "2026-12-27"
   }
  ],
  "series": [
