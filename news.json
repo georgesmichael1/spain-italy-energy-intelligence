@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-28T04:25+02:00",
-  "pass_no": 269,
+  "updated": "2026-12-28T14:30+02:00",
+  "pass_no": 274,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 88,
+  "count": 89,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -992,6 +992,17 @@
    "our_reading": "This is the other half of the twenty-one reserved nodes in the store: the charge is why demand gave those connections back, and the resolution of 26 November is what happened to the capacity afterwards. For an IPP the relevant point is that the Spanish state now prices the holding of a connection rather than only its award, and that the price rises with voltage and with time. Generation permits are not caught by article 11, so this is not a charge on a solar or storage project; it is the regime that decides what a large demand connection at a node is worth to whoever holds it, which is the counterparty a generator with spare capacity at a node would be selling to.",
    "source_name": "Real Decreto-ley 7/2026, de 20 de marzo, BOE num. 71 of 21 March 2026, consolidated text (BOE-A-2026-6544)",
    "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-6544-consolidado.pdf",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "n-2026-12-23-it-weekly-price",
+   "date": "2026-12-23",
+   "country": "IT",
+   "theme": "price",
+   "what": "AleaSoft's weekly reading of the European day-ahead markets for 14 to 20 December, reported by pv magazine Italia on 23 December: Italy had the highest weekly average at 213,68 EUR/MWh and France the lowest at 144,39, with the other markets between 146,00 in the Nordic area and 172,35 in Britain. Italy's weekly average fell 9,4 per cent on the week, the second-largest fall after France's 9,8, and its highest price of the week was 238,83 EUR/MWh on 16 December. The week's lowest price was 27,27 EUR/MWh in Spain and Portugal on Sunday 20 December. TTF gas futures for the front month closed at 70,39 EUR/MWh on Monday 14 December and at a weekly high of 71,69 on Friday 18, still 4,0 per cent below the level of a week earlier.",
+   "our_reading": "Two things are worth having in the file from this week. The first is that the Italian premium over Spain has not gone away even in a week when every market fell: Italy's average is 213,68 against a Spanish and Portuguese low of 27,27 on the Sunday, and those are different measures, a weekly average against a single hour, so they are recorded side by side and not as a spread. The second is the gas number, because it is the one input that can close the gap: TTF front-month below 72 EUR/MWh while Italian power clears above 210 is the shape of a market priced by scarcity rather than by fuel. Neither point is a forecast and neither is a number of ours.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
    "checked": "2026-12-28"
   }
  ]

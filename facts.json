@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-28T12:30+02:00",
-  "pass_no": 273,
+  "updated": "2026-12-28T14:30+02:00",
+  "pass_no": 274,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 872
  },
@@ -12968,6 +12968,76 @@
    "source_name": "GSE, FER X Definitivo, Prezzi di aggiudicazione page",
    "source_url": "https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione",
    "published": "2026-12-28",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "it-weekly-avg-2026-12-20",
+   "country": "IT",
+   "theme": "price",
+   "metric": "Italy: weekly average day-ahead price, week of 14 to 20 December 2026",
+   "value": 213.68,
+   "unit": "EUR/MWh",
+   "period": "week of 14 to 20 December 2026",
+   "note": "The highest weekly average among the European markets AleaSoft reports for that week, against France's 144,39 as the lowest. The article gives no Spanish weekly average.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
+   "published": "2026-12-23",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "it-weekly-high-2026-12-16",
+   "country": "IT",
+   "theme": "price",
+   "metric": "Italy: highest hourly price of the week of 14 to 20 December 2026",
+   "value": 238.83,
+   "unit": "EUR/MWh",
+   "period": "16 December 2026",
+   "note": "The highest price of the week in the Italian market.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
+   "published": "2026-12-23",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "it-weekly-change-2026-12-20",
+   "country": "IT",
+   "theme": "price",
+   "metric": "Italy: week-on-week change in the weekly average, week of 14 to 20 December 2026",
+   "value": -9.4,
+   "unit": "per cent",
+   "period": "week of 14 to 20 December 2026",
+   "note": "The second-largest fall of the week after France's 9,8 per cent; the Nordic market fell least at 3,2 per cent. Printed as a fall of 9,4 per cent.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
+   "published": "2026-12-23",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "es-weekly-low-2026-12-20",
+   "country": "ES",
+   "theme": "price",
+   "metric": "Spain and Portugal: lowest price of the week of 14 to 20 December 2026",
+   "value": 27.27,
+   "unit": "EUR/MWh",
+   "period": "Sunday 20 December 2026",
+   "note": "The lowest price of the week across the markets AleaSoft reports, reached in the Spanish and Portuguese markets together on the Sunday.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
+   "published": "2026-12-23",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "fr-weekly-avg-2026-12-20",
+   "country": "FR",
+   "theme": "price",
+   "metric": "France: weekly average day-ahead price, week of 14 to 20 December 2026",
+   "value": 144.39,
+   "unit": "EUR/MWh",
+   "period": "week of 14 to 20 December 2026",
+   "note": "The lowest weekly average of the week among the markets reported, with the largest week-on-week fall at 9,8 per cent. Kept because the Italian price is read against it, not because France is part of the file's question.",
+   "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
+   "published": "2026-12-23",
    "checked": "2026-12-28"
   }
  ],
