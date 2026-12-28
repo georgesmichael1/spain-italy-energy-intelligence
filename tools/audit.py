@@ -8,6 +8,7 @@ Checks, in order:
   4. series are well formed: every point has the same keys, and any period series has unique periods
   5. borders carry an id and a source
   6. the store's own updated stamp is not older than the newest checked date it carries
+  7. every fact and series id the dashboard refers to exists in the store, so no page can render a blank
 
 Exit code is 1 if anything fails, so it can gate a commit.
 """
@@ -91,6 +92,21 @@ def main():
         check(meta_updated >= newest,
               "meta.updated (%s) is older than the newest checked date in the store (%s), so the dashboard's freshness line is wrong"
               % (meta_updated, newest))
+
+    # 7. the dashboard must not refer to an id the store does not hold: a missing one renders as a blank on the page
+    import os
+    import re
+    dash = "index.html"
+    if os.path.exists(dash):
+        page = open(dash, encoding="utf-8").read()
+        fact_ids = {r.get("id") for r in facts}
+        series_ids = {s.get("id") for s in series}
+        for ref in sorted(set(re.findall(r"fact\('([^']+)'\)", page))):
+            check(ref in fact_ids,
+                  "dashboard refers to fact '%s', which is not in facts.json, so that page renders a blank" % ref)
+        for ref in sorted(set(re.findall(r"id==='([^']+)'", page))):
+            check(ref in series_ids,
+                  "dashboard refers to series '%s', which is not in facts.json, so that page renders a blank" % ref)
 
     print("facts %d, series %d, news %d, borders %d"
           % (len(facts), len(series), len(news), len(borders)))
