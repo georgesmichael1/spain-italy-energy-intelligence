@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-28T02:30+02:00",
-  "pass_no": 268,
+  "updated": "2026-12-28T04:25+02:00",
+  "pass_no": 269,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 87,
+  "count": 88,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -981,6 +981,17 @@
    "our_reading": "This is demand capacity, not generation, and the distinction is the whole point: the list says where demand has walked away from a permit because the reserve charge was worth less to it than the connection, which is not the same as headroom for a plant. It belongs in the file because it is the only node-level access list Spain has published since the 20 November reset froze the map, and because it shows the mechanism that now prices a connection: a charge, a right to renounce, and a reservation for anything above 5 MW. The three transmission nodes are all in the south-east, Almeria and Murcia, which is where the store already carries the largest solar clusters, but nothing in the document says what will be built at them.",
    "source_name": "Secretaria de Estado de Energia, Resolucion de 26 de noviembre de 2026 giving publicity to the nodes and reserved demand access capacities under disposicion transitoria tercera of Real Decreto-ley 7/2026 (PDF, signed 26/11/2026 17:36:55)",
    "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Documents/Res%20reserva%20capacidad_DT3_RDL7_2026_Firmado.pdf",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "n-2026-03-21-es-capacity-reserve-charge",
+   "date": "2026-03-21",
+   "country": "ES",
+   "theme": "grid",
+   "what": "Real Decreto-ley 7/2026 of 20 March, in force since its publication on 21 March, puts a charge on holding a demand access and connection permit: for connection points at 1 kV and above, the power term of the transport and distribution tolls in the P1 period, for the holder's tariff segment, multiplied by a factor k set by the Secretary of State. The decree sets interim factors itself, 0,4 for segment 6.1 TD, 0,6 for 6.2, 1,0 for 6.3 and 1,5 for 6.4, rising every six months by 0,2, 0,3, 0,5 and 0,75 respectively. A three-month exemption applies at the start. The charge is an advance payment of the tolls, offset in full in the first year of activity and at 80 per cent of the total thereafter, adjusted by the ratio of contracted P1 power to permitted capacity, and not returned if capacity is cut before the access contract is signed. Disposicion transitoria tercera gave permit holders three months from entry into force to renounce without the economic guarantees of article 26 of Real Decreto 1183/2020 being executed, or to cut capacity once by more than half.",
+   "our_reading": "This is the other half of the twenty-one reserved nodes in the store: the charge is why demand gave those connections back, and the resolution of 26 November is what happened to the capacity afterwards. For an IPP the relevant point is that the Spanish state now prices the holding of a connection rather than only its award, and that the price rises with voltage and with time. Generation permits are not caught by article 11, so this is not a charge on a solar or storage project; it is the regime that decides what a large demand connection at a node is worth to whoever holds it, which is the counterparty a generator with spare capacity at a node would be selling to.",
+   "source_name": "Real Decreto-ley 7/2026, de 20 de marzo, BOE num. 71 of 21 March 2026, consolidated text (BOE-A-2026-6544)",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-6544-consolidado.pdf",
    "checked": "2026-12-28"
   }
  ]
