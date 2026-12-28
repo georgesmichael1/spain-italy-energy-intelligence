@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-28T14:30+02:00",
-  "pass_no": 274,
+  "updated": "2026-12-28T20:30+02:00",
+  "pass_no": 277,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 872
  },
@@ -13038,6 +13038,34 @@
    "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
    "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
    "published": "2026-12-23",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "es-capmarket-adjustment-auction",
+   "metric": "Service period and lead time of a Spanish capacity adjustment auction",
+   "value": "12 months, starting within a maximum of 12 months from the award",
+   "unit": "",
+   "period": "article 7.1.b",
+   "note": "Adjustment auctions exist to resolve coverage problems that the firm power secured in the main auctions will not cover, and only installations that meet the article's conditions may take part.",
+   "country": "ES",
+   "theme": "market",
+   "source_name": "Orden TED/966/2026, de 17 de septiembre, consolidated text (BOE-A-2026-19329), article 7",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+   "published": "2026-09-17",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "es-capmarket-main-coverage-year",
+   "metric": "What a Spanish main capacity auction's service period must contain",
+   "value": "at least one year in which a coverage problem has been identified under article 6",
+   "unit": "",
+   "period": "article 7.1.a",
+   "note": "The main auction's service period starts within a maximum of five years from the award and must include at least one year in which the system operator's coverage analyses have identified a coverage problem. The store's other rows carry the five-year lead time and the nine-year exceptional quota.",
+   "country": "ES",
+   "theme": "market",
+   "source_name": "Orden TED/966/2026, de 17 de septiembre, consolidated text (BOE-A-2026-19329), article 7",
+   "source_url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-19329-consolidado.pdf",
+   "published": "2026-09-17",
    "checked": "2026-12-28"
   }
  ],
