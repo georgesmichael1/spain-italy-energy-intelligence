@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-27T22:20+02:00",
-  "pass_no": 266,
+  "updated": "2026-12-28T02:30+02:00",
+  "pass_no": 268,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 86,
+  "count": 87,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -971,6 +971,17 @@
    "source_name": "Terna, operator news, 23 December 2026",
    "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/transition-damas-portale-mercato-test-uat-update",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "n-2026-11-26-es-dt3-reservadas",
+   "date": "2026-11-26",
+   "country": "ES",
+   "theme": "grid",
+   "what": "The Secretary of State for Energy published, in a resolution signed on 26 November 2026, the list of nodes and reserved demand access capacities released by holders of demand access and connection permits who renounced rather than bear the capacity-reserve charge of article 11 of Real Decreto-ley 7/2026. Twenty-one nodes are listed: three on the transmission network, TABERNAS 220 at 22,50 MW, BALSICAS 220 at 23,00 and TOTANA 400 at 159,00, and eighteen on distribution networks across ten autonomous communities, from ALCAZAR I in Ciudad Real at 80,00 MW down to SANGUESA 66.000 in Navarra at 6,00. From publication a four-month window opens for demand access applications at those nodes, after which the operators prioritise consumption installations classed as high priority under article 13.",
+   "our_reading": "This is demand capacity, not generation, and the distinction is the whole point: the list says where demand has walked away from a permit because the reserve charge was worth less to it than the connection, which is not the same as headroom for a plant. It belongs in the file because it is the only node-level access list Spain has published since the 20 November reset froze the map, and because it shows the mechanism that now prices a connection: a charge, a right to renounce, and a reservation for anything above 5 MW. The three transmission nodes are all in the south-east, Almeria and Murcia, which is where the store already carries the largest solar clusters, but nothing in the document says what will be built at them.",
+   "source_name": "Secretaria de Estado de Energia, Resolucion de 26 de noviembre de 2026 giving publicity to the nodes and reserved demand access capacities under disposicion transitoria tercera of Real Decreto-ley 7/2026 (PDF, signed 26/11/2026 17:36:55)",
+   "source_url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/electricidad/Documents/Res%20reserva%20capacidad_DT3_RDL7_2026_Firmado.pdf",
+   "checked": "2026-12-28"
   }
  ]
 }
