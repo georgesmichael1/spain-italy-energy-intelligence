@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-29T12:35+02:00",
-  "pass_no": 285,
+  "updated": "2026-12-29T14:35+02:00",
+  "pass_no": 286,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 872
+  "count": 952
  },
  "facts": [
   {
@@ -13220,6 +13220,118 @@
    "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
    "published": "2026-12-23",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-hv-energy",
+   "metric": "Italian general charge for renewable support (ASOS), energy term for 2027: high-voltage users, class 0",
+   "value": 3.5146,
+   "unit": "centesimi di euro per kWh",
+   "period": "from 1 January 2027",
+   "note": "As printed in Tabella 1 of the annex, row lettera g) 'Utenze in alta tensione', column quota energia: 3.5146 centesimi di euro per kWh. Class 0 means users that are not in any of the relief classes and are not energy-intensive firms; the relief classes (VALR1-3, ASOS1) carry their own tables, and Tabella 2 shows zero for the VALR classes.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas), Tabella 1 (xlsx annex)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/533-2026-R-com-TABELLE.xlsx",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-hv-power",
+   "metric": "Italian ASOS charge, power term for 2027: high-voltage users, class 0",
+   "value": 1284.36,
+   "unit": "centesimi di euro per kW per year",
+   "period": "from 1 January 2027",
+   "note": "Tabella 1, lettera g), column quota potenza: 1284.36 centesimi di euro per kW per year.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas), Tabella 1 (xlsx annex)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/533-2026-R-com-TABELLE.xlsx",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-hv-fixed",
+   "metric": "Italian ASOS charge, fixed term for 2027: high-voltage users, class 0",
+   "value": 1022071.8,
+   "unit": "centesimi di euro per withdrawal point per year",
+   "period": "from 1 January 2027",
+   "note": "Tabella 1, lettera g), column quota fissa: 1022071.8 centesimi di euro per punto di prelievo per year.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas), Tabella 1 (xlsx annex)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/533-2026-R-com-TABELLE.xlsx",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-aat-energy",
+   "metric": "Italian ASOS charge, energy term for 2027: very-high-voltage users below 380 kV, class 0",
+   "value": 3.5047,
+   "unit": "centesimi di euro per kWh",
+   "period": "from 1 January 2027",
+   "note": "Tabella 1, lettera h), column quota energia: 3.5047 centesimi di euro per kWh.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas), Tabella 1 (xlsx annex)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/533-2026-R-com-TABELLE.xlsx",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-aat380-energy",
+   "metric": "Italian ASOS charge, energy term for 2027: very-high-voltage users at or above 380 kV, class 0",
+   "value": 3.5047,
+   "unit": "centesimi di euro per kWh",
+   "period": "from 1 January 2027",
+   "note": "Tabella 1, lettera i), column quota energia: 3.5047 centesimi di euro per kWh, the same figure as lettera h) in this edition.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas), Tabella 1 (xlsx annex)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/533-2026-R-com-TABELLE.xlsx",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2027-destination",
+   "metric": "Where the Italian ASOS charge goes: 100 per cent to the account for new renewable and assimilated plants",
+   "value": "100 per cent of the ASOS component",
+   "unit": "per cent",
+   "period": "from 1 January 2027",
+   "note": "Article 1.7 of the deliberation: il 100% della componente ASOS e da destinare al Conto per nuovi impianti da fonti rinnovabili e assimilate. So the charge on consumption is the funding route for the renewable support the FER X auctions award.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-account-deficit-2027",
+   "metric": "Italian ASOS account: deficit estimated by ARERA at the end of 2027",
+   "value": 1.8,
+   "unit": "billion euro",
+   "period": "end of 2027 (estimate stated 28 December 2026)",
+   "note": "The deliberation's recitals say the estimates of the ASOS account's economic requirement for 2026 and 2027 have worsened against the September forecasts because of the rise in the PUN, and that the account shows a total deficit at the end of 2027 estimated at 1.8 billion euro. This is ARERA's estimate, not a published outturn.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-asos-2028-outlook",
+   "metric": "ARERA and GSE expectation for the ASOS account in 2028",
+   "value": "a very significant reduction in the account's charges",
+   "unit": "qualitative",
+   "period": "2028 (stated 28 December 2026)",
+   "note": "The recitals state that in 2028 GSE expects a very significant reduction in the ASOS account's charges, above all because of the end of the so-called Energy Release and the start of the restitution phase, and because of the application of contracts for difference to larger volumes. Kept as the regulator's stated expectation; no figure is given for it.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
+   "published": "2026-12-28",
    "checked": "2026-12-29"
   }
  ],

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-29T12:35+02:00",
-  "pass_no": 285,
+  "updated": "2026-12-29T14:35+02:00",
+  "pass_no": 286,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
   "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
@@ -1025,6 +1025,17 @@
    "our_reading": "This closes the loop on the capacity-reserve charge the file took from Real Decreto-ley 7/2026 in pass 269. The charge is the period-1 power term of the tolls for the holder's tariff segment multiplied by the factor k, so the 2027 toll values are its base: at the interim factors of 0,4, 0,6, 1,0 and 1,5 the charge per kW-year for the four high-voltage groups is now fully determined by two published documents, and the file does not compute it, it puts the two inputs side by side. Read with the charges order of the same week, the Spanish regulated bill for 2027 is now sourced in both halves.",
    "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "n-2026-12-28-it-asos-2027",
+   "date": "2026-12-28",
+   "country": "IT",
+   "theme": "price",
+   "what": "ARERA fixed the Italian general charges for 2027 in deliberation 533/2026/R/com of 28 December, in force from 1 January. For high-voltage users outside the relief classes the renewable-support component ASOS carries an energy term of 3.5146 centesimi di euro per kWh, a power term of 1284.36 centesimi per kW per year and a fixed term of 1022071.8 centesimi per withdrawal point per year; the very-high-voltage rows are 3.5047. Article 1.7 sends 100 per cent of ASOS to the account for new renewable and assimilated plants. The recitals put the ASOS account's deficit at the end of 2027 at an estimated 1.8 billion euro, worsened by the rise in the PUN, and say GSE expects a very significant fall in the account's charges in 2028 as the Energy Release ends and contracts for difference cover larger volumes. The same day's acts are 527/2026/R/eel on the TOPE refund to thermoelectric producers for gas withdrawals, 528/2026/R/com and 529/2026/E/eel.",
+   "our_reading": "This is the answer to the money half of the question, in the regulator's own figures. The Italian support an IPP collects is funded by a levy on Italian consumption, not by an export market: ASOS goes wholly to the new-renewables account, so the FER X premium is paid for by Italian bills. The account is running a deficit the regulator estimates at 1.8 billion euro by the end of 2027, and the relief it projects for 2028 comes from the Energy Release ending and from contracts for difference covering more volume, not from new money. For an entrant that means the scheme is solvent but stretched, and the 2027 levy is being set while the account is short: the risk to a FER X revenue line is a future revision of the mechanism, not a default this year. Read with the entry-route sheet, it also sharpens the difference between the two countries: Spain funds its capacity market through the tolls and its renewables through the market and PPAs, Italy funds renewables through a levy on its own demand.",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
    "checked": "2026-12-29"
   }
  ]
