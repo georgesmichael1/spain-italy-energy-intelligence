@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-29T14:35+02:00",
-  "pass_no": 286,
+  "updated": "2026-12-29T16:32+02:00",
+  "pass_no": 287,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 952
+  "count": 954
  },
  "facts": [
   {
@@ -13330,6 +13330,34 @@
    "country": "IT",
    "theme": "policy",
    "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-dl21-2026-art3-benefit-2026",
+   "metric": "Benefit under article 3, comma 1, of decree-law 21/2026 as quantified for 2026 in the decree's technical report",
+   "value": 469.6,
+   "unit": "million euro",
+   "period": "2026",
+   "note": "The deliberation's recitals state that the benefits under article 3, comma 1, of decree-law 21/2026 were quantified for 2026 in the technical report to the decree-law at 469.6 million euro, and that the reduction of the ASOS rates for the beneficiary users was applied through the element A21/26SOS under article 2, comma 8, and article 3, comma 3, of that decree-law. ARERA is quoting the technical report, not publishing an outturn.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, recitals quoting the technical report to decreto-legge 21/2026",
+   "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
+   "published": "2026-12-28",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "it-dl21-2026-art3-benefit-2027",
+   "metric": "Benefit under article 3, comma 1, of decree-law 21/2026 as quantified for 2027 in the decree's technical report",
+   "value": 545.4,
+   "unit": "million euro",
+   "period": "2027",
+   "note": "The same recital gives the 2027 figure: 545.4 million euro, quantified in the technical report to decree-law 21/2026. The recital also states that the financial benefits under article 2, comma 7, of the same decree-law, which came from bringing forward the payment of the ASOS and ARIM components under deliberation 91/2026/R/eel, apply only in 2026 and are cancelled for 2027.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, recitals quoting the technical report to decreto-legge 21/2026",
    "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
    "published": "2026-12-28",
    "checked": "2026-12-29"
