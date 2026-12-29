@@ -9,6 +9,11 @@ Checks, in order:
   5. borders carry an id and a source
   6. the store's own updated stamp is not older than the newest checked date it carries
   7. every fact and series id the dashboard refers to exists in the store, so no page can render a blank
+  8. no two facts describe the same subject twice: a repeated metric text with a different value is a store that
+     argues with itself, which is worse than a missing row
+  9. near-duplicate subjects are printed for review, not failed: two rows one distinguishing word apart are
+     legitimate (a row for 'below 380 kV' beside one for 'at or above 380 kV') and only a reader can tell
+ 10. no row claims a check date earlier than its own publication date
 
 Exit code is 1 if anything fails, so it can gate a commit.
 """
@@ -93,6 +98,50 @@ def main():
               "meta.updated (%s) is older than the newest checked date in the store (%s), so the dashboard's freshness line is wrong"
               % (meta_updated, newest))
 
+    # 8. one subject, one row. Two rows with the same metric text and country but different values means the
+    # store holds the same fact twice under different wording, and a reader cannot tell which to believe.
+    import re as _re
+
+    def norm(text):
+        return _re.sub(r"[^a-z0-9 ]", " ", (text or "").lower()).split()
+
+    seen = {}
+    for row in facts:
+        key = (row.get("country"), " ".join(norm(row.get("metric"))), " ".join(norm(row.get("period"))))
+        if not key[1]:
+            continue
+        prev = seen.get(key)
+        if prev is None:
+            seen[key] = row
+        elif str(prev.get("value")) != str(row.get("value")):
+            check(False, "facts: '%s' and '%s' carry the same metric text with different values (%s vs %s)"
+                  % (prev.get("id"), row.get("id"), prev.get("value"), row.get("value")))
+
+    # 9. near-duplicates, printed only. Jaccard on the metric words, same country and unit.
+    near = []
+    rows = [r for r in facts if r.get("metric")]
+    for i in range(len(rows)):
+        a = set(norm(rows[i].get("metric")))
+        if len(a) < 3:
+            continue
+        for j in range(i + 1, len(rows)):
+            if rows[i].get("country") != rows[j].get("country") or rows[i].get("unit") != rows[j].get("unit"):
+                continue
+            if " ".join(norm(rows[i].get("period"))) != " ".join(norm(rows[j].get("period"))):
+                continue
+            b = set(norm(rows[j].get("metric")))
+            if len(b) < 3:
+                continue
+            jac = len(a & b) / len(a | b)
+            if jac >= 0.8 and rows[i].get("id") != rows[j].get("id"):
+                near.append((round(jac, 2), rows[i].get("id"), rows[j].get("id")))
+
+    # 10. a row cannot have been checked before it was published
+    for row in facts + news:
+        pub, chk = str(row.get("published") or "")[:10], str(row.get("checked") or "")[:10]
+        if _re.match(r"^\d{4}-\d{2}-\d{2}$", pub) and _re.match(r"^\d{4}-\d{2}-\d{2}$", chk):
+            check(chk >= pub, "%s: checked %s is earlier than published %s" % (row.get("id"), chk, pub))
+
     # 7. the dashboard must not refer to an id the store does not hold: a missing one renders as a blank on the page
     import os
     import re
@@ -107,6 +156,11 @@ def main():
         for ref in sorted(set(re.findall(r"id==='([^']+)'", page))):
             check(ref in series_ids,
                   "dashboard refers to series '%s', which is not in facts.json, so that page renders a blank" % ref)
+
+    if near:
+        print("near-duplicate subjects to review (same country and unit, metric wording 80%% or more shared):")
+        for jac, a, b in sorted(near, reverse=True)[:20]:
+            print("  %.2f  %s  /  %s" % (jac, a, b))
 
     print("facts %d, series %d, news %d, borders %d"
           % (len(facts), len(series), len(news), len(borders)))
