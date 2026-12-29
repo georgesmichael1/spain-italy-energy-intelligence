@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-29T10:35+02:00",
-  "pass_no": 284,
+  "updated": "2026-12-29T12:35+02:00",
+  "pass_no": 285,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 90,
+  "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -1014,6 +1014,17 @@
    "our_reading": "This is the regulated bill that sits beside the tolls, and its relevance to this file is narrow but real: the energy term falls on consumption, so it prices the electricity a battery draws from the grid and the demand a data centre takes, and it does not touch a generator's output. With the DT3 charge on holding a demand permit already in the store, the Spanish side now has both halves of what a connection costs a consumer: the charge for holding it and the charge for using it. The order does not assign segments to installations, so the file keeps the three energy terms side by side rather than picking one.",
    "source_name": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema electrico y diversos costes regulados para el ejercicio 2027, BOE num. 322 of 29 December 2026 (BOE-A-2026-27419)",
    "source_url": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27419.pdf",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "n-2026-12-23-es-tolls-2027",
+   "date": "2026-12-23",
+   "country": "ES",
+   "theme": "price",
+   "what": "The CNMC set the Spanish electricity transport and distribution access tolls for 2027 in a resolution of 23 December, applicable from 1 January. For the high-voltage tariff groups the combined power term in period 1 is 21,334525 EUR per kW-year in 6.1 TD, 15,714112 in 6.2 TD, 10,429987 in 6.3 TD and 5,895784 in 6.4 TD, with the energy terms set separately by period.",
+   "our_reading": "This closes the loop on the capacity-reserve charge the file took from Real Decreto-ley 7/2026 in pass 269. The charge is the period-1 power term of the tolls for the holder's tariff segment multiplied by the factor k, so the 2027 toll values are its base: at the interim factors of 0,4, 0,6, 1,0 and 1,5 the charge per kW-year for the four high-voltage groups is now fully determined by two published documents, and the file does not compute it, it puts the two inputs side by side. Read with the charges order of the same week, the Spanish regulated bill for 2027 is now sourced in both halves.",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
    "checked": "2026-12-29"
   }
  ]

@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-29T10:35+02:00",
-  "pass_no": 284,
+  "updated": "2026-12-29T12:35+02:00",
+  "pass_no": 285,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 872
  },
@@ -13150,6 +13150,76 @@
    "source_name": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema electrico y diversos costes regulados para el ejercicio 2027, BOE num. 322 of 29 December 2026 (BOE-A-2026-27419)",
    "source_url": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27419.pdf",
    "published": "2026-12-29",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "es-tolls-2027-instrument",
+   "metric": "Instrument setting the Spanish electricity network access tolls for 2027",
+   "value": "CNMC resolution of 23 December 2026",
+   "unit": "",
+   "period": "tolls applicable from 1 January 2027",
+   "note": "Sets the transport, distribution and combined transport-and-distribution tolls, power and energy terms, by tariff group and by period, for 2027. The tolls are the network half of the regulated bill; the charges order published the same week is the other half.",
+   "country": "ES",
+   "theme": "price",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "published": "2026-12-23",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "es-tolls-2027-61-power-p1",
+   "metric": "Spanish combined transport and distribution toll, 6.1 TD, period 1: power term for 2027",
+   "value": 21.334525,
+   "unit": "EUR per kW-year",
+   "period": "from 1 January 2027",
+   "note": "As printed in the resolution's table of combined transport and distribution power terms: 6.1 TD, period 1, 21,334525 euros per kW-year. This is the value the capacity-reserve charge of Real Decreto-ley 7/2026 article 11 is built on: that charge is the power term of the tolls in period P1 for the holder's tariff segment multiplied by the factor k.",
+   "country": "ES",
+   "theme": "price",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "published": "2026-12-23",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "es-tolls-2027-62-power-p1",
+   "metric": "Spanish combined transport and distribution toll, 6.2 TD, period 1: power term for 2027",
+   "value": 15.714112,
+   "unit": "EUR per kW-year",
+   "period": "from 1 January 2027",
+   "note": "As printed: 6.2 TD, period 1, 15,714112 euros per kW-year.",
+   "country": "ES",
+   "theme": "price",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "published": "2026-12-23",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "es-tolls-2027-63-power-p1",
+   "metric": "Spanish combined transport and distribution toll, 6.3 TD, period 1: power term for 2027",
+   "value": 10.429987,
+   "unit": "EUR per kW-year",
+   "period": "from 1 January 2027",
+   "note": "As printed: 6.3 TD, period 1, 10,429987 euros per kW-year.",
+   "country": "ES",
+   "theme": "price",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "published": "2026-12-23",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "es-tolls-2027-64-power-p1",
+   "metric": "Spanish combined transport and distribution toll, 6.4 TD, period 1: power term for 2027",
+   "value": 5.895784,
+   "unit": "EUR per kW-year",
+   "period": "from 1 January 2027",
+   "note": "As printed: 6.4 TD, period 1, 5,895784 euros per kW-year.",
+   "country": "ES",
+   "theme": "price",
+   "source_name": "CNMC, Resolucion de 23 de diciembre de 2026 setting the electricity transport and distribution access tolls applicable from 1 January 2027 (BOE-A-2026-27471)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471",
+   "published": "2026-12-23",
    "checked": "2026-12-29"
   }
  ],
