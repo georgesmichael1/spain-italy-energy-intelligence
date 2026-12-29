@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-28T14:30+02:00",
-  "pass_no": 274,
+  "updated": "2026-12-29T10:35+02:00",
+  "pass_no": 284,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 89,
+  "count": 90,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
@@ -1004,6 +1004,17 @@
    "source_name": "AleaSoft weekly European electricity market analysis, reported by pv magazine Italia, 23 December 2026",
    "source_url": "https://www.pv-magazine.it/2026/12/23/mercato-elettrico-italiano-torna-il-piu-caro-prezzi-in-diminuzione/",
    "checked": "2026-12-28"
+  },
+  {
+   "id": "n-2026-12-29-es-charges-2027",
+   "date": "2026-12-29",
+   "country": "ES",
+   "theme": "price",
+   "what": "The BOE published on 29 December Orden TED/1395/2026 of 23 December, setting the Spanish electricity system charges and various regulated costs for 2027, applicable from 1 January. The charges are set by tariff segment and by period: in segment 1 the power term is 4,194775 EUR per kW-year in period 1 and the energy term is 0,061581 EUR per kWh, against 0,034330 EUR per kWh in segment 2 and 0,018667 in segment 3. The order also fixes the prices for the 2 VE and 3 VE segments and the unit prices that finance the capacity payments.",
+   "our_reading": "This is the regulated bill that sits beside the tolls, and its relevance to this file is narrow but real: the energy term falls on consumption, so it prices the electricity a battery draws from the grid and the demand a data centre takes, and it does not touch a generator's output. With the DT3 charge on holding a demand permit already in the store, the Spanish side now has both halves of what a connection costs a consumer: the charge for holding it and the charge for using it. The order does not assign segments to installations, so the file keeps the three energy terms side by side rather than picking one.",
+   "source_name": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema electrico y diversos costes regulados para el ejercicio 2027, BOE num. 322 of 29 December 2026 (BOE-A-2026-27419)",
+   "source_url": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27419.pdf",
+   "checked": "2026-12-29"
   }
  ]
 }
