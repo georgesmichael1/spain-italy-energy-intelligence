@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-30T14:45+02:00",
-  "pass_no": 298,
+  "updated": "2026-12-30T16:45+02:00",
+  "pass_no": 299,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 965
+  "count": 967
  },
  "facts": [
   {
@@ -13514,6 +13514,34 @@
    "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
    "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "es-connection-payment-generation",
+   "metric": "Spanish connection: payment a generation permit holder must make towards the network works",
+   "value": "10 per cent of the value of the investment in the network works, within no more than 12 months of obtaining the permits, at connection points above 36 kV",
+   "unit": "per cent of the investment, as printed",
+   "period": "disposición adicional tercera, apartado 2, in force",
+   "note": "RDL 15/2018, DA3.2: at points above 36 kV where all or part of the works in the transport or distribution networks must be borne by the access and connection permit holders and executed by the operator, the holders must pay the network owner ten per cent of the value of the investment, within no more than 12 months from obtaining the permits. The paragraph adds that the percentage and the term may be changed by royal decree, and that if the amount is not paid within the term the access and connection permits lapse. RD 1183/2020 article 24 applies this to generation by reference, and article 25 sets the same ten per cent for demand permits.",
+   "country": "ES",
+   "theme": "policy",
+   "source_name": "Real Decreto-ley 15/2018, consolidated text, disposición adicional tercera (BOE-A-2018-13593)",
+   "source_url": "https://www.boe.es/buscar/pdf/2018/BOE-A-2018-13593-consolidado.pdf",
+   "published": "2018-10-06",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "es-connection-commission-contract",
+   "metric": "Spanish connection: the contract a generation permit holder signs for the network works, and when",
+   "value": "within four months of the later of the 10 per cent payment and the prior administrative authorisation, a project-commission contract with the network owner covering the additional payments for the works",
+   "unit": "rule, as printed",
+   "period": "disposición adicional tercera, apartado 3, in force",
+   "note": "RDL 15/2018, DA3.3. The contract covers the payments additional to the ten per cent, for the development and execution of the network installation by the operator, which the connecting party must fund. On withdrawal the applicant recovers what it has paid except the non-recoverable costs the operator has incurred, and the permits lapse. DA3.6 adds that failure to comply with apartados 2, 3 and 5 for reasons attributable to the interested party triggers execution of the guarantees lodged for the access application.",
+   "country": "ES",
+   "theme": "policy",
+   "source_name": "Real Decreto-ley 15/2018, consolidated text, disposición adicional tercera (BOE-A-2018-13593)",
+   "source_url": "https://www.boe.es/buscar/pdf/2018/BOE-A-2018-13593-consolidado.pdf",
+   "published": "2018-10-06",
    "checked": "2026-12-30"
   }
  ],
