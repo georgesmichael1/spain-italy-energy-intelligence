@@ -14,7 +14,7 @@ Checks, in order:
   9. near-duplicate subjects are printed for review, not failed: two rows one distinguishing word apart are
      legitimate (a row for 'below 380 kV' beside one for 'at or above 380 kV') and only a reader can tell
  10. no row claims a check date earlier than its own publication date
- 11. every row id the README names in backticks exists in the store, so a citation on the page can be followed
+ 11. every row id the README or a note names in backticks exists in the store, so a citation can be followed
 
 Exit code is 1 if anything fails, so it can gate a commit.
 """
@@ -160,12 +160,14 @@ def main():
 
     # 11. the README cites rows by id in backticks. A citation to a row that does not exist is a dead end for a reader
     # who wants to check a line, so it fails the audit rather than sitting there looking authoritative.
-    readme = "README.md"
-    if os.path.exists(readme):
-        page = open(readme, encoding="utf-8").read()
-        known = {r.get("id") for r in facts} | {s.get("id") for s in series} | {r.get("id") for r in borders}
+    known = {r.get("id") for r in facts} | {s.get("id") for s in series} | {r.get("id") for r in borders}
+    cited = ["README.md"] + sorted(__import__("glob").glob("notes/*.md"))
+    for doc in cited:
+        if not os.path.exists(doc):
+            continue
+        page = open(doc, encoding="utf-8").read()
         for ref in sorted(set(_re.findall(r"`([a-z]{2}-[a-z0-9][a-z0-9-]{3,})`", page))):
-            check(ref in known, "README cites '%s', which is not a row id in the store, so the citation is a dead end" % ref)
+            check(ref in known, "%s cites '%s', which is not a row id in the store, so the citation is a dead end" % (doc, ref))
 
     if near:
         print("near-duplicate subjects to review (same country and unit, metric wording 80%% or more shared):")
