@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-30T16:45+02:00",
-  "pass_no": 299,
+  "updated": "2026-12-30T18:45+02:00",
+  "pass_no": 300,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 967
+  "count": 969
  },
  "facts": [
   {
@@ -13542,6 +13542,34 @@
    "source_name": "Real Decreto-ley 15/2018, consolidated text, disposición adicional tercera (BOE-A-2018-13593)",
    "source_url": "https://www.boe.es/buscar/pdf/2018/BOE-A-2018-13593-consolidado.pdf",
    "published": "2018-10-06",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "es-permit-lapse-terms",
+   "metric": "Spanish access and connection permits: the terms on which a generation permit lapses",
+   "value": "five years from obtaining the permit to obtain the exploitation authorisation, extendable at the holder's request to twelve years for pumped hydro and nine for offshore wind; and lapse if an operating plant ceases injecting for more than three years for reasons attributable to the holder other than a temporary closure",
+   "unit": "years, as printed",
+   "period": "Real Decreto 1183/2020 article 26.1, in force",
+   "note": "Article 26.1, which applies article 33.8 of Law 24/2013 and article 1 of Real Decreto-ley 23/2020. For permits obtained between 28 December 2013 and the entry into force of RDL 23/2020 the terms run from that entry into force. Article 26.2 adds that breach of the administrative milestones of article 1 of RDL 23/2020 also causes lapse, and article 26.4 that failure to make the payments under article 24 causes it. The store's separate row for the five-year life of a permit carries the base term; this row carries the extensions and the cessation rule.",
+   "country": "ES",
+   "theme": "policy",
+   "source_name": "Real Decreto 1183/2020, consolidated text, article 26 (BOE-A-2020-17278)",
+   "source_url": "https://www.boe.es/buscar/pdf/2020/BOE-A-2020-17278-consolidado.pdf",
+   "published": "2020-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "es-permit-lapse-demand",
+   "metric": "Spanish demand permits: the automatic lapse rule at connection points of 1 kV and above",
+   "value": "automatic lapse if within five years the holder has not signed an access contract for at least 50 per cent of the granted capacity in some period, and the contract is not kept for at least three years at that capacity or more; the part of the capacity never contracted lapses as well",
+   "unit": "rule, as printed",
+   "period": "Real Decreto 1183/2020 article 26.5, in force",
+   "note": "Article 26.5, applying article 33.8 of Law 24/2013, for demand connection points at 1 kV or above. The five years run from the grant of the access permit. The paragraph also provides that the part of the granted capacity for which no access contract is signed lapses, measured as the difference between the total capacity originally granted and the highest contracted power. This is the rule that sits behind the demand-side picture in this file: a demand permit that is not used is not held indefinitely, which is why the reserved nodes and the four-month window matter.",
+   "country": "ES",
+   "theme": "policy",
+   "source_name": "Real Decreto 1183/2020, consolidated text, article 26 (BOE-A-2020-17278)",
+   "source_url": "https://www.boe.es/buscar/pdf/2020/BOE-A-2020-17278-consolidado.pdf",
+   "published": "2020-12-30",
    "checked": "2026-12-30"
   }
  ],
