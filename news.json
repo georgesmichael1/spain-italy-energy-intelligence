@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-29T14:35+02:00",
-  "pass_no": 286,
+  "updated": "2026-12-30T08:40+02:00",
+  "pass_no": 295,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
   "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
@@ -1037,6 +1037,17 @@
    "source_name": "ARERA, delibera 533/2026/R/com of 28 December 2026, updating the tariff components covering the general charges from 1 January 2027 (electricity and gas)",
    "source_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/533-26",
    "checked": "2026-12-29"
+  },
+  {
+   "id": "n-2026-12-30-es-capacity-convocatoria-not-in-2026",
+   "date": "2026-12-30",
+   "country": "ES",
+   "theme": "policy",
+   "what": "The last BOE edition of 2026, num. 323 of 30 December, carries two energy items and neither is the one the market was waiting for: a resolution of 21 December approving the 2027 consumption profile and settlement method for small metering points (BOE-A-2026-27476) and the gas last-resort tariff of 23 December (BOE-A-2026-27477). There is no resolution convening a capacity auction, and no order convening access concursos. The framework order has been in force since 17 September 2026 and the operating procedure was published on 22 December; what is missing is the auction resolution itself, which sets the price caps, the firmness coefficients, the technology quotas and the service period.",
+   "our_reading": "This settles the date question for the year: the first Spanish capacity auction will not be convened in 2026, and the concursos order will not be in force before January. It does not change the framework, and it does not make the scheme late in any formal sense, because the order sets no auction date. What it does change is what can be underwritten this month: a Spanish business case cannot include capacity revenue until that resolution exists, and the firmness coefficients inside it are the numbers that size the payment. For an entrant the practical consequence is that the Spanish side of the file has no live auction to prepare for, while the Italian side has a hard gate on 7 January, which is where the next month's work should go.",
+   "source_name": "BOE, sumario del diario num. 323 of 30 December 2026 (BOE-S-2026-323), read through the open-data endpoint",
+   "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
+   "checked": "2026-12-30"
   }
  ]
 }

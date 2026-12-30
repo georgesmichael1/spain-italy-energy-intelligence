@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-29T20:35+02:00",
-  "pass_no": 289,
+  "updated": "2026-12-30T08:40+02:00",
+  "pass_no": 295,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 956
+  "count": 957
  },
  "facts": [
   {
@@ -13389,6 +13389,20 @@
    "source_url": "https://www.terna.it/it/media/comunicati-stampa/dettaglio/esiti-asta-2028-capacity-market",
    "published": "2026-12-22",
    "checked": "2026-12-29"
+  },
+  {
+   "id": "es-boe-2026-12-30-energy-items",
+   "metric": "Energy content of the last BOE edition of 2026, the edition that would have carried the capacity-market convocatoria",
+   "value": "two MITECO resolutions and nothing else on electricity or gas: the 2027 consumption profile and settlement method for type 4 and 5 metering points without hourly records (BOE-A-2026-27476), and the gas last-resort tariff (BOE-A-2026-27477). No resolution convening a capacity auction, and no order convening access concursos",
+   "unit": "edition contents",
+   "period": "BOE num. 323, 30 December 2026",
+   "note": "Checked twice: the open-data endpoint returns 126 items for the edition and the sumario PDF (BOE-S-2026-323) lists 124 documents, and in both the whole of the MITECO section is those two resolutions. The edition's own text was searched for subasta, mercado de capacidad, coeficiente de firmeza, concurso de capacidad and capacidad de acceso: no occurrence. So the year ends with the capacity-market convocatoria unpublished and the access-concursos order not in force, and neither is a matter of a missing link or a bad file name.",
+   "country": "ES",
+   "theme": "policy",
+   "source_name": "BOE, sumario del diario num. 323 of 30 December 2026 (BOE-S-2026-323), read through the open-data endpoint",
+   "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
   }
  ],
  "series": [
