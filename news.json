@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-30T08:40+02:00",
-  "pass_no": 295,
+  "updated": "2026-12-31T00:45+02:00",
+  "pass_no": 303,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
   "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
@@ -1048,6 +1048,17 @@
    "source_name": "BOE, sumario del diario num. 323 of 30 December 2026 (BOE-S-2026-323), read through the open-data endpoint",
    "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
    "checked": "2026-12-30"
+  },
+  {
+   "id": "n-2026-12-28-arera-opens-connection-revision",
+   "date": "2026-12-28",
+   "country": "IT",
+   "theme": "policy",
+   "what": "ARERA opened on 28 December, in deliberation 531/2026/R/eel published the next day, a proceeding to rewrite the Italian connection rules, merging the TIC for withdrawal points and the TICA for generation into a single text, with a deadline of 31 December 2027. The same deliberation changes one rule immediately, in derogation of the TICA: network operators reserve capacity only when the applicant communicates that it holds the enabling title (PAS or AU) or has completed the free-activity formalities, within 3 working days of the start of works in free-activity cases and by the day after publication in PAS and AU cases, with distributors following the same chronological criterion by publication date that ministerial decree 291/26 sets for Terna. From 11 January 2027 connection solutions to the national transmission network lose effectiveness if they include at least one RTN work whose PTO Terna has not validated. Terna must start the open season by 1 March 2027, publishing the preliminary Offerta at least thirty days earlier and updating it by that date, with the Offerta republished at least quarterly.",
+   "our_reading": "This is the act the file has been waiting for since 1 December, and it does two different things at once. The proceeding is the long game: a single connection text covering withdrawal and injection points, with storage, offshore wind, data centres and cold ironing named as the new user types, and a deadline a year out. The immediate change is the one that matters to a developer this quarter: capacity is no longer reserved while a project waits for its authorisation, it is reserved when the authorisation exists, and the order is the publication date of the permit. That makes the Italian connection a race decided in the permitting queue rather than the connection queue, and it puts a hard date on anyone holding a solution with an unvalidated RTN work: 11 January 2027. Read with the 1 March open season deadline, the Italian route now has a timetable rather than a hope, and the two dates to work to are those two.",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "checked": "2026-12-31"
   }
  ]
 }

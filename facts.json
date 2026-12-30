@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-30T18:45+02:00",
-  "pass_no": 300,
+  "updated": "2026-12-31T00:45+02:00",
+  "pass_no": 303,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 969
+  "count": 975
  },
  "facts": [
   {
@@ -13571,6 +13571,90 @@
    "source_url": "https://www.boe.es/buscar/pdf/2020/BOE-A-2020-17278-consolidado.pdf",
    "published": "2020-12-30",
    "checked": "2026-12-30"
+  },
+  {
+   "id": "it-conn-revision-opened",
+   "metric": "ARERA's revision of the Italian connection rules: the proceeding, its scope and its deadline",
+   "value": "a proceeding to reform both the TIC (withdrawal connections) and the TICA (generation connections), converging them into a single Testo Integrato delle Connessioni alle Reti Elettriche (TICR-E), to be concluded by 31 December 2027",
+   "unit": "rule, as printed",
+   "period": "deliberation of 28 December 2026, published 29 December 2026",
+   "note": "Deliberation 531/2026/R/eel, punto 1. The stated aims are to simplify connection procedures and cut connection times, especially for small generation and storage and for self-consumption upgrades; to account for new user types, naming small and large storage, offshore renewables, medium and large data centres, electric-vehicle charging and cold ironing in ports; to align with d.lgs 190/24 and the SUER platform; to extend the anti-virtual-saturation rules to withdrawal users such as data centres; to transpose d.lgs 3/26 on flexible connection agreements; and to merge TIC and TICA into one text covering points that are both withdrawal and injection. Punto 3 fixes the conclusion at 31 December 2027. This is the act the open item on the TICA revision was waiting for: 464/2026/R/eel of 1 December said the proceeding would be opened by a subsequent act, and this is it.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-reservation-on-authorisation",
+   "metric": "Italian connection: the rule that changes immediately, capacity reserved only once the authorisation exists",
+   "value": "network operators reserve capacity only when the applicant communicates that it holds the enabling title (PAS or AU under articles 8 and 9 of d.lgs 190/24) or the Modello Unico semplificato, or has completed the article 7 formalities for free-activity cases; within 3 working days of the start of works in free-activity cases, and by the day after publication in PAS and AU cases",
+   "unit": "rule, as printed",
+   "period": "in force from the deliberation of 28 December 2026",
+   "note": "Deliberation 531/2026/R/eel, punto 4, letters a) and b), adopted in derogation of the TICA in force. Letter c) adds that distributors must reserve capacity on the same chronological criterion of the date of publication of the authorisations that ministerial decree 291/26 sets for Terna. Letter d) covers what happens when an STMG loses feasibility after the reservation is definitively assigned: the operator tells the interested parties and the permitting administrations, the distributors issue a new STMG within the timings of TICA commi 33.4 and 33.5, and Terna lets the holders of the lapsed STMG choose a new solution through the open-season portal. The consequence for an entrant is that a connection can no longer be held without a permit, and the order is the permit's publication date.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-solutions-lapse-2027-01-11",
+   "metric": "Italian connection: the date on which connection solutions already issued lose effectiveness",
+   "value": "11 January 2027, for connection solutions to the national transmission network that include at least one RTN work whose PTO has not already been validated by Terna",
+   "unit": "date, as printed",
+   "period": "deliberation of 28 December 2026, punto 5, letter a)",
+   "note": "Punto 5, letter a), applying article 10-bis, comma 3, of d.lgs 190/24. The same date is when the terms for the communications under article 10, commi 1, 2 and 4, of ministerial decree 291/26 start to run. Punto 9 keeps that lapse rule intact and applies the new regulatory provisions to all connection requests in force at Terna and to all STMG issued by distributors after the deliberation enters into force.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-open-season-start-deadline",
+   "metric": "Italian open season: the date by which Terna must start it, and what has to be published first",
+   "value": "the open season starts by 1 March 2027; the preliminary Offerta is published at least thirty days before it starts, using the methodology Terna sent to ARERA on 17 December 2026, and is updated by 1 March 2027",
+   "unit": "dates, as printed",
+   "period": "deliberation of 28 December 2026, punto 6",
+   "note": "Punto 6, letters b), c) and d). The preliminary Offerta may be published even without the detail of the actual and prospective territorial occupation of the connection requests and RTN works, and must be updated by 1 March 2027 with any further RTN works Terna judges necessary under article 10-bis, comma 4, of d.lgs 190/24 and article 4, comma 3, of ministerial decree 291/26. Punto 7 requires Terna to put the methodology to public consultation at the same time as it publishes the preliminary Offerta, and any changes from the consultation apply from the first useful update of the Offerta after the methodology is approved, and can only add or improve on the first offers.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-offer-quarterly",
+   "metric": "Italian open season: how often the offer of connection capacity is published and updated",
+   "value": "at least quarterly",
+   "unit": "frequency, as printed",
+   "period": "deliberation of 28 December 2026, punto 4, letter g)",
+   "note": "Punto 4, letter g), first dash: publication of the Offerta and its update on at least a quarterly basis, under article 7 of decree-law 21/26, ministerial decree 291/26 and ARERA's regulatory provisions. The same letter sets out the four steps of the procedure: publication and update of the Offerta, enabling the applicant to access the open-season portal after checking that all the information and documents were sent including payment of the fee for the connection estimate, the applicant's choice of solution through a continuous open season, and Terna's issue of the Attestazione and the applicant's payment of the connection fee.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-lapsed-solution-choice-window",
+   "metric": "Italian open season: what happens to a connection fee already paid when a solution lapses",
+   "value": "Terna keeps the connection fees already paid and returns them only if the holder expressly withdraws, or does not select a new solution within 120 calendar days of the open season opening",
+   "unit": "days, as printed",
+   "period": "deliberation of 28 December 2026, punto 4, letter h)",
+   "note": "Punto 4, letter h): Terna must enable every holder of a connection request that meets the requirements to take part in the open season, including the holders whose STMG lost effectiveness through article 10-bis, comma 3, of d.lgs 190/24, retaining the connection fees already paid and returning them only in the two cases named.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "published": "2026-12-28",
+   "checked": "2026-12-31"
   }
  ],
  "series": [
