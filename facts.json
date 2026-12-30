@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-30T08:40+02:00",
-  "pass_no": 295,
+  "updated": "2026-12-30T12:40+02:00",
+  "pass_no": 297,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 957
+  "count": 959
  },
  "facts": [
   {
@@ -13402,6 +13402,34 @@
    "source_name": "BOE, sumario del diario num. 323 of 30 December 2026 (BOE-S-2026-323), read through the open-data endpoint",
    "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
    "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-ferx-direct-pv-split",
+   "metric": "FER X direct access, solar PV: how the awarded price splits into CAPEX and OPEX in ARERA's table",
+   "value": "Sud 77 with CAPEX 65 and OPEX 13; Centro 81 with 68 and 14; Nord 86 with 72 and 14 (EUR/MWh)",
+   "unit": "EUR/MWh, three columns as printed",
+   "period": "plants up to 1 MW, from the 2026 FER X mechanism",
+   "note": "The annex prints three component columns beside the awarded price: CAPEX, OPEX and avoided cost, and for solar the avoided-cost column is empty. In two of the three rows the components do not add up to the awarded price as printed: 65 and 13 against 77 in the Sud, 68 and 14 against 81 in the Centro, while the Nord row does add up at 72 and 14 against 86. The difference is one euro per MWh in each case and looks like rounding in the components, but the store does not adjust either side: all four figures per row are kept as the annex prints them, and the gap is recorded rather than smoothed. Re-read from the annex PDF on 30 December 2026, when the three awarded prices were also confirmed unchanged.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, deliberazione 509/2026/R/efr, 22 dicembre 2026, Allegato 1, Tabella 1",
+   "source_url": "https://www.arera.it/fileadmin/user_upload/509-2026-R-efr-ALLEGATO_1.pdf",
+   "published": "2026-12-23",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-ferx-direct-gas-split",
+   "metric": "FER X direct access, gas from purification processes: how the awarded price splits, including a negative avoided cost",
+   "value": "up to 300 kW: awarded 121, CAPEX 115, OPEX 44, avoided cost -39; from 300 to 1,000 kW: awarded 101, CAPEX 102, OPEX 37, avoided cost -39 (EUR/MWh)",
+   "unit": "EUR/MWh, four columns as printed",
+   "period": "plants up to 1 MW, from the 2026 FER X mechanism",
+   "note": "This is the only technology in the annex whose avoided-cost column is negative, which is the publisher saying the gas-from-purification case carries a cost rather than a saving against the alternative. The components do not add exactly to the awarded price in either class: 115 plus 44 minus 39 gives 120 against an awarded 121 in the smaller class, and 102 plus 37 minus 39 gives 100 against 101 in the larger. Kept as printed, with the gap recorded and nothing adjusted.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, deliberazione 509/2026/R/efr, 22 dicembre 2026, Allegato 1, Tabella 1",
+   "source_url": "https://www.arera.it/fileadmin/user_upload/509-2026-R-efr-ALLEGATO_1.pdf",
+   "published": "2026-12-23",
    "checked": "2026-12-30"
   }
  ],
