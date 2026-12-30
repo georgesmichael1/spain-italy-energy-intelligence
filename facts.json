@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-30T12:40+02:00",
-  "pass_no": 297,
+  "updated": "2026-12-30T14:45+02:00",
+  "pass_no": 298,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 959
+  "count": 965
  },
  "facts": [
   {
@@ -13430,6 +13430,90 @@
    "source_name": "ARERA, deliberazione 509/2026/R/efr, 22 dicembre 2026, Allegato 1, Tabella 1",
    "source_url": "https://www.arera.it/fileadmin/user_upload/509-2026-R-efr-ALLEGATO_1.pdf",
    "published": "2026-12-23",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-stmd-fee",
+   "metric": "Italian connection: fee for processing a connection solution (STMD), non-renewable plants",
+   "value": "2.500 EUR plus 0,5 EUR per kW of connection power, up to a maximum of 50.000 EUR",
+   "unit": "EUR, formula as printed",
+   "period": "TICA article 25.1, text read 30 December 2026",
+   "note": "Article 25.1: on filing the request for the STMD the applicant pays a fee covering the management and technical analysis, equal to the sum of 2.500 euro and the product of 0,5 euro per kW of connection power, up to a maximum of 50.000 euro.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-stmd-fee-renewables",
+   "metric": "Italian connection: the same fee for renewable plants, and by how much the TICA reduces it",
+   "value": "the fee of article 25.1 is reduced by 50 per cent, and the maximum of 50.000 EUR is reduced by 50 per cent",
+   "unit": "per cent reduction, as printed",
+   "period": "TICA article 26.1, text read 30 December 2026",
+   "note": "Article 26.1 states that the fee relating to the preparation of the STMD under article 25.1 is reduced by 50 per cent and that the maximum indicated in the same article is correspondingly reduced by 50 per cent. The store does not print the halved figures: the rule and its two inputs are here, and a reader who wants the euro amount can apply it.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-connection-fee-renewables",
+   "metric": "Italian connection: how the connection charge for a renewable plant is calculated",
+   "value": "the greater of zero and the difference between the network costs under article 22.1(c) and the threshold parameter of Table 1, multiplied by the ratio of connection power to the maximum operating power of the connection facility",
+   "unit": "formula as printed",
+   "period": "TICA article 26.2, text read 30 December 2026",
+   "note": "Article 26.2. The same article states that costs relating to works on the existing network are never attributed to applicants connecting renewable plants, and article 26.6 says the loss of revenue this causes the network operators is covered annually through the Conto per nuovi impianti da fonti rinnovabili e assimilate, the same account that the ASOS charge funds. So the part of a renewable connection that a developer does not pay is carried by the levy on Italian consumption, not by the developer and not by the network tariff.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-threshold-parameters",
+   "metric": "Italian connection: the threshold parameters that decide how much of a renewable connection the developer pays for",
+   "value": "cable line 100.000 EUR per km, overhead line 40.000 EUR per km, each up to a maximum of one kilometre",
+   "unit": "EUR per km, as printed",
+   "period": "TICA Table 1, text read 30 December 2026",
+   "note": "Table 1, Parametri per la determinazione della soglia per le rinnovabili, connections at high and very high voltage: Plc (cable line parameter) 100.000 euro per km up to a maximum of 1 km, Pla (overhead line parameter) 40.000 euro per km up to a maximum of 1 km. For mixed compositions the 1 km maximum applies once to the whole line and the contributions are proportional to the actual lengths of the two sections. These are the figures subtracted from the network cost in article 26.2 before anything is charged to a renewable applicant.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-connection-guarantee",
+   "metric": "Italian connection: what guarantee a developer has to lodge, and when it can be called",
+   "value": "a bank guarantee equal to the part of the connection charge not yet paid, provided on the network operator's request before works start, callable if the connection is not built within the contract terms for reasons attributable to the applicant or if the applicant is insolvent",
+   "unit": "rule, as printed",
+   "period": "TICA article 25.3, applied to renewables by article 26.5, read 30 December 2026",
+   "note": "Article 25.3, applied to renewable plants by article 26.5. This is not an up-front deposit fixed per kW: the guarantee exists only to the extent the connection charge is unpaid, it is lodged on the operator's request rather than at application, and it is called in two defined situations. Article 25.4 adds that on renunciation the operator may collect the part of the guarantee covering costs incurred to that point.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "it-tica-hybrid-status-penalty",
+   "metric": "Italian connection: what a hybrid plant pays if it fails the renewable-status conditions after connecting",
+   "value": "30 per cent of the difference between the non-renewable fee and the renewable fee, for each year the conditions are not met",
+   "unit": "per cent, as printed",
+   "period": "TICA article 26.4, text read 30 December 2026",
+   "note": "Article 26.4: a hybrid plant that connected on renewable terms and does not meet the conditions of article 8, comma 6, of legislative decree 387/03 must declare it, at the request and annually up to the third calendar year after entry into operation, and for each year the conditions are not met pays the network operator 30 per cent of the difference between the fee under 25.1 and the fee under 26.1, and 30 per cent of the difference between the charge under 25.2 and that under 26.2. Those sums go to the same renewables account.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, Testo integrato delle connessioni attive (TICA), Allegato A alla deliberazione ARG/elt 99/08, updated text published on the deliberation page",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/08/099-08argallnew.pdf",
+   "published": "2026-12-30",
    "checked": "2026-12-30"
   }
  ],
