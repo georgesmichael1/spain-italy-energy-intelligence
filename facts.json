@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T00:45+02:00",
-  "pass_no": 303,
+  "updated": "2026-12-31T02:50+02:00",
+  "pass_no": 304,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 975
+  "count": 977
  },
  "facts": [
   {
@@ -13654,6 +13654,34 @@
    "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
    "published": "2026-12-28",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-transitional-discipline-approved",
+   "metric": "Italian connection: the transitional discipline ARERA approved for the RTN connection service from the new regime",
+   "value": "verified positively by determinazione DIME/GAT/7/2026 of 30 December 2026, with Terna required to publish it on its own website",
+   "unit": "rule, as printed",
+   "period": "determinazione of 30 December 2026, under deliberation 531/2026/R/eel",
+   "note": "Terna sent ARERA on 30 December 2026 its proposed Disciplina transitoria per la connessione alla RTN degli impianti on-shore. ARERA verified it positively, having found no critical issues within its remit, and ordered Terna to publish it with adequate visibility. The discipline sets the technical, procedural and economic conditions for the RTN connection service for onshore renewable plants and onshore storage pending the full transposition of article 7 of decree-law 21/26 and ministerial decree 291/26 into the TICA: the criteria, methods and timing for filing connection requests and admission to the connection procedure, publication of the Offerta and the Domanda, access to and conduct of the open season, issue of the connection-solution attestations, requests for design documents and obtaining of the benestare, post-attestation obligations, the rules for reserving connection capacity, the STMD request, and the signing of the connection contract.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "ARERA, determinazione DIME/GAT/7/2026 of 30 December 2026, verifica di conformità della disciplina per la connessione alla RTN degli impianti on-shore",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/7-26dime.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-conn-transitional-discipline-published",
+   "metric": "Italian connection: Terna's announcement that the transitional discipline is published",
+   "value": "published on 30 December 2026, defining the implementing rules of the new management model for connections to the national transmission network for the transitional period",
+   "unit": "rule, as printed",
+   "period": "Terna operator notice of 30 December 2026",
+   "note": "Terna's notice states that it has published the Disciplina transitoria per la connessione alla RTN degli impianti di produzione da fonti rinnovabili on-shore e dei sistemi di accumulo on-shore provided for by ARERA deliberation 531/2026 and approved by the Authority with a subsequent determinazione, and that the discipline defines the implementing rules of the new connection-management model for the transitional period. Read on 31 December 2026; the notice page carries the announcement, and the discipline itself sits on Terna's site as the document the Authority ordered it to publish.",
+   "country": "IT",
+   "theme": "policy",
+   "source_name": "Terna, Pubblicazione della Disciplina transitoria per la connessione alla RTN degli impianti rinnovabili on-shore e dei sistemi di accumulo on-shore, 30 December 2026",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/pubblicazione-della-disciplina-transitoria-connessione-rtn",
+   "published": "2026-12-30",
    "checked": "2026-12-31"
   }
  ],

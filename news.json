@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-31T00:45+02:00",
-  "pass_no": 303,
+  "updated": "2026-12-31T02:50+02:00",
+  "pass_no": 304,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
   "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
@@ -1058,6 +1058,17 @@
    "our_reading": "This is the act the file has been waiting for since 1 December, and it does two different things at once. The proceeding is the long game: a single connection text covering withdrawal and injection points, with storage, offshore wind, data centres and cold ironing named as the new user types, and a deadline a year out. The immediate change is the one that matters to a developer this quarter: capacity is no longer reserved while a project waits for its authorisation, it is reserved when the authorisation exists, and the order is the publication date of the permit. That makes the Italian connection a race decided in the permitting queue rather than the connection queue, and it puts a hard date on anyone holding a solution with an unvalidated RTN work: 11 January 2027. Read with the 1 March open season deadline, the Italian route now has a timetable rather than a hope, and the two dates to work to are those two.",
    "source_name": "ARERA, deliberazione 531/2026/R/eel of 28 December 2026, avvio di procedimento per la revisione della regolazione delle connessioni e prima attuazione",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/531-2026-R-eel.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "n-2026-12-30-it-transitional-connection-discipline",
+   "date": "2026-12-30",
+   "country": "IT",
+   "theme": "policy",
+   "what": "Terna sent ARERA its proposed transitional discipline for connecting onshore renewable plants and onshore storage to the national transmission network on 30 December, ARERA verified it positively the same day with determinazione DIME/GAT/7/2026, and Terna announced its publication. The discipline sets the technical, procedural and economic conditions for the connection service pending the transposition of article 7 of decree-law 21/26 and ministerial decree 291/26 into the TICA, covering how requests are filed and admitted, how the Offerta and the Domanda are published, how the open season is run, how the connection-solution attestations are issued, how capacity is reserved, and how the STMD and the connection contract follow.",
+   "our_reading": "This is the operative document behind the 11 January change, and it arrived two days before the date it governs. It is the thing to read before filing anything in Italy in January: it is where the reservation rule that 531/2026 states in principle becomes a procedure with forms, timings and documents. It also confirms the sequence the Authority set out: the discipline is transitional by design, running until the TICA transposition is done, which the same deliberation gives until 31 December 2027. So an entrant filing in January is filing under a rule set that has a known expiry and a known replacement, which is unusual and useful.",
+   "source_name": "ARERA, determinazione DIME/GAT/7/2026 of 30 December 2026; Terna, notice of 30 December 2026",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/7-26dime.pdf",
    "checked": "2026-12-31"
   }
  ]
