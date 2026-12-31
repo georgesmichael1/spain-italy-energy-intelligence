@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T20:56+02:00",
-  "pass_no": 313,
+  "updated": "2026-12-31T22:58+02:00",
+  "pass_no": 314,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 995
+  "count": 1000
  },
  "facts": [
   {
@@ -13934,6 +13934,76 @@
    "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
    "published": "2026-12-22",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-weekly-avg-2026-12-27",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Italian weekly average day-ahead price",
+   "value": 179.39,
+   "unit": "EUR/MWh",
+   "period": "week of 21 to 27 December 2026",
+   "note": "The highest weekly average of the markets AleaSoft tracks for that week, and the smallest fall of the larger markets, down 16 per cent on the previous week by the publisher's own figure. The Nordic market was lowest at 88,18 EUR per MWh.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "published": "2026-12-29",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "espt-weekly-avg-2026-12-27",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Spanish and Portuguese weekly average day-ahead price",
+   "value": 118.8,
+   "unit": "EUR/MWh",
+   "period": "week of 21 to 27 December 2026",
+   "note": "The publisher gives one figure for the Spanish and Portuguese markets together, so the row carries both countries rather than attributing the number to Spain alone. A single-country Spanish figure for this week is not published in the article.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "published": "2026-12-29",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "fr-weekly-avg-2026-12-27",
+   "country": "FR",
+   "theme": "market",
+   "metric": "French weekly average day-ahead price",
+   "value": 118.57,
+   "unit": "EUR/MWh",
+   "period": "week of 21 to 27 December 2026",
+   "note": "Kept as the third leg of the weekly comparison the store already carries for the week of 14 to 20 December.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "published": "2026-12-29",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-weekly-change-2026-12-27",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Italian weekly average price change on the previous week",
+   "value": -16,
+   "unit": "%",
+   "period": "week of 21 to 27 December 2026",
+   "note": "The publisher's own percentage, printed as a fall of 16 per cent. France fell 18 per cent, the Spanish and Portuguese markets between 22 and 23, Belgium and the Netherlands between 22 and 23, Portugal 25, Germany 26, Britain 27 and the Nordic market 40.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "published": "2026-12-29",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-weekly-high-2026-12-21",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Italian daily day-ahead price, the week’s highest day",
+   "value": 197.44,
+   "unit": "EUR/MWh",
+   "period": "Monday 21 December 2026",
+   "note": "The week's highest daily prices fell on the Monday in most markets; Germany printed 197,83 EUR per MWh, the highest daily price of the week among these markets, and Italy 197,44. Prices fell through the second half of the week with the Christmas holidays and Sunday 27 December was the lowest day in most markets.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "published": "2026-12-29",
    "checked": "2026-12-31"
   }
  ],
