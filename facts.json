@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T18:55+02:00",
-  "pass_no": 312,
+  "updated": "2026-12-31T20:56+02:00",
+  "pass_no": 313,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 991
+  "count": 995
  },
  "facts": [
   {
@@ -13878,6 +13878,62 @@
    "source_name": "MITECO, Informes del operador del sistema",
    "source_url": "https://www.miteco.gob.es/es/energia/energia-electrica/electricidad/acceso-conexion/informes-operador-sistema.html",
    "published": "2026-11-03",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-transmission-ctre-2027",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italian transmission tariff, energy component (CTRE)",
+   "value": 0.093,
+   "unit": "centesimi di euro per kWh",
+   "period": "2027",
+   "note": "Tabella 2 of the tables annexed to deliberation 514/2026/R/eel. The same table prints 0,091 for 2026, 0,090 for 2025 and 0,079 for 2024, each in its own column. Withdrawal-side: this is what a user takes off the transmission network, not what a generator is paid.",
+   "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
+   "published": "2026-12-22",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-transmission-ctre-2026",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italian transmission tariff, energy component (CTRE)",
+   "value": 0.091,
+   "unit": "centesimi di euro per kWh",
+   "period": "2026",
+   "note": "Same table, 2026 column, kept beside the 2027 value rather than only as a comparator inside a note.",
+   "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
+   "published": "2026-12-22",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-transmission-ctrp-2027",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italian transmission tariff, power component (CTRP)",
+   "value": 5166.219,
+   "unit": "centesimi di euro per kW per year",
+   "period": "2027",
+   "note": "Tabella 2, power component. The same table prints 5.013,312 for 2026, 4.974,682 for 2025 and 4.446,798 for 2024. Kept in centesimi as printed, with no conversion to euro.",
+   "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
+   "published": "2026-12-22",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-transmission-ctrp-2026",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italian transmission tariff, power component (CTRP)",
+   "value": 5013.312,
+   "unit": "centesimi di euro per kW per year",
+   "period": "2026",
+   "note": "Same table, 2026 column, kept beside the 2027 value.",
+   "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
+   "published": "2026-12-22",
    "checked": "2026-12-31"
   }
  ],
