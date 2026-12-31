@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T08:55+02:00",
-  "pass_no": 307,
+  "updated": "2026-12-31T10:52+02:00",
+  "pass_no": 308,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 986
+  "count": 988
  },
  "facts": [
   {
@@ -13808,6 +13808,34 @@
    "source_name": "ARERA, deliberazione 540/2026/R/eel of 29 December 2026, published 30 December 2026",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/540-2026-R-eel.pdf",
    "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-myterna-connections-outage-2027-01-07",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Italian connection portal: unavailability of the MyTerna Connessioni area",
+   "value": "7 to 12 January 2027",
+   "unit": "as printed",
+   "period": "from 7 to 12 January 2027",
+   "note": "Terna's notice of 30 December 2026 states that the Connessioni area of the MyTerna portal will not be available from 7 to 12 January 2027 for the adjustments required by d.lgs 190/2024, MASE decree 291/2026 and ARERA deliberation 531/2026/R/eel, and that the deadlines of the obligations to be carried out through the portal in that period will be recalculated to take account of the unavailability. Those three instruments are the ones that change the connection rules on 11 January, and the window contains that date. Terna does not say what the recalculated deadlines are, so no replacement date is derived here: the rule and the closure are kept side by side.",
+   "source_name": "Terna, operator notice of 30 December 2026, Portale MyTerna sezione connessioni",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/portale-myterna-sezione-connessioni-indisponibilita-dal-7-al-12-gennaio-2027",
+   "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "es-boe-last-edition-2026",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "Last edition of the Spanish official gazette in 2026, and whether it carries an energy resolution",
+   "value": "BOE num. 324 of 31 December 2026, 85 items, none of them an energy resolution",
+   "unit": "as read",
+   "period": "31 December 2026",
+   "note": "Read through the open-data endpoint and counted from the sumario, so the 85 is our count of the edition's items. The only two items that touch energy at all are a Supreme Court judgment of 2 December 2026 on the seventh general plan for radioactive waste, in a case brought by Iberenergia, and a Treasury resolution on January 2027 bond and obligation auctions. There is no capacity-market convocatoria, no access resolution and no MITECO energy order. The edition's sumario PDF is at https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-S-2026-324.pdf.",
+   "source_name": "BOE, sumario del dia, edition num. 324 of 31 December 2026",
+   "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
+   "published": "2026-12-31",
    "checked": "2026-12-31"
   }
  ],
