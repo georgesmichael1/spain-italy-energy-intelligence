@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T02:50+02:00",
-  "pass_no": 304,
+  "updated": "2026-12-31T04:50+02:00",
+  "pass_no": 305,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 977
+  "count": 980
  },
  "facts": [
   {
@@ -13681,6 +13681,48 @@
    "theme": "policy",
    "source_name": "Terna, Pubblicazione della Disciplina transitoria per la connessione alla RTN degli impianti rinnovabili on-shore e dei sistemi di accumulo on-shore, 30 December 2026",
    "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/pubblicazione-della-disciplina-transitoria-connessione-rtn",
+   "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-tic-2027-mv-power-quota",
+   "metric": "Italian distribution connection contribution, 2027: power quota for an ordinary medium-voltage connection",
+   "value": 64.75,
+   "unit": "EUR per kW",
+   "period": "2027, against 62,74 in 2026",
+   "note": "Tabella 3, lettera b), of the TIC tables approved with deliberation 515/2026/R/eel: per ogni kW di potenza messo a disposizione, 64,75 euro in 2027, against 62,74 in 2026 and 61,69 in 2024 and 2025. This is the withdrawal-side connection contribution under the TIC; the generation-side connection regime is the TICA, which is a different text and a different set of charges.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, deliberazione 515/2026/R/eel of 22 December 2026, Allegato C, Tabelle TIC (2027 update)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/515-2026-R-eel-TABELLE_TIC.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-tic-2027-lv-power-quota",
+   "metric": "Italian distribution connection contribution, 2027: power quota for an ordinary low-voltage connection",
+   "value": 81.33,
+   "unit": "EUR per kW",
+   "period": "2027, against 78,81 in 2026",
+   "note": "Tabella 1, lettera b), of the TIC tables: 81,33 euro per kW in 2027 against 78,81 in 2026 and 77,49 in 2024 and 2025. The same table sets the distance quota at 216,33 euro fixed, plus 108,44 for each 100 metres or part above 50 beyond 200 metres from the reference cabinet up to 700, 216,33 beyond that up to 1,200, and 432,66 beyond 1,200.",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, deliberazione 515/2026/R/eel of 22 December 2026, Allegato C, Tabelle TIC (2027 update)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/515-2026-R-eel-TABELLE_TIC.pdf",
+   "published": "2026-12-30",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-tic-2027-mv-distance-quota",
+   "metric": "Italian distribution connection contribution, 2027: distance quota for an ordinary medium-voltage connection",
+   "value": "542,16 EUR fixed, plus 54,23 EUR for each 100 metres or part above 50 beyond 1,000 metres from the reference cabinet",
+   "unit": "EUR, as printed",
+   "period": "2027, against 525,35 and 52,55 in 2026",
+   "note": "Tabella 3, lettera a), of the TIC tables. The same deliberation leaves the advance on connections assessed by estimate at 100,00 euro, unchanged since 2024 (Tabella 8), and sets the local-generation contribution at 80,78 euro per kW plus 557,17 euro fixed (Tabella 6).",
+   "country": "IT",
+   "theme": "price",
+   "source_name": "ARERA, deliberazione 515/2026/R/eel of 22 December 2026, Allegato C, Tabelle TIC (2027 update)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/515-2026-R-eel-TABELLE_TIC.pdf",
    "published": "2026-12-30",
    "checked": "2026-12-31"
   }

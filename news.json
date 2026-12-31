@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-31T02:50+02:00",
-  "pass_no": 304,
+  "updated": "2026-12-31T04:50+02:00",
+  "pass_no": 305,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
   "count": 91,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
@@ -1069,6 +1069,17 @@
    "our_reading": "This is the operative document behind the 11 January change, and it arrived two days before the date it governs. It is the thing to read before filing anything in Italy in January: it is where the reservation rule that 531/2026 states in principle becomes a procedure with forms, timings and documents. It also confirms the sequence the Authority set out: the discipline is transitional by design, running until the TICA transposition is done, which the same deliberation gives until 31 December 2027. So an entrant filing in January is filing under a rule set that has a known expiry and a known replacement, which is unusual and useful.",
    "source_name": "ARERA, determinazione DIME/GAT/7/2026 of 30 December 2026; Terna, notice of 30 December 2026",
    "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/7-26dime.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "n-2026-12-22-it-tic-2027-connection-contributions",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "price",
+   "what": "ARERA's deliberation 515/2026/R/eel, published on 30 December, updates the Italian distribution and metering tariffs and the economic conditions for the connection service for 2027. In the TIC tables annexed to it, the connection contribution for an ordinary medium-voltage withdrawal rises to 64,75 EUR per kW from 62,74, the low-voltage contribution to 81,33 EUR per kW from 78,81, the fixed distance quota in medium voltage to 542,16 EUR from 525,35, and the contribution for local generation to 80,78 EUR per kW plus 557,17 EUR fixed. The advance on connections assessed by estimate stays at 100,00 EUR, unchanged since 2024.",
+   "our_reading": "Worth recording because it is the first published 2027 number on the Italian connection side, and because it keeps the two texts apart. These are the TIC tables, the withdrawal-side connection contributions; a generation connection is governed by the TICA, where the regime is the processing fee, the threshold above which the network cost is charged, and the socialisation of the rest through the renewables account. A reader who took 64,75 EUR per kW as what an Italian generator pays for a connection would be reading the wrong text, and the file now says which is which on the row itself.",
+   "source_name": "ARERA, deliberazione 515/2026/R/eel of 22 December 2026, Allegato C, Tabelle TIC (2027 update)",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/515-2026-R-eel-TABELLE_TIC.pdf",
    "checked": "2026-12-31"
   }
  ]
