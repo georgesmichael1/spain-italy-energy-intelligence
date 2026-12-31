@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-31T10:52+02:00",
-  "pass_no": 308,
+  "updated": "2026-12-31T20:56+02:00",
+  "pass_no": 313,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 99,
+  "count": 100,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-22-it-transmission-tariff-2027",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "grid",
+   "what": "ARERA's deliberation 514/2026/R/eel of 22 December 2026 sets the 2027 transmission and dispatching revenues and tariffs. Tabella 2 of the annexed tables prints the transmission energy component CTRE at 0,093 centesimi di euro per kWh for 2027 against 0,091 for 2026, and the power component CTRP at 5.166,219 centesimi di euro per kW per year against 5.013,312. Tabella 3 prints the dispatching tariff's energy component for high-voltage users at 0,078 centesimi per kWh for 2027 against 0,076, with the low and medium voltage rows at 1,211 and 1,134. Tabella 1 sets the transmission reference revenue's capital remuneration for 2027 at 1.192.878.710,53 euro, and Tabella 4 the reference energy at 228.631.287.428,64 kWh.",
+   "source_name": "ARERA, deliberazione 514/2026/R/eel of 22 December 2026, Tabella 2 of the annexed tables",
+   "source_url": "https://www.arera.it/fileadmin/allegati/docs/26/514-2026-R-eel-TABELLE.xlsx",
+   "checked": "2026-12-31",
+   "our_reading": "This is the third leg of the Italian consumption-side stack the file already carries, after the 2027 TIC connection contributions and the two dispatching charges, and it is recorded for the same reason: the money that pays an Italian plant is raised on Italian bills, and the file should be able to say what those bills contain. Like the TIC rows these are withdrawal-side charges, so they say what a consumer pays to move power and not what a generator earns. The four values are kept in centesimi exactly as printed and are not converted, and the components are not added into a single tariff, which would be our arithmetic. What it does not change is any ranking: a transmission tariff is a system cost, not a revenue line for a new solar or storage plant, and the one place it touches the route question is indirectly, through the ASOS account's pressure on bills."
+  },
   {
    "id": "n-2026-12-31-es-last-boe-edition",
    "date": "2026-12-31",
