@@ -1,12 +1,34 @@
 {
  "meta": {
-  "updated": "2026-12-31T08:55+02:00",
-  "pass_no": 307,
+  "updated": "2026-12-31T10:52+02:00",
+  "pass_no": 308,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 97,
+  "count": 99,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-31-es-last-boe-edition",
+   "date": "2026-12-31",
+   "country": "ES",
+   "theme": "grid",
+   "what": "The last edition of the Spanish official gazette in 2026 is num. 324 of 31 December. Read through the open-data endpoint, it carries 85 items counted from the sumario, and not one of them is an energy resolution. The only two items that touch energy at all are a Supreme Court judgment of 2 December 2026 on the seventh general plan for radioactive waste, in a case brought by Iberenergia, and a Treasury resolution on January 2027 bond and obligation auctions. No capacity-market convocatoria, no access resolution, no MITECO energy order.",
+   "source_name": "BOE, sumario del dia, edition num. 324 of 31 December 2026",
+   "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
+   "checked": "2026-12-31",
+   "our_reading": "This closes the year on the question the file has been carrying since the capacity framework came into force: the convocatoria is not published in 2026, and the auction is a 2027 event with no date. It also corrects the wording of the row above, which called num. 323 of 30 December the last edition of the year; that was true when it was read and is not true now, so the correction is recorded here rather than edited into the earlier row. The practical consequence for a Spanish business case is unchanged and now firmer: capacity revenue cannot be underwritten until the resolution exists, and the firmness coefficients inside it are the numbers that size the payment."
+  },
+  {
+   "id": "n-2026-12-30-it-myterna-connections-outage",
+   "date": "2026-12-30",
+   "country": "IT",
+   "theme": "grid",
+   "what": "Terna published a notice on 30 December 2026 saying that the Connessioni area of the MyTerna portal will not be available from 7 to 12 January 2027, for the adjustments required by d.lgs 190/2024, MASE decree 291/2026 and ARERA deliberation 531/2026/R/eel, and that the deadlines of obligations to be carried out through the portal in that period will be recalculated to take account of the unavailability. The same day's notices also carry the publication of the transitional connection discipline and a data-portal release under deliberation 527/2026/R/eel.",
+   "source_name": "Terna, operator notice of 30 December 2026, Portale MyTerna sezione connessioni",
+   "source_url": "https://www.terna.it/it/sistema-elettrico/pubblicazioni/news-operatori/dettaglio/portale-myterna-sezione-connessioni-indisponibilita-dal-7-al-12-gennaio-2027",
+   "checked": "2026-12-31",
+   "our_reading": "This is the operational half of the connection reform and it lands on the date that matters: the 11 January 2027 lapse of connection solutions whose RTN work Terna has not validated falls inside a six-day closure of the portal those solutions are handled through. Terna says deadlines will be recalculated, which is a commitment and not a date, so the file keeps the rule and the closure side by side and derives nothing from them. For an entrant the practical point is narrow and useful: a filing that has to go through the portal in that window cannot be made, and the only published protection is Terna's statement that the clock will be recalculated, so anyone relying on 11 January should have acted before 7 January rather than inside the window."
+  },
   {
    "id": "n-2026-12-30-it-dispatch-charges-2027",
    "date": "2026-12-30",
