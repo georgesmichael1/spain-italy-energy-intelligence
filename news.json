@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-31T20:56+02:00",
-  "pass_no": 313,
+  "updated": "2026-12-31T22:58+02:00",
+  "pass_no": 314,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 100,
+  "count": 101,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-29-weekly-prices-w3-december",
+   "date": "2026-12-29",
+   "country": "IT",
+   "theme": "market",
+   "what": "AleaSoft's weekly reading, reported by pv magazine Italia on 29 December: in the week of 21 December every major European market fell, Italy by 16 per cent to a weekly average of 179,39 EUR per MWh, still the highest of the markets tracked, France by 18 per cent to 118,57, the Spanish and Portuguese markets by between 22 and 23 per cent to 118,80, the Netherlands to 127,14 and the Nordic market by 40 per cent to 88,18. The week's highest daily prices came on Monday 21 December, Germany at 197,83 and Italy at 197,44, and Sunday 27 December was the lowest day in most markets as Christmas cut demand.",
+   "source_name": "AleaSoft Energy Forecasting, reported by pv magazine Italia, 29 December 2026",
+   "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
+   "checked": "2026-12-31",
+   "our_reading": "The gap between the Italian and Iberian weekly averages is the file's price argument in its most recent form: Italy clears far above Spain in the same week, which is why an Italian plant sells into a dearer market and an Iberian one does not. What it does not do is change any ranking, because the ranking turns on contractability rather than on the level of the spot price, and a dear week is not a revenue line. It also matters for the record that this is the last complete week of the year: the week beginning 28 December runs into January, so the next comparable figure comes with AleaSoft's first weekly note of 2027."
+  },
   {
    "id": "n-2026-12-22-it-transmission-tariff-2027",
    "date": "2026-12-22",
