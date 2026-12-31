@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T10:52+02:00",
-  "pass_no": 308,
+  "updated": "2026-12-31T16:52+02:00",
+  "pass_no": 311,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 988
+  "count": 989
  },
  "facts": [
   {
@@ -13835,6 +13835,20 @@
    "note": "Read through the open-data endpoint and counted from the sumario, so the 85 is our count of the edition's items. The only two items that touch energy at all are a Supreme Court judgment of 2 December 2026 on the seventh general plan for radioactive waste, in a case brought by Iberenergia, and a Treasury resolution on January 2027 bond and obligation auctions. There is no capacity-market convocatoria, no access resolution and no MITECO energy order. The edition's sumario PDF is at https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-S-2026-324.pdf.",
    "source_name": "BOE, sumario del dia, edition num. 324 of 31 December 2026",
    "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
+   "published": "2026-12-31",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "it-dispatch-terna-crosscheck-status",
+   "country": "IT",
+   "theme": "grid",
+   "metric": "Terna's data portal: whether the 2027 dispatching charges can be cross-checked there",
+   "value": "no",
+   "unit": "as read",
+   "period": "read in a browser on 31 December 2026",
+   "note": "Tried on 31 December 2026 and answered no. The Corrispettivi section of dati.terna.it carries sixteen data types including Corrispettivi Unitari, but its year filter offers 2026, 2025, 2024, 2023 and 2022 with no 2027, and the unit-charge type lists published documents rather than the values themselves, so there is no Terna rendering of the 2027 figures to set beside the Authority's. The page's own last publication stamp was 31 December 2026 at 15:35 for the preliminary imbalance sign. This is a timing gap rather than a wall: Terna's dispatching-charge page states it publishes the FTE value periodically, so the cross-check is expected once the year begins, and the Authority's deliberation remains the only published source for 2027 in the meantime.",
+   "source_name": "Terna, dati.terna.it, Corrispettivi, read in a browser",
+   "source_url": "https://dati.terna.it/corrispettivi",
    "published": "2026-12-31",
    "checked": "2026-12-31"
   }
