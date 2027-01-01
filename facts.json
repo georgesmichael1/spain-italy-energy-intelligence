@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T09:00+02:00",
-  "pass_no": 319,
+  "updated": "2027-01-01T11:05+02:00",
+  "pass_no": 320,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 1008
  },
@@ -4285,7 +4285,7 @@
    "value": 258.06,
    "unit": "EUR/MWh",
    "period": "November 2026",
-   "note": "AU's own average cost of its purchases in the F1 peak band, from the same page. This is a buyer's realised cost on its own profile, not GME's published band purchase price for the month, which is a separate row in this store and a different measure.",
+   "note": "AU's own average cost of its purchases in the F1 peak band, from the same page. This is a buyer's realised cost on its own profile, not GME's published band purchase price for the month, which is a separate row in this store and a different measure. On 1 January 2027 the direct address for the document returned 404, while Acquirente Unico's Sintesi mensile page (https://acquirenteunico.it/canali/sintesi-mensile) still listed the edition of 10 December 2026, which is the November summary. The figure stands as read; the address to use from now on is that page, and a pass that needs the document should look there rather than at the file path.",
    "source_name": "Acquirente Unico, Acquisti sul Mercato del Giorno Prima, novembre 2026",
    "source_url": "https://acquirenteunico.it/sites/default/files/documenti/Sintesi_mensile_MGP_novembre_2026.pdf",
    "published": null,
@@ -4299,7 +4299,7 @@
    "value": 270.32,
    "unit": "EUR/MWh",
    "period": "November 2026",
-   "note": "AU's own average cost in the F2 band. In this month F2, not F1, carried AU's highest average cost.",
+   "note": "AU's own average cost in the F2 band. In this month F2, not F1, carried AU's highest average cost. On 1 January 2027 the direct address for the document returned 404, while Acquirente Unico's Sintesi mensile page (https://acquirenteunico.it/canali/sintesi-mensile) still listed the edition of 10 December 2026, which is the November summary. The figure stands as read; the address to use from now on is that page, and a pass that needs the document should look there rather than at the file path.",
    "source_name": "Acquirente Unico, Acquisti sul Mercato del Giorno Prima, novembre 2026",
    "source_url": "https://acquirenteunico.it/sites/default/files/documenti/Sintesi_mensile_MGP_novembre_2026.pdf",
    "published": null,
@@ -4313,7 +4313,7 @@
    "value": 235.66,
    "unit": "EUR/MWh",
    "period": "November 2026",
-   "note": "AU's own average cost in the F3 off-peak band.",
+   "note": "AU's own average cost in the F3 off-peak band. On 1 January 2027 the direct address for the document returned 404, while Acquirente Unico's Sintesi mensile page (https://acquirenteunico.it/canali/sintesi-mensile) still listed the edition of 10 December 2026, which is the November summary. The figure stands as read; the address to use from now on is that page, and a pass that needs the document should look there rather than at the file path.",
    "source_name": "Acquirente Unico, Acquisti sul Mercato del Giorno Prima, novembre 2026",
    "source_url": "https://acquirenteunico.it/sites/default/files/documenti/Sintesi_mensile_MGP_novembre_2026.pdf",
    "published": null,
