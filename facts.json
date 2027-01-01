@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2026-12-31T22:58+02:00",
-  "pass_no": 314,
+  "updated": "2027-01-01T05:00+02:00",
+  "pass_no": 317,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1000
+  "count": 1005
  },
  "facts": [
   {
@@ -14005,6 +14005,76 @@
    "source_url": "https://www.pv-magazine.it/2026/12/29/principali-mercati-elettrici-europei-italia-a-17939-e-mwh-paesi-bassi-secondo-mercato-piu-caro-a-12714-e-mwh/",
    "published": "2026-12-29",
    "checked": "2026-12-31"
+  },
+  {
+   "id": "es-negative-price-hours-2026-12",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Hours of zero or negative wholesale prices in Spain during 2026",
+   "value": "more than 1,000",
+   "unit": "hours",
+   "period": "by early December 2026",
+   "note": "The publisher's own wording, with the consequence it draws: solar capture prices falling well below average wholesale electricity prices. The roundup does not name the source of the hourly count, and the primary series is not in the store, so this is a trade-press figure kept as such.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "published": "2026-12-31",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-negative-price-hours-q1-2026",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Hours of negative wholesale prices in Spain in the first quarter",
+   "value": 397,
+   "unit": "hours",
+   "period": "first quarter of 2026",
+   "note": "Against 48 hours in the same quarter a year earlier, as the roundup prints it. The comparison is the publisher's; nothing is computed here.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "published": "2026-12-31",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-solar-installs-2025",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Photovoltaic capacity installed in Spain in 2025",
+   "value": 10105,
+   "unit": "MW",
+   "period": "2025",
+   "note": "UNEF's confirmation as the roundup reports it: 8.966 MW of ground-mounted solar and 1.139 MW of self-consumption, printed in the article as 10,105 MW, 8,966 MW and 1,139 MW.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "published": "2026-12-31",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-pv-asset-value-2026-07",
+   "country": "ES",
+   "theme": "market",
+   "metric": "Value of operational Spanish photovoltaic assets",
+   "value": 596000,
+   "unit": "EUR per MW",
+   "period": "July 2026",
+   "note": "Stabilised at approximately 596.000 EUR per MW after declining by around 50 per cent over two years, as the roundup reports the market analysis. The underlying analysis is not in the store.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "published": "2026-12-31",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-storage-award-2026-01",
+   "country": "ES",
+   "theme": "market",
+   "metric": "European funding awarded to Spanish energy storage projects",
+   "value": 818.3,
+   "unit": "EUR million",
+   "period": "January 2026",
+   "note": "Awarded to 126 projects totalling 2,2 GW of power and 9,4 GWh of energy, as the roundup reports the January allocation.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "published": "2026-12-31",
+   "checked": "2027-01-01"
   }
  ],
  "series": [
