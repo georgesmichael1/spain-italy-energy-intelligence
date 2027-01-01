@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T07:00+02:00",
-  "pass_no": 318,
+  "updated": "2027-01-01T09:00+02:00",
+  "pass_no": 319,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1006
+  "count": 1008
  },
  "facts": [
   {
@@ -14088,6 +14088,34 @@
    "source_name": "MITECO, Informes del operador del sistema, and Real Decreto 1183/2020 article 20.3 as quoted in the Secretary of State resolutions",
    "source_url": "https://www.miteco.gob.es/es/energia/energia-electrica/electricidad/acceso-conexion/informes-operador-sistema.html",
    "published": "2026-11-03",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "ic-malta-ic2-cable-arrival",
+   "country": "MT",
+   "theme": "grid",
+   "metric": "Arrival of the IC2 submarine cable in Maltese waters",
+   "value": "30 December 2026",
+   "unit": "date",
+   "period": "30 December 2026",
+   "note": "The vessel Nexans Electra arrived from Charleston, South Carolina, carrying about 100 km of submarine cable for the Malta-Italy second interconnector plus about 4 km of spare. Cable laying was to begin in the coming days on the Maltese side before the vessel continues to Sicily, in two sections of about 50 km each jointed underwater, followed by protection works and the connection to the onshore infrastructure. No commissioning date appears in the ministry's statement, so the link is not in service and the file does not treat it as capacity. ICM's own notice of 14 December 2026 says the same: loading completed at Nexans in Charleston, the vessel at sea, arrival expected by the end of December.",
+   "source_name": "Ministry for Energy, reported by The Malta Independent, 30 December 2026",
+   "source_url": "https://www.independent.com.mt/articles/2026-12-30/local-news/Malta-Italy-second-interconnector-cable-laying-works-to-begin-in-coming-days-6736295855",
+   "published": "2026-12-30",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "ic-malta-ic2-cable-length",
+   "country": "MT",
+   "theme": "grid",
+   "metric": "Length of submarine cable shipped for IC2",
+   "value": 100,
+   "unit": "km",
+   "period": "December 2026",
+   "note": "About 100 km, with about 4 km of spare cable, as the ministry's statement of 30 December 2026 reports. Kept as the published figure; the route is Bahar ic-Caghaq in Malta to Marina di Ragusa in Sicily.",
+   "source_name": "Ministry for Energy, reported by The Malta Independent, 30 December 2026",
+   "source_url": "https://www.independent.com.mt/articles/2026-12-30/local-news/Malta-Italy-second-interconnector-cable-laying-works-to-begin-in-coming-days-6736295855",
+   "published": "2026-12-30",
    "checked": "2027-01-01"
   }
  ],
