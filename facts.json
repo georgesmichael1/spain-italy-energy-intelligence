@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T19:10+02:00",
-  "pass_no": 324,
+  "updated": "2027-01-01T21:15+02:00",
+  "pass_no": 325,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1030
+  "count": 1037
  },
  "facts": [
   {
@@ -14424,6 +14424,104 @@
    "source_name": "MITECO, Direccion General de Politica Energetica y Minas, resolution of 23 November 2026 rejecting the Moeche Storage authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-82)",
    "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
    "published": "2027-01-01",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-derating-solar-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Derating rate Terna applies to new solar capacity in the 2028 capacity procedure",
+   "value": "91,7%",
+   "unit": "share of net efficient power removed, as printed",
+   "period": "Allegato 4 to DTF n. 2, table 9, delivery year 2028",
+   "note": "Printed in Tabella 9 as the derating rate for solar for delivery year 2028, and in the methodology at point 20 as the coefficient applied to new capacity, meaning capacity entering service after the CM 2027 auction, in place of the 88% valued up to the CM 2027 auction. The methodology at point 5 states the direction: the CDP of each resource is calculated by conventionally reducing its net efficient power through these derating rates. Solar already in the 2027 offer curve, and new solar already contracted in an earlier procedure, keep the rates published in Allegato 3 to DTF n. 2. The methodology puts the solar fleet it simulated at about 64 GW against 43,5 GW installed at 31 December 2025. Read with care: Tabella 9 and 10 print derating rates, the storage table below prints the CDP itself, and the two are not the same direction.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties); Terna, Metodologia dei coefficienti di derating per l'asta madre 2028, consultation document of 16 February 2026",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-derating-wind-rofr-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Derating rates Terna applies to wind and run-of-river capacity in the 2028 capacity procedure",
+   "value": "eolico 84%, idrico fluente 67%",
+   "unit": "share of net efficient power removed, as printed",
+   "period": "Allegato 4 to DTF n. 2, table 9, delivery year 2028",
+   "note": "Tabella 9 for delivery year 2028: wind 84% and run-of-river 67%, the same values as the CM 2027 auction. The methodology at point 21 says the installed growth in these two sources did not make an adjustment necessary, so both rates were confirmed unchanged.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties); Terna, Metodologia dei coefficienti di derating per l'asta madre 2028, consultation document of 16 February 2026",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-derating-bess-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Capacity credited to a battery in the 2028 capacity procedure, by energy-to-power ratio and zone",
+   "value": "1h 11/13/7/7%; 2h 21/26/13/13%; 3h 30/39/17/17%; 4h 40/51/21/21%; 5h 44/58/24/24%; 6h 49/64/26/27%; 7h 52/68/28/30%; 8h 55/71/29/33%",
+   "unit": "CDP as a percentage of power, zones in the order Nord and Centro Nord / Centro Sud / Sud and Calabria / Sicilia and Sardegna",
+   "period": "Allegato 4 to DTF n. 2, table 11, delivery year 2028",
+   "note": "Tabella 11, headed CDP in percentuale, so these are the credited shares themselves and not a derating to be subtracted. They apply to storage not already in the 2027 offer curve and to new storage offered but not selected in the CM 2027 procedure, and only where the energy-to-power ratio has been notified to Terna. Existing storage, storage already contracted, and lithium-ion batteries contracted through the MACSE auction with 2028 delivery keep the rates published in Allegato 3 to DTF n. 2. The document's own example of the shape: a four-hour battery is credited 40% of its power in the Nord and Centro Nord against 21% in Sicilia and Sardegna.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-derating-new-thermal-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Derating rate Terna applies to new thermal and geothermal capacity in the 2028 capacity procedure",
+   "value": "10%, and 20% for a new combined cycle whose new build installs an exclusively water-cooled system",
+   "unit": "share of net efficient power removed, as printed",
+   "period": "Allegato 4 to DTF n. 2, section 8.2, delivery year 2028",
+   "note": "Read beside the 91,7% for new solar in the same document: a new thermal unit is credited on a far larger share of its power than a new solar plant, which is the arithmetic behind the file's reading that the capacity market rewards firmness.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-ucmc-extra-derating-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Extra derating factor applied to capacity from unclassified units in the 2028 capacity procedure",
+   "value": "65,6%",
+   "unit": "as printed",
+   "period": "Allegato 4 to DTF n. 2, section 8.4, delivery year 2028",
+   "note": "The factor the Disciplina calls the UCMC extra-derating factor, published under article 13.2 letter e.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-peak-hours-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Peak hours Terna uses for the load factor in the 2028 capacity procedure",
+   "value": 500,
+   "unit": "hours a year",
+   "period": "Allegato 4 to DTF n. 2, section 11, delivery year 2028",
+   "note": "The number Y of hours in the year that count as zonal peak hours for the load factor of paragraph 5 of DTF n. 2, published under article 13.2 letter f.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-critical-months-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Critical months of the 2028 delivery year in the capacity market",
+   "value": "June, July, August and September",
+   "unit": "months, as printed",
+   "period": "Allegato 4 to DTF n. 2, section 12, delivery year 2028",
+   "note": "The remaining months are the non-critical months of article 13.2 letters i and j.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
    "checked": "2027-01-01"
   }
  ],

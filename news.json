@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2027-01-01T19:10+02:00",
-  "pass_no": 324,
+  "updated": "2027-01-01T21:15+02:00",
+  "pass_no": 325,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 105,
+  "count": 106,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-10-16-it-mcd-derating-2028",
+   "date": "2026-10-16",
+   "country": "IT",
+   "theme": "capacity",
+   "what": "Terna's Allegato 4 to DTF n. 2 sets the parameters for the 2028 delivery year, and with it the derating coefficients the Disciplina's article 14.3 refers to. For new solar capacity the derating rate is 91,7%, in place of the 88% valued up to the CM 2027 auction; wind stays at 84% and run-of-river at 67%. New thermal and geothermal capacity is derated 10%, and 20% for a new combined cycle whose new build installs an exclusively water-cooled system. For batteries the document prints the credited capacity itself, by energy-to-power ratio and zone: 21% for a four-hour battery in Sud, Calabria, Sicilia and Sardegna against 40% in the Nord and Centro Nord, rising with duration to 33% and 55% at eight hours. The unclassified-unit extra derating is 65,6%, peak hours are 500 a year, and the critical months of 2028 are June to September.",
+   "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "checked": "2027-01-01",
+   "our_reading": "This is the document the last pass said the file was missing, and it closes the question it left open. The Italian capacity premium for a new solar plant is paid on the small residual a 91,7% derating leaves, and the coefficient moved the wrong way for solar this year, from 88% to 91,7%, so the premium per MW of new solar is smaller than it was for the 2027 procedure. A four-hour battery is the other side of it: 21% of power in the south and the islands against 40% in the north, which is the reverse of the area premium and the reason a battery's capacity revenue depends more on where it stands than on the price it clears. One trap to keep: the renewables table prints the derating, the storage table prints the credited share, and reading them in the same direction would overstate a solar plant's capacity revenue by an order of magnitude."
+  },
   {
    "id": "n-2027-01-01-es-hybrid-refusals",
    "date": "2027-01-01",
