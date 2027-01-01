@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2027-01-01T05:00+02:00",
-  "pass_no": 317,
+  "updated": "2027-01-01T15:05+02:00",
+  "pass_no": 322,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 102,
+  "count": 103,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-22-it-mcd-unavailability-2027",
+   "date": "2026-12-22",
+   "country": "IT",
+   "theme": "market",
+   "what": "Terna published, under the capacity market's Disciplina, the standard efficient annual unavailability levels by sub-technology for the 2027 delivery year. In equivalent hours a year, with its own equivalent-days column: photovoltaic 57 (2 days), wind onshore 56 (2), electrochemical battery 105 (4), combined cycle 1.576 (66), open-cycle gas 872 (36), traditional 1.176 (49), pumped storage in its three forms 2.235 to 2.829 (93 to 118), hydro run-of-river 1.411 (59), hydro with reservoir 1.858 (77), and various technologies 1.114 (46).",
+   "source_name": "Terna, Livelli standard efficienti di indisponibilita annuali per l'anno di consegna 2027, notice of 22 December 2026",
+   "source_url": "https://download.terna.it/terna/Livello_di_indisponibilita_anno_di_consegna_2027_8df6015340c3b58.pdf",
+   "checked": "2027-01-01",
+   "our_reading": "The ordering is the interesting part and it is the reverse of what a reader might expect from the energy market: solar and wind carry the smallest expected unavailability in the table, two days a year, while the thermal technologies carry between 36 and 66 days and the hydro and pumped-storage rows carry more still. That is a statement about forced outages of a technology, not about whether its output is there when the system is short, and the two are different questions in a capacity market, so the file records the table and does not yet draw the conclusion. What it needs next is the article of the Disciplina that turns these levels into the capacity a unit is credited with, and until that is read, no reader should take 57 hours as the derating applied to a solar plant's premium."
+  },
   {
    "id": "n-2026-12-31-es-solar-yearbook",
    "date": "2026-12-31",
