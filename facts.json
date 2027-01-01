@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T21:15+02:00",
-  "pass_no": 325,
+  "updated": "2027-01-01T23:15+02:00",
+  "pass_no": 326,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1037
+  "count": 1039
  },
  "facts": [
   {
@@ -14521,6 +14521,34 @@
    "note": "The remaining months are the non-critical months of article 13.2 letters i and j.",
    "source_name": "Terna, Mercato della Capacita, Allegato 4 alla DTF n. 2: values for delivery year 2028 (document dated 16 October 2026 by its file properties)",
    "source_url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-cdp-hybrid-unit",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "How the Italian capacity market credits a production unit made up of storage and other generation",
+   "value": "the sum of the CDP of the storage system and the CDP of the other generation groups making up the unit, each calculated separately on its own power",
+   "unit": "rule, as printed",
+   "period": "Disposizioni Tecniche di Funzionamento n. 2, paragraph 4.3",
+   "note": "Paragraph 4.3, on units made up of storage systems and other generation groups: the CDP is the sum of the storage CDP and the CDP of the other generation groups constituting the production unit, calculated separately on the criteria set out in the Disciplina and the preceding paragraphs and according to the respective power. So a solar plant with a battery behind one connection is not credited as one unit with one coefficient: the photovoltaic power carries the solar derating rate and the battery carries its own CDP by energy-to-power ratio and zone. The word hybrid does not appear in this document or in the Disciplina, so this paragraph is where the case is handled.",
+   "source_name": "Terna, Mercato della Capacita, Disposizioni Tecniche di Funzionamento n. 2 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_8df2b9de39b1b98.pdf",
+   "published": "2026-10-16",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-derating-unclassified-2028",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "Derating rate for a production unit that cannot be assigned to any technology type in the capacity market",
+   "value": "50%",
+   "unit": "as printed",
+   "period": "Disposizioni Tecniche di Funzionamento n. 2, paragraph 4.4",
+   "note": "Paragraph 4.4: a derating rate of 50% applies to units that seek to take part in the capacity market but cannot be traced to one of the plant types provided for in the Disciplina and the preceding paragraphs, with Terna able to make case-by-case assessments of the specific type. Kept separate from the standard average unavailability rate of Disciplina article 14.4, which is a different parameter for a different purpose.",
+   "source_name": "Terna, Mercato della Capacita, Disposizioni Tecniche di Funzionamento n. 2 (document dated 16 October 2026 by its file properties)",
+   "source_url": "https://download.terna.it/terna/CM_DTF2_8df2b9de39b1b98.pdf",
    "published": "2026-10-16",
    "checked": "2027-01-01"
   }
