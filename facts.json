@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T17:05+02:00",
-  "pass_no": 323,
+  "updated": "2027-01-01T19:10+02:00",
+  "pass_no": 324,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1027
+  "count": 1030
  },
  "facts": [
   {
@@ -14382,6 +14382,48 @@
    "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
    "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
    "published": "2026-08-06",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-hybrid-refusal-ferreira2",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "What ended Iberdrola's 38,74 MW photovoltaic hybridisation of the Ferreira 2 wind farm",
+   "value": "request refused and the file archived: an unfavourable environmental impact declaration, and no access and connection permits ever obtained",
+   "unit": "administrative decision",
+   "period": "resolution of 4 December 2026, BOE num. 1 of 1 January 2027",
+   "note": "The project was FV HIB Ferreira 2, 38,74 MW of installed photovoltaic capacity hybridised onto the existing PE Ferreira 2 wind farm of 49,5 MW, in Granada, filed on 29 December 2022. Two independent grounds. The Direccion General de Calidad y Evaluacion Ambiental issued an unfavourable environmental impact declaration on 24 November 2025. And the resolution states that the project's access and connection permits are not on record: they were requested from Red Electrica on 27 February 2023, the ministry required them on 7 May 2024 and again on 8 January 2025, and the promoter answered that a joint connection agreement with the owner of the SET S1 substation was still being negotiated. A generation authorisation cannot be granted without prior access and connection permits. The promoter assented to the proposed refusal on 10 November 2026.",
+   "source_name": "MITECO, Direccion General de Politica Energetica y Minas, resolution of 4 December 2026 rejecting the FV HIB Ferreira 2 authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-83)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+   "published": "2027-01-01",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-hybrid-refusal-moeche",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "What ended Enel's 10,5 MW battery hybridisation of the Moeche wind farm",
+   "value": "request refused and the file archived, because the Supreme Court annulled the authorisation of the wind farm and its evacuation infrastructure",
+   "unit": "administrative decision",
+   "period": "resolution of 23 November 2026, BOE num. 1 of 1 January 2027, pages 672 to 676",
+   "note": "The project was the Moeche Storage battery, 10,5 MW of installed capacity, hybridised onto the existing Moeche wind farm of 50,4 MW in A Coruna, filed on 20 January 2023. Access and connection were not the problem: Red Electrica had updated the permits on 2 February 2024 to take the storage module in at the Puentes G.R. 400 kV substation. The problem was the evacuation works: the Supreme Court judgment of 15 July 2026 in recurso 632/2024, brought by the Asociacion Ambiental y Cultural Peton do Lobo, annulled the Council of Ministers agreement of 23 July 2024 that had granted prior and construction authorisation for the wind farm and its evacuation infrastructure, and the ministry read that as leaving the storage project without a valid evacuation authorisation. The promoter did not oppose the refusal at the hearing on 18 November 2026.",
+   "source_name": "MITECO, Direccion General de Politica Energetica y Minas, resolution of 23 November 2026 rejecting the Moeche Storage authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-82)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+   "published": "2027-01-01",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-access-guarantee-on-caducity",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "What happens to the economic guarantee behind a Spanish access and connection application when the permits lapse",
+   "value": "immediate execution by the authorising body, unless the lapse was caused by a report or resolution of a public administration that prevented the construction and the promoter asks for the exception",
+   "unit": "rule, as printed",
+   "period": "Real Decreto 1183/2020, article 23.6, as quoted in the Moeche resolution",
+   "note": "Article 23.6 as the ministry quotes it: the caducity of access and connection permits under article 26 means the immediate execution, by the body competent to issue the administrative authorisations, of the economic guarantees deposited for the access application. The second paragraph allows the authorising body to except the execution where the caducity was caused by a report or resolution of a public administration preventing the construction, and the promoter asks for it. Worth reading beside the two refusals of 1 January 2027: in the Moeche case the blocking act was a court judgment, which is the situation the exception describes.",
+   "source_name": "MITECO, Direccion General de Politica Energetica y Minas, resolution of 23 November 2026 rejecting the Moeche Storage authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-82)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+   "published": "2027-01-01",
    "checked": "2027-01-01"
   }
  ],

@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2027-01-01T17:05+02:00",
-  "pass_no": 323,
+  "updated": "2027-01-01T19:10+02:00",
+  "pass_no": 324,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 104,
+  "count": 105,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2027-01-01-es-hybrid-refusals",
+   "date": "2027-01-01",
+   "country": "ES",
+   "theme": "grid",
+   "what": "The BOE's first edition of 2027, of 1 January, publishes two resolutions of the Direccion General de Politica Energetica y Minas refusing authorisation for hybrid projects and archiving the files. FV HIB Ferreira 2, 38,74 MW of photovoltaics hybridised onto the 49,5 MW Ferreira 2 wind farm in Granada, is refused on two independent grounds: an unfavourable environmental impact declaration of 24 November 2025, and access and connection permits that were never obtained, the joint connection agreement for the shared SET S1 substation still being negotiated in January 2025. Moeche Storage, 10,5 MW of batteries hybridised onto the 50,4 MW Moeche wind farm in A Coruna, is refused because the Supreme Court judgment of 15 July 2026 annulled the Council of Ministers agreement that had authorised the wind farm and its evacuation infrastructure; the access and connection permits themselves had been updated by Red Electrica in February 2024.",
+   "source_name": "MITECO, Direccion General de Politica Energetica y Minas, resolution of 4 December 2026 rejecting the FV HIB Ferreira 2 authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-83); MITECO, Direccion General de Politica Energetica y Minas, resolution of 23 November 2026 rejecting the Moeche Storage authorisation (BOE num. 1, 1 January 2027, BOE-A-2027-82)",
+   "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+   "checked": "2027-01-01",
+   "our_reading": "Both refusals are the retrofit route the file has been recommending in Spain, and they show the two ways it dies that are not the price of power. Ferreira 2 died of the connection: three years after asking Red Electrica, the joint agreement over a third party's substation was still unsigned, so the project could not show the permits the authorisation needs. Moeche died of the evacuation works, and the trap is a court judgment against a wind farm that was already built and already had its access rights updated to take the batteries. For an early-to-mid developer the lesson is narrow and useful: adding storage or solar to an existing connection is the cheapest route into Spain, and the binding documents are the ones that sit behind the connection, a shared substation agreement or a third party's line, not the access permit on its own. It also corrects the file's own assumption that the BOE publishes nothing on 1 January: the edition exists and carried these, so a pass that skips the endpoint on a holiday can miss a live decision."
+  },
   {
    "id": "n-2026-08-06-it-mcd-cdp-by-technology",
    "date": "2026-08-06",
