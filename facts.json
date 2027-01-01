@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T11:05+02:00",
-  "pass_no": 320,
+  "updated": "2027-01-01T13:05+02:00",
+  "pass_no": 321,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1008
+  "count": 1009
  },
  "facts": [
   {
@@ -14116,6 +14116,20 @@
    "source_name": "Ministry for Energy, reported by The Malta Independent, 30 December 2026",
    "source_url": "https://www.independent.com.mt/articles/2026-12-30/local-news/Malta-Italy-second-interconnector-cable-laying-works-to-begin-in-coming-days-6736295855",
    "published": "2026-12-30",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-price-bands-page-default-year",
+   "country": "IT",
+   "theme": "market",
+   "metric": "GME's band-price page: the year the listing opens on, and the newest edition under 2026",
+   "value": "2027, which has no documents yet",
+   "unit": "as read",
+   "period": "read on 1 January 2027 at 12:56 Cairo",
+   "note": "A plain request to the page now returns only the words Non ci sono documenti disponibili per la selezione attuale, because the year selector defaults to 2027 and 2027 has nothing in it yet. Selecting 2026 shows eleven editions from Gennaio to Novembre, the newest dated 1 December 2026, so December's band prices are still unpublished and the series is one month behind rather than empty. A pass that reads the page without changing the selector would report it as empty.",
+   "source_name": "GME, Prezzo medio per fasce, read in a browser with the year selector set to 2026",
+   "source_url": "https://gme.mercatoelettrico.org/it-it/Home/Pubblicazioni/PrezzoMedioFasce",
+   "published": "2027-01-01",
    "checked": "2027-01-01"
   }
  ],
