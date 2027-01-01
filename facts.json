@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T05:00+02:00",
-  "pass_no": 317,
+  "updated": "2027-01-01T07:00+02:00",
+  "pass_no": 318,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1005
+  "count": 1006
  },
  "facts": [
   {
@@ -14074,6 +14074,20 @@
    "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
    "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
    "published": "2026-12-31",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "es-operator-report-cadence",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "When the Spanish system-operator report falls due",
+   "value": "the first working day of each month",
+   "unit": "rule, as printed",
+   "period": "Real Decreto 1183/2020, article 20.3",
+   "note": "Article 20.3 requires the system operator to send the Secretary of State, on the first working day of each month, the report on the nodes that meet the conditions for a capacity concurso under article 18.2. So the next edition is due on Monday 4 January 2027, because 1 January 2027 is a Friday and a public holiday and 2 and 3 January are the weekend: that date is our reading of the calendar, not a published one. The December 2026 edition never appeared, so the index may gain a December entry late or a January one on time, and either is the edition to read.",
+   "source_name": "MITECO, Informes del operador del sistema, and Real Decreto 1183/2020 article 20.3 as quoted in the Secretary of State resolutions",
+   "source_url": "https://www.miteco.gob.es/es/energia/energia-electrica/electricidad/acceso-conexion/informes-operador-sistema.html",
+   "published": "2026-11-03",
    "checked": "2027-01-01"
   }
  ],
