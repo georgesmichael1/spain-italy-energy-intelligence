@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-31T22:58+02:00",
-  "pass_no": 314,
+  "updated": "2027-01-01T05:00+02:00",
+  "pass_no": 317,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 101,
+  "count": 102,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-12-31-es-solar-yearbook",
+   "date": "2026-12-31",
+   "country": "ES",
+   "theme": "market",
+   "what": "pv magazine Global's Spanish solar yearbook, published on 31 December, records a market that turned in 2026: new solar installations fell 34 per cent year on year between January and October, by figures the publisher says were discussed at pv magazine Week Europe; by early December Spain had recorded more than 1.000 hours of zero or negative prices, with solar capture prices well below average wholesale prices; the first quarter alone had 397 hours of negative prices against 48 a year earlier; operational photovoltaic assets stabilised at about 596.000 EUR per MW after a fall of around 50 per cent over two years; the government awarded 818,3 million euro of European funding to 126 storage projects totalling 2,2 GW and 9,4 GWh; and UNEF confirmed 10.105 MW of photovoltaic capacity installed in 2025, of which 8.966 MW ground-mounted.",
+   "source_name": "pv magazine Global, Solar Yearbook 2026: Spain's solar market hits a turning point, 31 December 2026",
+   "source_url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "checked": "2027-01-01",
+   "our_reading": "This is the clearest single statement of the Spanish half of the file's argument that has appeared in one place: standalone solar deteriorated in 2026 for exactly the reasons the file gives, the price it earns in the sunny hours fell and the volume of those hours rose, and the money moved towards storage and towards the capacity framework. It does not change the ranking, and it strengthens the second route rather than the third. Two limits are kept in the rows rather than smoothed: most of the figures are the publisher's summary of other people's work, with the analyst named for some and not for others, and the underlying studies are not in the store, so they are trade-press rows and not primary ones. The 34 per cent fall in installations is left out of the rows altogether because its stated basis is a conference discussion rather than a published series."
+  },
   {
    "id": "n-2026-12-29-weekly-prices-w3-december",
    "date": "2026-12-29",
