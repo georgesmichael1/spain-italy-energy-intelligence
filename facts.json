@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T23:15+02:00",
-  "pass_no": 326,
+  "updated": "2027-01-02T01:15+02:00",
+  "pass_no": 327,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1039
+  "count": 1040
  },
  "facts": [
   {
@@ -12265,11 +12265,11 @@
    "value": "rendiconti for the 2022, 2023, 2024, 2025, 2026 and 2027 delivery years; none for 2028",
    "unit": "documents",
    "period": "read on 27 December 2026",
-   "note": "Read from the capacity-market page in a browser, because the list is script-loaded and a text fetch of the page sees none of it. The 2028 delivery year has one document on the page, the esiti PDF (Terna_capacity_market_esiti_asta_2028), whose tables run by area and by category with no technology split and no contract term. The rendiconto is the document that carries the breakdown: the 2027 one has sections for capacity assigned by participant, new capacity assigned, the list of authorised new units, and capacity by area, category and participant, and it is published under article 11.3 of delibera 98/11 after checks with the ministry and ARERA. So the two open items on the 2028 auction, which awards took the fifteen-year term and how much solar cleared, wait on a document Terna has not yet published for that delivery year, and the page shows no date for it.",
+   "note": "Read from the capacity-market page in a browser, because the list is script-loaded and a text fetch of the page sees none of it. The 2028 delivery year has one document on the page, the esiti PDF (Terna_capacity_market_esiti_asta_2028), whose tables run by area and by category with no technology split and no contract term. The rendiconto is the document that carries the breakdown: the 2027 one has sections for capacity assigned by participant, new capacity assigned, the list of authorised new units, and capacity by area, category and participant, and it is published under article 11.3 of delibera 98/11 after checks with the ministry and ARERA. So the two open items on the 2028 auction, which awards took the fifteen-year term and how much solar cleared, wait on a document Terna has not yet published for that delivery year, and the page shows no date for it. Read again on 2 January 2027 as a full inventory of the page's document links, not from the page text: the rendiconto links are for the 2022, 2023, 2024, 2025, 2026 and 2027 delivery years, and the only 2028 document is the results file Terna_capacity_market_esiti_asta_2028.",
    "source_name": "Terna, mercato della capacità, elenco dei rendiconti degli esiti delle aste madri",
    "source_url": "https://www.terna.it/it/sistema-elettrico/mercato-capacita",
    "published": "2026-12-22",
-   "checked": "2026-12-27"
+   "checked": "2027-01-02"
   },
   {
    "id": "it-ferx-direct-pv-sud",
@@ -14551,6 +14551,20 @@
    "source_url": "https://download.terna.it/terna/CM_DTF2_8df2b9de39b1b98.pdf",
    "published": "2026-10-16",
    "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-rendiconto-deadline",
+   "country": "IT",
+   "theme": "capacity",
+   "metric": "When Terna owes the ministry and ARERA the report on a capacity auction",
+   "value": "within 30 days of the end of each competitive procedure",
+   "unit": "deadline, as printed",
+   "period": "Disciplina, prima attuazione 25, article 28.6 (and article 34.6 for the procedure it repeats)",
+   "note": "Article 28.6: within 30 days of the end of each competitive procedure Terna sends the Ministero dell'Ambiente e della Sicurezza Energetica and the Autorita a rendiconto of the results, in the form of the annual report template in Allegato 8, as provided by article 11.3 of the Delibera. Our calculation, not the publisher's: the 2028 procedure ended on 22 December 2026, so the thirty days run out on 21 January 2027. Terna publishes these reports on its capacity-market page for past delivery years, which is where the 2028 one is expected to appear.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026-08-06",
+   "checked": "2027-01-02"
   }
  ],
  "series": [
