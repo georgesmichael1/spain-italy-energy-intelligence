@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-01T15:05+02:00",
-  "pass_no": 322,
+  "updated": "2027-01-01T17:05+02:00",
+  "pass_no": 323,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1024
+  "count": 1027
  },
  "facts": [
   {
@@ -14340,6 +14340,48 @@
    "source_name": "Terna, Livelli standard efficienti di indisponibilita annuali per l'anno di consegna 2027, notice of 22 December 2026",
    "source_url": "https://download.terna.it/terna/Livello_di_indisponibilita_anno_di_consegna_2027_8df6015340c3b58.pdf",
    "published": "2026-12-22",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-cdp-solar-derating",
+   "country": "IT",
+   "theme": "market",
+   "metric": "How the Italian capacity market credits a solar, wind, run-of-river or storage unit",
+   "value": "on the basis of derating rates defined by Terna and published at least 60 days before each competitive procedure",
+   "unit": "rule, as printed",
+   "period": "Disciplina, prima attuazione 25, article 14.3",
+   "note": "Article 14.3: for wind, solar and run-of-river units and for storage systems other than existing hydro pumping units, Terna calculates the CDP on the basis of derating rates it defines and publishes on the timing of article 13.2, which requires the indicative range at least 60 days before each procedure. Article 14.1 and 14.2 give the thermal, geothermal and hydro types a floor instead: 0,5 of maximum deliverable power for thermal and geothermal, 0,5 for hydro pumping and 0,25 for hydro other than run-of-river. No such floor is stated for the technologies in article 14.3.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026-08-06",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-cdp-thermal-floor",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Floor on the capacity credited to a thermal or geothermal unit in the Italian capacity market",
+   "value": 0.5,
+   "unit": "share of maximum deliverable power",
+   "period": "Disciplina, prima attuazione 25, article 14.1, letter a",
+   "note": "The CDP is the maximum deliverable power multiplied by the largest of three quantities, and the first of them is a coefficient of 0,5. So a thermal or geothermal unit is credited with at least half its maximum deliverable power whatever its outage record. Read beside article 14.3, which sets no floor for solar, wind, run-of-river or storage.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026-08-06",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "it-mcd-cdp-hydro-floor",
+   "country": "IT",
+   "theme": "market",
+   "metric": "Floor on the capacity credited to a hydro unit in the Italian capacity market",
+   "value": "0,5 for hydro pumping units and 0,25 for hydro other than run-of-river",
+   "unit": "share of maximum deliverable power",
+   "period": "Disciplina, prima attuazione 25, article 14.2, letter a",
+   "note": "Same structure as article 14.1: the CDP is the maximum deliverable power multiplied by the largest of three quantities, the first being the floor. Run-of-river hydro is not in this article at all; it sits with solar and wind in article 14.3.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "published": "2026-08-06",
    "checked": "2027-01-01"
   }
  ],

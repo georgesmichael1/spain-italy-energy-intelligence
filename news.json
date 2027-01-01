@@ -1,12 +1,23 @@
 {
  "meta": {
-  "updated": "2027-01-01T15:05+02:00",
-  "pass_no": 322,
+  "updated": "2027-01-01T17:05+02:00",
+  "pass_no": 323,
   "note": "Each item is written in our words and carries the publisher, the URL and the date we checked it. A news row never replaces the primary document; where the primary is a regulator or system operator we prefer it.",
-  "count": 103,
+  "count": 104,
   "field_note": "Field ownership: what/source_name/source_url/date/checked describe the publisher's report and carry its URL. our_reading is our own judgement, not the publisher's, and is labelled as ours wherever it is shown."
  },
  "news": [
+  {
+   "id": "n-2026-08-06-it-mcd-cdp-by-technology",
+   "date": "2026-08-06",
+   "country": "IT",
+   "theme": "market",
+   "what": "The Disciplina in force, prima attuazione 25 as amended after the DCO, sets the capacity credited in the Italian capacity market by technology. For thermal and geothermal units, article 14.1 multiplies the maximum deliverable power by the largest of a coefficient of 0,5, a product of three availability factors, and the average of that product with the coefficient used in the previous procedure. Article 14.2 does the same for hydro with floors of 0,5 for pumping and 0,25 for hydro other than run-of-river. Article 14.3 puts wind, solar, run-of-river hydro and storage other than existing hydro pumping on a different footing: their credited capacity is calculated on derating rates Terna defines and publishes at least 60 days before each procedure, as an indicative range, under article 13.2.",
+   "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
+   "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
+   "checked": "2027-01-01",
+   "our_reading": "This is the article the last pass went looking for, and it answers the question it left open in a way that matters for the ranking. A solar plant's capacity credit is not the standard-unavailability table read in the previous pass, which belongs to the conventional types; it is a derating rate published before each auction, and unlike thermal and hydro it carries no floor. So the Italian capacity premium for a solar or storage plant is paid on a capacity the file cannot yet size, because the derating range for the 2028 procedure is not in the store, and the honest statement is that the premium is worth the area price multiplied by a fraction nobody has published for that auction. That fraction is the next document to look for, and until it is found the file should not present the capacity premium as a fixed addition to a solar project's revenue."
+  },
   {
    "id": "n-2026-12-22-it-mcd-unavailability-2027",
    "date": "2026-12-22",
