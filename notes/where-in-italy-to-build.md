@@ -1,6 +1,6 @@
 # Where in Italy to build: what the auction pays and what the market pays
 
-Written 20 December 2026. This brief is our reading, not a publisher's. Every figure is the publisher's own, named beside it and in the store with its URL and check date. No figure here is our sum, our average or our projection.
+Written 20 December 2026, revised 2 January 2027 to the rules that decide what the capacity premium is paid on. This brief is our reading, not a publisher's. Every figure is the publisher's own, named beside it and in the store with its URL and check date. No figure here is our sum, our average or our projection.
 
 The question is narrow: inside Italy, does the evidence point north or south for a 30-100 MW photovoltaic ticket? The answer depends on which of two businesses the developer is in, and the file now has enough to say why.
 
