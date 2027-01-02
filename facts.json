@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-02T01:15+02:00",
-  "pass_no": 327,
+  "updated": "2027-01-02T07:15+02:00",
+  "pass_no": 330,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1040
+  "count": 1041
  },
  "facts": [
   {
@@ -14564,6 +14564,20 @@
    "source_name": "Terna, Disciplina del sistema di remunerazione della disponibilita di capacita produttiva di energia elettrica, prima attuazione 25 (post DCO)",
    "source_url": "https://download.terna.it/terna/DISCIPLINA_Prima_Attuazione_25_post_DCO_8de51d83afeb106.pdf",
    "published": "2026-08-06",
+   "checked": "2027-01-02"
+  },
+  {
+   "id": "es-concurso-access-hearing-state",
+   "country": "ES",
+   "theme": "grid",
+   "metric": "State of the public hearing on the draft order for access-capacity concursos for wind",
+   "value": "Cerrado",
+   "unit": "state of the consultation page, as printed",
+   "period": "hearing window 30 November to 22 December 2026, page read on 2 January 2027",
+   "note": "The consultation page prints Cerrado and gives the period for submitting documents as Monday 30 November 2026 to Tuesday 22 December 2026. So the hearing is formally shut and the draft order can be issued whenever the ministry signs it. Nothing in the state gazette yet: the BOE open-data endpoint returns no edition for 2 January 2027 at 06:00 Madrid time, so the order is not in force as at this check. The row exists so a later pass does not have to reopen the consultation page to learn that the hearing closed.",
+   "source_name": "MITECO, Audiencia e Informacion Publica del Proyecto de Orden de concursos de capacidad de acceso en nudos de la red de transporte para nuevas instalaciones de tecnologia eolica",
+   "source_url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-874.html",
+   "published": "2026-12-22",
    "checked": "2027-01-02"
   }
  ],
