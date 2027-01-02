@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-02T07:15+02:00",
-  "pass_no": 330,
+  "updated": "2027-01-02T09:15+02:00",
+  "pass_no": 331,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
-  "count": 1041
+  "count": 1042
  },
  "facts": [
   {
@@ -14578,6 +14578,20 @@
    "source_name": "MITECO, Audiencia e Informacion Publica del Proyecto de Orden de concursos de capacidad de acceso en nudos de la red de transporte para nuevas instalaciones de tecnologia eolica",
    "source_url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-874.html",
    "published": "2026-12-22",
+   "checked": "2027-01-02"
+  },
+  {
+   "id": "es-boe-2027-01-02-energy-items",
+   "country": "ES",
+   "theme": "policy",
+   "metric": "Energy content of the first BOE edition of 2027, the edition that would have carried the concursos order or the capacity-market convocatoria",
+   "value": "none: 147 items in the edition and not one on energy",
+   "unit": "items, counted in the edition as printed",
+   "period": "BOE num. 2 of 2 January 2027",
+   "note": "The edition exists and is a normal Saturday one: 4 items in section II.A, 9 in II.B, 54 in III (Otras disposiciones, where MITECO resolutions sit), 26 in IV and 54 in V. Read as the full open-data XML, the whole edition contains no occurrence of energia in any form and nothing on electricity, storage, renewables, wind or photovoltaics. So neither the draft order on access-capacity concursos nor a capacity-market convocatoria came out on 2 January. Read the XML rather than the page text: the text version is cut at 50.000 characters and the edition is 102 KB, so a grep over the text can miss the item it is looking for.",
+   "source_name": "BOE, sumario del diario num. 2 of 2 January 2027, read as the open-data XML",
+   "source_url": "https://www.boe.es/datosabiertos/api/boe/sumario/20270102",
+   "published": "2027-01-02",
    "checked": "2027-01-02"
   }
  ],
