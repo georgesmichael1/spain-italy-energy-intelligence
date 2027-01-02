@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Spain and Italy: grid, market and news facts",
-  "updated": "2027-01-02T11:15+02:00",
-  "pass_no": 332,
+  "updated": "2027-01-02T13:15+02:00",
+  "pass_no": 333,
   "rule": "Every row carries the figure exactly as the named source published it, with the URL and the date we checked. No row is our own sum, estimate or projection. Where a number would require adding or dividing published figures, it is left out and the inputs are kept instead.",
   "count": 1042
  },
@@ -8429,11 +8429,11 @@
    "value": "2027-01-07",
    "unit": "date",
    "period": "for the procedure of March 2027",
-   "note": "GSE's notice of 1 December 2026: to receive the qualification outcome in time for the March 2027 procedure the request must be sent by 7 January 2027. It is not a peremptory deadline; GSE states only that it does not guarantee a timely outcome for requests sent later, or where the procedure is suspended for document requests or other causes not attributable to it. The row previously rested on a trade article and is now read from GSE's own notice. Re-check attempted on 2 January 2027 and it could not be made: GSE's site served a maintenance page on its news section at 04:55 and again at 11:05 Cairo, on two different browser configurations, so the value above still rests on the 18 December 2026 reading. The row keeps its original check date for that reason rather than being marked as verified today.",
+   "note": "GSE's notice of 1 December 2026: to receive the qualification outcome in time for the March 2027 procedure the request must be sent by 7 January 2027. It is not a peremptory deadline; GSE states only that it does not guarantee a timely outcome for requests sent later, or where the procedure is suspended for document requests or other causes not attributable to it. The row previously rested on a trade article and is now read from GSE's own notice. Re-read at source on 2 January 2027 and confirmed word for word: GSE's page of 1 December 2026 says the second procedure is expected in March 2027 and that to receive the outcome of the preliminary qualification in time the request must be sent by 7 January 2027, with no guarantee for requests sent later or where the procedure is suspended for document requests, a pre-rejection notice or other causes. Two earlier attempts to re-read it that morning failed for a reason that was ours, not the publisher's: the page was requested under a shortened slug, and GSE answers an unknown path under that section with its maintenance page and then a not-found page. The full slug is fer-x-definitivo-istruzioni-e-chiarimenti-per-le-procedure-competitive.",
    "source_name": "GSE, FER-X Definitivo, istruzioni e chiarimenti per le procedure competitive, 1 December 2026",
    "source_url": "https://www.gse.it/servizi-per-te/news/fer-x-definitivo-istruzioni-e-chiarimenti-per-le-procedure-competitive",
    "published": "2026-12-01",
-   "checked": "2026-12-18"
+   "checked": "2027-01-02"
   },
   {
    "id": "it-conn-terma-threshold",
